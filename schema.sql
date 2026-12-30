@@ -243,6 +243,7 @@ CREATE TABLE IF NOT EXISTS recetas (
     id BIGSERIAL PRIMARY KEY,
     nombre TEXT NOT NULL,
     ingredientes JSONB,             -- [{"item":"pechuga de pollo","cantidad":150,"unidad":"g"}, ...]
+    preparacion TEXT,                -- paso a paso, para mostrarle al paciente (no afecta el cálculo de macros)
     kcal NUMERIC,
     proteina_g NUMERIC,
     carbohidratos_g NUMERIC,
