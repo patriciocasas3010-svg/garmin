@@ -1,0 +1,3226 @@
+[
+  {
+    "nombre": "Jugo Verde",
+    "ingredientes": [
+      "1 hoja de col rizada",
+      "1/2 limón exprimido",
+      "3 rebanadas de piña",
+      "150 ml de agua de coco (o agua, si lo prefieres)"
+    ],
+    "tipo_comida": "bebida/jugo",
+    "preparacion": "Licuar todos los ingredientes y beber enseguida, de preferencia sin azúcar. Nota impresa: no colarlo, para conservar las fibras.",
+    "fuente": "JUGOS_PARA_PERSONAS_CON_DIABETES.pdf p.2",
+    "_archivo_origen": "01_jugos_diabeticos.json"
+  },
+  {
+    "nombre": "Jugo Detox de Betabel",
+    "ingredientes": [
+      "2 hojas de col rizada",
+      "1 cucharada de hojas de menta",
+      "1 betabel",
+      "1/2 pepino",
+      "1 cucharadita de jengibre rallado",
+      "1 vaso de agua"
+    ],
+    "tipo_comida": "bebida/jugo",
+    "preparacion": "Licuar todos los ingredientes. Beber enseguida, de preferencia sin azúcar.",
+    "fuente": "JUGOS_PARA_PERSONAS_CON_DIABETES.pdf p.2",
+    "_archivo_origen": "01_jugos_diabeticos.json"
+  },
+  {
+    "nombre": "Jugo Detox de Sandía",
+    "ingredientes": [
+      "2 rebanadas medianas de sandía",
+      "1/2 limón exprimido",
+      "Hierbabuena (cantidad no especificada)",
+      "1 tallo de apio con las hojas",
+      "1 vaso de agua",
+      "1 cucharadita de jengibre rallado"
+    ],
+    "tipo_comida": "bebida/jugo",
+    "preparacion": "Licuar todos los ingredientes. Beber enseguida, de preferencia sin azúcar.",
+    "fuente": "JUGOS_PARA_PERSONAS_CON_DIABETES.pdf p.3",
+    "_archivo_origen": "01_jugos_diabeticos.json"
+  },
+  {
+    "nombre": "Jugo Detox de Desinchá",
+    "ingredientes": [
+      "3 sobres de Desinchá (del sabor de tu preferencia)",
+      "1 platito de espinaca",
+      "Menta al gusto",
+      "3 rebanadas de piña",
+      "150 ml de agua de coco",
+      "Cubos de hielo"
+    ],
+    "tipo_comida": "bebida/jugo",
+    "preparacion": "Preparar el Desinchá como se indica en la cajita y dejar enfriar. Después, licuar todos los ingredientes. Beber enseguida, de preferencia sin azúcar.",
+    "fuente": "JUGOS_PARA_PERSONAS_CON_DIABETES.pdf p.4",
+    "_archivo_origen": "01_jugos_diabeticos.json"
+  },
+  {
+    "nombre": "Jugo Detox Refrescante",
+    "ingredientes": [
+      "Jugo de 1 limón",
+      "Jugo de 2 naranjas lima",
+      "6 hojas de lechuga",
+      "1/2 vaso de agua",
+      "1 cucharadita de jengibre rallado",
+      "Cubos de hielo"
+    ],
+    "tipo_comida": "bebida/jugo",
+    "preparacion": "Licuar todos los ingredientes. Beber enseguida, de preferencia sin azúcar.",
+    "fuente": "JUGOS_PARA_PERSONAS_CON_DIABETES.pdf p.4",
+    "_archivo_origen": "01_jugos_diabeticos.json"
+  },
+  {
+    "nombre": "Jugo Cítrico",
+    "ingredientes": [
+      "2 tazas de melón en cubos",
+      "1 1/2 tazas de piña en cubos",
+      "1 manzana verde en cubos, sin semillas",
+      "Jugo de 1/2 limón",
+      "1 cucharada de jengibre rallado",
+      "6 hojas de col rizada con tallo",
+      "1 taza de agua de coco o agua filtrada",
+      "Hielo al gusto"
+    ],
+    "tipo_comida": "bebida/jugo",
+    "preparacion": "Licuar los ingredientes y tomarlo sin colar.",
+    "fuente": "JUGOS_PARA_PERSONAS_CON_DIABETES.pdf p.5",
+    "_archivo_origen": "01_jugos_diabeticos.json"
+  },
+  {
+    "nombre": "Jugo Amarillo Detox",
+    "ingredientes": [
+      "250 ml de agua fría",
+      "1 durazno pequeño",
+      "1/2 pera",
+      "Jugo de medio limón",
+      "Láminas de jengibre (cantidad no especificada)"
+    ],
+    "tipo_comida": "bebida/jugo",
+    "preparacion": "Licuar los ingredientes y tomarlo sin colar.",
+    "fuente": "JUGOS_PARA_PERSONAS_CON_DIABETES.pdf p.5",
+    "_archivo_origen": "01_jugos_diabeticos.json"
+  },
+  {
+    "nombre": "Jugo Detox de Maracuyá",
+    "ingredientes": [
+      "2 hojas de col rizada picadas",
+      "Jugo de 1 naranja",
+      "1 maracuyá",
+      "1 cucharada de postre de linaza",
+      "Endulzante (opcional)",
+      "Hielo al gusto"
+    ],
+    "tipo_comida": "bebida/jugo",
+    "preparacion": "Licuar los ingredientes y beberlo sin colar.",
+    "fuente": "JUGOS_PARA_PERSONAS_CON_DIABETES.pdf p.6",
+    "_archivo_origen": "01_jugos_diabeticos.json"
+  },
+  {
+    "nombre": "Jugo Detox de Tomate",
+    "ingredientes": [
+      "150 ml de jugo de tomate listo",
+      "25 ml de jugo de limón",
+      "Agua mineral con gas (cantidad no especificada)"
+    ],
+    "tipo_comida": "bebida/jugo",
+    "preparacion": "Mezclar los ingredientes en un vaso y agregar hielo al momento de beber.",
+    "fuente": "JUGOS_PARA_PERSONAS_CON_DIABETES.pdf p.6",
+    "_archivo_origen": "01_jugos_diabeticos.json"
+  },
+  {
+    "nombre": "Ensalada Verano",
+    "ingredientes": [
+      "Lechuga americana, romana o arúgula",
+      "½ mango maduro en cubos",
+      "½ aguacate maduro en cubos",
+      "2 pimientos (rojo) asados y en tiras",
+      "300 g de camarones limpios",
+      "Jugo de 2 limones sicilianos (aderezo)",
+      "1 cucharada (sopa) de miel (aderezo)",
+      "1 pimiento rojo pequeño picado sin semillas (aderezo)",
+      "Aceite de oliva extra virgen al gusto (aderezo)"
+    ],
+    "tipo_comida": "almuerzo",
+    "preparacion": "Higienización: lavar las hojas y dejarlas en una solución de vinagre por 15 min, luego enjuagar bien. Frutas: cortar el mango y el aguacate en cubos de 1 cm, rociando el aguacate con jugo de limón para que no se oxide. Camarón: sazonar con sal y pimienta y cocinar en aceite de coco de 2 a 3 min por lado hasta que esté rosado. Aderezo y montaje: emulsionar los ingredientes del aderezo, mezclar las hojas y frutas, agregar el camarón y terminar con el aderezo.",
+    "fuente": "Ensaladas_Detox.pdf p.2-3",
+    "nota": "El 'Tip de Nutri' impreso menciona el jengibre ('rico en calcio y magnesio') pero el jengibre no aparece en la lista de ingredientes de esta receta; se transcribe tal cual está impreso sin agregarlo a ingredientes.",
+    "_archivo_origen": "02_ensaladas_detox.json"
+  },
+  {
+    "nombre": "Ensalada Detox",
+    "ingredientes": [
+      "Mix de lechugas y rúcula",
+      "1 pepino japonés, en rebanadas finas",
+      "4 cdas. de vinagre + 2 cdas. de xilitol",
+      "4 cdas. de granola salada",
+      "250 g de pechuga de pollo en tiras",
+      "1 aguacate o ½ aguacate (aderezo cremoso)",
+      "Jugo de ½ limón + ½ diente de ajo (aderezo cremoso)",
+      "1 cda. de aceite + ½ cdta. de mostaza Dijon (aderezo cremoso)"
+    ],
+    "tipo_comida": "almuerzo",
+    "preparacion": "Pepino: rebanar muy delgado y marinar en el vinagre con xilitol durante 15 min, escurrir antes de usar. Pollo: sazonar con pimentón ahumado, sal y pimienta, y cocinar en un sartén con un poco de aceite de oliva hasta que esté bien dorado y cocido por completo. Cremosidad: machacar el aguacate con el limón, el ajo, el aceite de oliva y la mostaza hasta obtener una mezcla suave y cremosa.",
+    "fuente": "Ensaladas_Detox.pdf p.3-4",
+    "_archivo_origen": "02_ensaladas_detox.json"
+  },
+  {
+    "nombre": "Ensalada Primavera",
+    "ingredientes": [
+      "Repollo blanco y morado rallados",
+      "Zanahoria rallada + Uvas pasas",
+      "½ cebolla morada + Cilantro picado",
+      "1 lata de atún en agua",
+      "170 g de yogur natural (sin azúcar) (aderezo)",
+      "Jugo de ½ limón siciliano (aderezo)",
+      "Hierbabuena fresca + Aceite de oliva (aderezo)"
+    ],
+    "tipo_comida": "almuerzo",
+    "preparacion": "Verduras: lavar y dejar en agua con hielo por 20 min para dar crocancia y mantener frescas. Aderezo: licuar o batir el yogur con el jugo de limón en la licuadora por 8 h para obtener un aderezo estilo griego, más cremoso. Mezcla: combinar los vegetales rallados con el atún y finalizar con el aderezo y la hierbabuena.",
+    "fuente": "Ensaladas_Detox.pdf p.4-5",
+    "nota": "El tiempo de licuado del aderezo está impreso como '8 h' (8 horas), que es inusualmente largo para batir yogur con limón; se transcribe tal como aparece sin corregir, por si es una errata del original.",
+    "_archivo_origen": "02_ensaladas_detox.json"
+  },
+  {
+    "nombre": "Ensalada Italiana",
+    "ingredientes": [
+      "Calabacita italiana en rebanadas finas",
+      "Lechuga, arúgula y zanahoria en tiras",
+      "12 huevos de codorniz + Tomates cherry",
+      "Queso parmesano en láminas + Hierbabuena",
+      "Aceite de oliva, Vinagre y Mostaza (vinagreta clásica)",
+      "Mix de hierbas deshidratadas (vinagreta clásica)",
+      "Ajo y cebolla en polvo (vinagreta clásica)"
+    ],
+    "tipo_comida": "entrada/ensalada",
+    "preparacion": "Calabacita: marinar las rebanadas finas en limón, aceite de oliva y hierbabuena por 3 días en el refrigerador. Vinagreta: mezclar todos los ingredientes en un frasco de vidrio y dejar reposar 24 horas para intensificar el sabor. Montaje: colocar las hojas, los huevos, los tomates y terminar con la calabacita y el queso.",
+    "fuente": "Ensaladas_Detox.pdf p.5-6",
+    "nota": "El marinado de la calabacita está impreso como 3 días (no 3 horas/minutos); se transcribe tal cual, dato a confirmar por el nutricionista dado lo inusual del tiempo.",
+    "_archivo_origen": "02_ensaladas_detox.json"
+  },
+  {
+    "nombre": "Grano de Bico",
+    "ingredientes": [
+      "1 taza de grano de bico (remojado 12 h)",
+      "Floretes de brócoli cocidos",
+      "Tomates cherry + Nueces picadas",
+      "Hojas de lechuga y rúcula",
+      "Pepino estilo francés* (vinagreta rústica)",
+      "Pimiento amarillo (vinagreta rústica)",
+      "Cebolla morada + Vinagre de manzana (vinagreta rústica)",
+      "Perejil o cilantro fresco (vinagreta rústica)"
+    ],
+    "tipo_comida": "almuerzo/proteína vegetal",
+    "preparacion": "Grano de Bico: cocinar en olla de presión por 10 min después de que empiece a silbar; debe quedar suave pero entero. Brócoli: saltear por apenas 2 min en un poco de aceite para mantener su color vibrante y quedar al dente. Vinagreta: picar el pepino y los vegetales en cubitos pequeños y mezclar con el vinagre y el aceite.",
+    "fuente": "Ensaladas_Detox.pdf p.6",
+    "nota": "Los ingredientes de la 'vinagreta rústica' no tienen cantidades impresas (a diferencia de otras recetas), solo los nombres de los ingredientes. Además 'Pepino estilo francés' lleva un asterisco (*) en el original sin nota al pie visible en la página.",
+    "_archivo_origen": "02_ensaladas_detox.json"
+  },
+  {
+    "nombre": "Salsa Fit de Tahini con Limón",
+    "ingredientes": [
+      "2 cucharadas de tahini",
+      "Jugo de 1 limón",
+      "1 diente pequeño de ajo",
+      "3 cucharadas de agua fría",
+      "1 cucharada de aceite de oliva",
+      "Sal al gusto",
+      "Pimienta negra al gusto"
+    ],
+    "tipo_comida": "aderezo/salsa",
+    "preparacion": "Machaca el ajo hasta formar una pasta. Mezcla el tahini con el jugo de limón. Agrega el agua fría poco a poco para que quede ligera y cremosa. Añade el aceite de oliva, la sal y la pimienta, y mezcla hasta obtener una textura homogénea.",
+    "fuente": "ADEREZOS_SALUDABLES_PREMIUM.pdf p.2",
+    "_archivo_origen": "03_aderezos_premium.json"
+  },
+  {
+    "nombre": "Vinagreta Light de Fresa con Miel",
+    "ingredientes": [
+      "4 fresas maduras",
+      "1 cucharadita de miel",
+      "1 cucharada de vinagre balsámico",
+      "2 cucharadas de aceite de oliva",
+      "Sal ligera",
+      "Pimienta al gusto"
+    ],
+    "tipo_comida": "aderezo/salsa",
+    "preparacion": "Licúa las fresas con la miel y el vinagre balsámico. Agrega el aceite de oliva poco a poco. Sazona con sal ligera y pimienta al gusto. Mezcla hasta obtener una textura ligera y brillante.",
+    "fuente": "ADEREZOS_SALUDABLES_PREMIUM.pdf p.3",
+    "_archivo_origen": "03_aderezos_premium.json"
+  },
+  {
+    "nombre": "Salsa Tropical de Mango y Limón",
+    "ingredientes": [
+      "1/2 mango maduro",
+      "Jugo de 1 limón",
+      "1 cucharada de aceite de oliva",
+      "Cilantro fresco",
+      "Pizca de pimienta",
+      "Sal al gusto"
+    ],
+    "tipo_comida": "aderezo/salsa",
+    "preparacion": "Corta el mango en cubos. Licúa todos los ingredientes hasta obtener una mezcla homogénea. Ajusta la sal al gusto y, si es necesario, agrega un poco de agua para lograr la textura deseada.",
+    "fuente": "ADEREZOS_SALUDABLES_PREMIUM.pdf p.4",
+    "_archivo_origen": "03_aderezos_premium.json"
+  },
+  {
+    "nombre": "Salsa Oriental Low Carb de Cacahuate",
+    "ingredientes": [
+      "1 cucharada de pasta de cacahuate natural",
+      "1 cucharada de salsa de soya light",
+      "Jugo de 1/2 limón",
+      "Jengibre rallado",
+      "Agua tibia"
+    ],
+    "tipo_comida": "aderezo/salsa",
+    "preparacion": "Mezcla la pasta de cacahuate con la salsa de soya. Agrega el jugo de limón y el jengibre rallado. Añade agua tibia poco a poco y revuelve hasta obtener una mezcla cremosa.",
+    "fuente": "ADEREZOS_SALUDABLES_PREMIUM.pdf p.5",
+    "_archivo_origen": "03_aderezos_premium.json"
+  },
+  {
+    "nombre": "Salsa Verde Detox de Hierbas",
+    "ingredientes": [
+      "Perejil fresco",
+      "Cebollín",
+      "Hierbabuena",
+      "Jugo de 1 limón",
+      "2 cucharadas de aceite de oliva",
+      "1 ajo pequeño",
+      "Sal al gusto"
+    ],
+    "tipo_comida": "aderezo/salsa",
+    "preparacion": "Lava muy bien todas las hierbas. Licúa todo en el procesador de alimentos. Agrega el aceite de oliva poco a poco, ajusta la sal al gusto y sirve bien fría.",
+    "fuente": "ADEREZOS_SALUDABLES_PREMIUM.pdf p.6",
+    "_archivo_origen": "03_aderezos_premium.json"
+  },
+  {
+    "nombre": "Salsa Cremosa Fit de Naranja",
+    "ingredientes": [
+      "Jugo de 1 naranja",
+      "1 cucharada de yogur natural",
+      "1 cucharadita de mostaza Dijon",
+      "1 cucharadita de miel",
+      "Sal ligera"
+    ],
+    "tipo_comida": "aderezo/salsa",
+    "preparacion": "Mezcla el jugo de naranja con la mostaza Dijon. Agrega el yogur natural. Añade la miel y mezcla muy bien. Ajusta la sal al gusto.",
+    "fuente": "ADEREZOS_SALUDABLES_PREMIUM.pdf p.7",
+    "_archivo_origen": "03_aderezos_premium.json"
+  },
+  {
+    "nombre": "Salsa Fit de Pimiento Asado",
+    "ingredientes": [
+      "1 pimiento rojo",
+      "1 diente de ajo pequeño",
+      "1 cucharada de aceite de oliva",
+      "Jugo de limón",
+      "Páprika ahumada",
+      "Sal al gusto"
+    ],
+    "tipo_comida": "aderezo/salsa",
+    "preparacion": "Asa el pimiento hasta que esté dorado y retira la piel. Licúa junto con los demás ingredientes. Ajusta la textura con un poco de agua si es necesario.",
+    "fuente": "ADEREZOS_SALUDABLES_PREMIUM.pdf p.8",
+    "_archivo_origen": "03_aderezos_premium.json"
+  },
+  {
+    "nombre": "Salsa Light de Ajo Asado",
+    "ingredientes": [
+      "1 cabeza pequeña de ajo",
+      "3 cucharadas de yogur natural",
+      "Jugo de 1 limón",
+      "1 cucharada de aceite de oliva",
+      "Sal al gusto"
+    ],
+    "tipo_comida": "aderezo/salsa",
+    "preparacion": "Asa el ajo envuelto en papel aluminio hasta que esté suave. Retira los dientes y colócalos en un tazón, aplastando hasta formar una crema. Mezcla con el yogur y el jugo de limón. Finaliza con el aceite de oliva y ajusta la sal.",
+    "fuente": "ADEREZOS_SALUDABLES_PREMIUM.pdf p.9",
+    "_archivo_origen": "03_aderezos_premium.json"
+  },
+  {
+    "nombre": "Vinagreta Funcional de Manzana Verde",
+    "ingredientes": [
+      "1/2 manzana verde",
+      "1 cucharada de vinagre de manzana",
+      "1 cucharadita de miel",
+      "1 cucharadita de mostaza",
+      "1 cucharada de aceite de oliva",
+      "Sal al gusto"
+    ],
+    "tipo_comida": "aderezo/salsa",
+    "preparacion": "Licúa la manzana verde con el vinagre de manzana. Agrega la miel y la mostaza. Incorpora el aceite de oliva poco a poco. Sazona con sal al gusto y mezcla bien.",
+    "fuente": "ADEREZOS_SALUDABLES_PREMIUM.pdf p.10",
+    "_archivo_origen": "03_aderezos_premium.json"
+  },
+  {
+    "nombre": "Salsa Tropical de Coco con Limón",
+    "ingredientes": [
+      "1/3 taza de leche de coco light",
+      "Jugo de 1 limón",
+      "Cilantro fresco",
+      "Jengibre rallado",
+      "Sal al gusto",
+      "Pimienta al gusto"
+    ],
+    "tipo_comida": "aderezo/salsa",
+    "preparacion": "Mezcla la leche de coco con el jugo de limón. Agrega el jengibre rallado y el cilantro fresco. Sazona con sal y pimienta al gusto, mezcla hasta que quede homogéneo y sirve bien frío.",
+    "nota": "Comparte el mismo patrón de nombre ('Salsa Tropical de ___ con/y Limón') y formato que la receta 'Salsa Tropical de Mango y Limón' (p.4), aunque el ingrediente principal y preparación difieren; posible duplicado temático a revisar por el nutricionista.",
+    "fuente": "ADEREZOS_SALUDABLES_PREMIUM.pdf p.11",
+    "_archivo_origen": "03_aderezos_premium.json"
+  },
+  {
+    "nombre": "Tortitas de Pollo con Zanahoria y Calabacita",
+    "ingredientes": [
+      "2 huevos",
+      "1/2 taza de zanahoria rallada",
+      "1/2 taza de calabacita rallada (exprímela para quitar el exceso de agua)",
+      "1/2 taza de pechuga de pollo cocida y deshebrada",
+      "1 cucharada de harina de avena (o linaza dorada molida)",
+      "1 cucharada de queso blanco rallado (opcional)",
+      "Sal y pimienta negra al gusto",
+      "Un chorrito de aceite para untar la sartén"
+    ],
+    "tipo_comida": "almuerzo y cena",
+    "preparacion": "Bate los huevos y mezcla con la zanahoria, la calabacita, el pollo deshebrado, la harina de avena y los condimentos hasta obtener una masa homogénea. Unta ligeramente una sartén con divisiones (o antiadherente común), reparte la mezcla en 4 porciones redondas a fuego medio y tapa. Cocina hasta que cuajen y se doren por la base, voltea para dorar el otro lado. Sirve calientes con ensalada verde o verduras cocidas.",
+    "fuente": "ALMUERZOS_Y_CENAS.pdf p.2",
+    "_archivo_origen": "04_almuerzos_cenas_diabeticos.json"
+  },
+  {
+    "nombre": "Salteado de Calabacita con Huevos",
+    "ingredientes": [
+      "2 calabacitas medianas ralladas en tiras gruesas",
+      "1 cebolla pequeña picada",
+      "2 dientes de ajo machacados",
+      "2 huevos",
+      "1 cucharada de aceite de oliva (o aceite vegetal)",
+      "Sal y pimienta negra al gusto",
+      "Perejil o cebollín picados para finalizar",
+      "(Opcional) algunos jitomates cherry cortados a la mitad"
+    ],
+    "tipo_comida": "almuerzo y cena",
+    "preparacion": "Sofríe la cebolla y el ajo en aceite de oliva hasta dorar. Agrega la calabacita rallada, sazona con sal y pimienta, y cocina 3-4 minutos hasta que suelte agua pero quede al dente. Abre dos espacios en el centro de la sartén, rompe ahí los huevos, tapa y cocina hasta que cuajen las claras. Finaliza con perejil o cebollín y, opcionalmente, jitomates cherry.",
+    "porciones": 2,
+    "fuente": "ALMUERZOS_Y_CENAS.pdf p.3",
+    "_archivo_origen": "04_almuerzos_cenas_diabeticos.json"
+  },
+  {
+    "nombre": "Panqueques de Avena Rellenos con Carne Molida Magra o Pollo Deshebrado",
+    "ingredientes": [
+      "2 cucharadas de harina de avena",
+      "4 cucharadas de agua",
+      "1 huevo",
+      "1 pizca de sal (para panqueque salado)",
+      "Pollo deshebrado",
+      "Orégano al gusto"
+    ],
+    "tipo_comida": "almuerzo y cena",
+    "preparacion": "Licúa la harina de avena, el agua, el huevo y la sal hasta obtener una masa homogénea. Vierte en un sartén antiadherente; el panqueque está listo cuando se despega por completo del sartén. Rellena con el pollo deshebrado, enrolla y espolvorea orégano. El documento indica que la cantidad de ingredientes rinde una porción.",
+    "porciones": 1,
+    "fuente": "ALMUERZOS_Y_CENAS.pdf p.4",
+    "_archivo_origen": "04_almuerzos_cenas_diabeticos.json"
+  },
+  {
+    "nombre": "Pollo con Coliflor Gratinada",
+    "ingredientes": [
+      "200 g de pechuga de pollo (cortada en cubitos)",
+      "1 chorrito de aceite de oliva",
+      "1 cebolla mediana (en tiras finas)",
+      "2 dientes de ajo picados",
+      "Sal, pimienta negra y paprika dulce al gusto",
+      "1 taza de coliflor cocida (en floretes pequeños)",
+      "2 cucharadas de crema de ricotta (o ricotta fresca machacada)",
+      "1/4 de taza de crema ligera (10 % de grasa)",
+      "Queso mozzarella light o queso blanco rallado ligero (30-40 g)",
+      "Perejil o cebollín para finalizar"
+    ],
+    "tipo_comida": "almuerzo y cena",
+    "preparacion": "Precalienta el horno a 180 °C. Sofríe la cebolla y el ajo en aceite de oliva hasta que estén translúcidos. Agrega el pollo en cubitos, sazona con sal, pimienta y paprika, y dora ligeramente. Incorpora la coliflor cocida a fuego bajo. Mezcla la crema de ricotta con la crema ligera y añádela al pollo con coliflor. Pasa todo a un refractario, cubre con el queso rallado y hornea para gratinar de 10 a 15 minutos. Sirve espolvoreado con perejil o cebollín.",
+    "fuente": "ALMUERZOS_Y_CENAS.pdf p.5",
+    "_archivo_origen": "04_almuerzos_cenas_diabeticos.json"
+  },
+  {
+    "nombre": "Tarta de Brócoli",
+    "ingredientes": [
+      "750 g de brócoli",
+      "2 yemas de huevo",
+      "2 claras de huevo",
+      "2 cebollas pequeñas picadas",
+      "1 zanahoria",
+      "Perejil al gusto",
+      "Sal al gusto",
+      "Pimienta al gusto"
+    ],
+    "tipo_comida": "almuerzo y cena",
+    "preparacion": "Hierve ligeramente la zanahoria. Sofríe la cebolla picada y agrega la zanahoria y el brócoli; mezcla y reserva. Incorpora las yemas a la mezcla de verduras. Bate las claras a punto de nieve y agrégalas con movimientos envolventes. Hornea en un molde engrasado y enharinado hasta que esté dorada.",
+    "fuente": "ALMUERZOS_Y_CENAS.pdf p.6",
+    "_archivo_origen": "04_almuerzos_cenas_diabeticos.json"
+  },
+  {
+    "nombre": "Pastel de Arracacha con Carne",
+    "ingredientes": [
+      "Carne molida – 300 gramos",
+      "Cebolla picada – 1 pieza mediana (70 g)",
+      "Ejotes picados – 5 cucharadas soperas colmadas (100 g)",
+      "Tomate picado, sin piel ni semillas – 2 piezas medianas (200 g)",
+      "Perejil picado – 1 cucharada sopera colmada (6 g)",
+      "Aceite de oliva – 1 cucharada de postre rasa (5 g)",
+      "Sal al gusto",
+      "Claras de huevo – 2 unidades medianas (30 g) [cobertura]",
+      "Arracacha cocida y machacada – 5 unidades medianas (400 g) [cobertura]",
+      "Queso parmesano light rallado – 2 cucharadas soperas colmadas (30 g) [cobertura]",
+      "Sal al gusto [cobertura]"
+    ],
+    "tipo_comida": "almuerzo y cena",
+    "preparacion": "Sofríe la cebolla en el aceite de oliva, agrega la carne molida y dora. Añade los tomates, los ejotes y sal, y deja cocinar; retira la carne, espolvorea perejil y reserva. Para la cobertura, bate las claras a punto de nieve y mézclalas con la arracacha machacada y el queso parmesano. Coloca la mezcla sobre la carne en un refractario y hornea a 180 °C hasta dorar.",
+    "fuente": "ALMUERZOS_Y_CENAS.pdf p.7",
+    "_archivo_origen": "04_almuerzos_cenas_diabeticos.json"
+  },
+  {
+    "nombre": "Lasaña de Calabacita (Low Carb)",
+    "ingredientes": [
+      "100 gramos de carne molida de res",
+      "1/2 cebolla pequeña",
+      "2 dientes de ajo",
+      "Páprika dulce",
+      "Páprika picante",
+      "Sal al gusto",
+      "Passata de tomate",
+      "Calabacitas (cantidad no especificada, cortadas a lo largo en rebanadas)"
+    ],
+    "tipo_comida": "almuerzo y cena",
+    "preparacion": "Pica el ajo y la cebolla. Calienta una sartén con un chorrito de aceite de oliva y poca mantequilla; sofríe la cebolla y el ajo hasta dorar. Agrega la carne molida sin sal, cocina hasta que no esté cruda, agrega sal y la passata de tomate al gusto, y mezcla bien. Por separado, corta las calabacitas a lo largo con un grosor similar a pasta de lasaña, colócalas en un refractario con una pizca de sal y hornea a 200 °C durante 15 minutos para que suelten agua; reserva.",
+    "nota": "El documento solo imprime los pasos de la salsa y de la preparación de la calabacita; no incluye el paso de ensamblado final por capas ni el queso que se ve gratinado en la foto del plato terminado. Posible omisión en el PDF original.",
+    "fuente": "ALMUERZOS_Y_CENAS.pdf p.8",
+    "_archivo_origen": "04_almuerzos_cenas_diabeticos.json"
+  },
+  {
+    "nombre": "Rollitos de Col",
+    "ingredientes": [
+      "500 g de carne molida magra",
+      "10 hojas de col",
+      "4 cucharadas de arroz integral",
+      "1/2 cebolla picada",
+      "3 dientes de ajo machacados",
+      "Pimienta negra al gusto",
+      "Condimentos al gusto"
+    ],
+    "tipo_comida": "almuerzo y cena",
+    "preparacion": "Retira los tallos de la col, lávala y cocínala en agua hirviendo tapada durante 5 minutos; escurre y reserva. Cocina el arroz integral al dente. Sofríe la carne molida con el ajo, la cebolla y los condimentos, y agrégale el arroz cocido. Rellena las hojas de col con la mezcla, cierra las puntas (atando con hilo de cocina si es necesario) y cuece los rollitos en agua hirviendo durante 50 minutos. Sirve con salsa de tomate.",
+    "fuente": "ALMUERZOS_Y_CENAS.pdf p.9",
+    "_archivo_origen": "04_almuerzos_cenas_diabeticos.json"
+  },
+  {
+    "nombre": "Ñoquis de Calabaza",
+    "ingredientes": [
+      "Calabaza de castilla – 6 cucharadas soperas colmadas",
+      "Harina de arroz integral / harina de avena – 1 1/2 cucharadas soperas",
+      "Harina de linaza dorada – 1 cucharada de postre",
+      "Sal al gusto",
+      "Pimienta negra al gusto",
+      "Un chorrito de aceite de oliva",
+      "Romero al gusto",
+      "Nuez moscada al gusto"
+    ],
+    "tipo_comida": "almuerzo y cena",
+    "preparacion": "Cuece la calabaza hasta que esté ligeramente suave, retírala del agua y tritúrala hasta hacer puré. Agrega los ingredientes secos y sazona con pimienta negra, nuez moscada, aceite de oliva y sal. Mezcla hasta formar una masa firme que permita hacer bolitas. Engrasa una sartén con muy poca mantequilla, sella las bolitas hasta dorar ligeramente (también puede hacerse en horno). Se sugiere servir con salsa de tomate casera, passata de tomate o salsa blanca de castañas/crema de leche light.",
+    "fuente": "ALMUERZOS_Y_CENAS.pdf p.10",
+    "_archivo_origen": "04_almuerzos_cenas_diabeticos.json"
+  },
+  {
+    "nombre": "Tabulé",
+    "ingredientes": [
+      "3 manojos grandes de perejil",
+      "1 manojo de hierbabuena",
+      "4 tomates sin semillas, picados",
+      "2 pepinos picados en cubos",
+      "1 cebolla picada",
+      "Jugo de 2 limones",
+      "4 cucharadas de quinoa"
+    ],
+    "tipo_comida": "almuerzo y cena",
+    "preparacion": "Hierve 500 ml de agua con sal, agrega la quinoa, baja el fuego y cocina 10 minutos; escurre. Mezcla todos los ingredientes y sazona al gusto.",
+    "fuente": "ALMUERZOS_Y_CENAS.pdf p.11",
+    "_archivo_origen": "04_almuerzos_cenas_diabeticos.json"
+  },
+  {
+    "nombre": "Suflé de Puerro con Ricotta",
+    "ingredientes": [
+      "5 puerros",
+      "2 huevos enteros",
+      "3 claras de huevo",
+      "8 cucharadas soperas de crema de ricotta",
+      "Cebollas",
+      "Tomates picados en cubitos",
+      "Perejil",
+      "Sal marina",
+      "Pimienta negra",
+      "Hierbas finas",
+      "Nuez moscada al gusto",
+      "1 cucharada de polvo para hornear",
+      "1 cucharada de avena"
+    ],
+    "tipo_comida": "almuerzo y cena",
+    "preparacion": "Precalienta el horno y engrasa un molde mediano con aceite. Corta el puerro en rodajas y reserva. Bate los huevos hasta duplicar su volumen, sazona y agrega la crema de ricotta y la avena, batiendo un poco más. Añade las cebollas y los tomates bien picados, incorpora el polvo para hornear y mezcla. Vierte la masa en el molde, distribuye el puerro y las cebollitas encima, y hornea a temperatura alta durante aproximadamente 40 minutos.",
+    "tiempo_prep_min": 40,
+    "fuente": "ALMUERZOS_Y_CENAS.pdf p.12",
+    "_archivo_origen": "04_almuerzos_cenas_diabeticos.json"
+  },
+  {
+    "nombre": "Carne Molida a la Parmesana",
+    "ingredientes": [
+      "Carne molida de res magra – 600 g",
+      "Albahaca – 1 cucharada colmada (6 g)",
+      "Pimienta negra – 1 cucharadita (1 g)",
+      "Ajo – 1 diente (3 g)",
+      "Tomate (sin semillas y picado) – 1 unidad mediana (100 g)",
+      "Cebollín (picado) – 1 cucharada (2.5 g)",
+      "Harina de garbanzo – 1 taza [para empanizar]",
+      "Huevo de gallina – 1 unidad mediana (50 g) [para empanizar]",
+      "Avena en hojuelas finas – 5 cucharadas colmadas (75 g) [para empanizar]",
+      "Queso ricotta (en rebanadas) – 100 gramos (100 g) [cobertura]",
+      "Salsa de tomate casera o industrializada – 4 cucharadas arroceras (180 g) [cobertura]",
+      "Orégano (para espolvorear) – 1 cucharadita colmada (4 g) [cobertura]"
+    ],
+    "tipo_comida": "almuerzo y cena",
+    "preparacion": "Sazona la carne molida con ajo, pimienta negra, sal y albahaca; mezcla con el tomate y el cebollín. Forma 8 bistecs y empanízalos pasándolos por huevo, harina de garbanzo y avena. Deja reposar 30 minutos en refrigeración. Hornea sobre charola aceitada a 180 °C, dorando un lado a la vez. Cubre con ricotta y salsa de tomate, espolvorea orégano y hornea 20 minutos más. Puede acompañarse con salsa de tomate casera, passata de tomate o salsa blanca de castañas/crema de leche light.",
+    "nota": "El modo de preparación indica sazonar con sal, pero la lista de ingredientes no incluye sal de forma explícita.",
+    "fuente": "ALMUERZOS_Y_CENAS.pdf p.13",
+    "_archivo_origen": "04_almuerzos_cenas_diabeticos.json"
+  },
+  {
+    "nombre": "Calabacitas Rellenas",
+    "ingredientes": [
+      "6 calabacitas verdes cortadas a la mitad",
+      "300 g de pechuga de pollo cocida y deshebrada",
+      "Sal al gusto",
+      "Salsa de tomate casera",
+      "1 cebolla",
+      "Ricotta para rallar"
+    ],
+    "tipo_comida": "almuerzo y cena",
+    "preparacion": "Corta las calabacitas a la mitad y cuécelas en microondas 5 minutos hasta suavizar; retira las semillas y reserva las barquitas. Sofríe la cebolla en aceite de oliva, agrega el pollo deshebrado y dora. Sazona con sal y hierbas al gusto, agrega salsa de tomate casera y hierve 5 minutos. Rellena las calabacitas con la mezcla, cubre con ricotta rallada y hornea a temperatura media 20 minutos.",
+    "fuente": "ALMUERZOS_Y_CENAS.pdf p.14",
+    "_archivo_origen": "04_almuerzos_cenas_diabeticos.json"
+  },
+  {
+    "nombre": "Panqueques con Espinaca",
+    "ingredientes": [
+      "1/2 taza de arroz integral",
+      "2 cucharadas de zanahoria rallada",
+      "2 cucharadas de brócoli picado",
+      "1 cucharada de col picada en tiras",
+      "1 cebolla picada",
+      "2 dientes de ajo",
+      "1 pizca de sal",
+      "1 pizca de pimienta negra",
+      "1 chorrito de aceite de oliva",
+      "1 manojo de espinaca cortada en tiras [relleno]",
+      "1 diente de ajo picado [relleno]",
+      "1 cucharadita de aceite [relleno]",
+      "100 gramos de queso blanco cortado en cubos [relleno]",
+      "Sal al gusto [relleno]"
+    ],
+    "tipo_comida": "almuerzo y cena",
+    "preparacion": "Mezcla todos los ingredientes de la masa con un batidor. En un sartén antiadherente, extiende dos cucharadas de la mezcla y cocina a fuego medio hasta dorar por ambos lados; repite hasta terminar la masa. Para el relleno, sofríe la espinaca en aceite con ajo, sazona con sal; cuando esté cocida agrega los cubos de queso y mezcla. Rellena los panqueques y sirve.",
+    "fuente": "ALMUERZOS_Y_CENAS.pdf p.15",
+    "_archivo_origen": "04_almuerzos_cenas_diabeticos.json"
+  },
+  {
+    "nombre": "Escondidinho de Camote",
+    "ingredientes": [
+      "2 camotes grandes",
+      "400 g de pechuga de pollo en cubos",
+      "2 latas de tomate pelado",
+      "2 dientes de ajo",
+      "3 cucharadas de crema de ricota sin lactosa",
+      "Hojitas de tomillo (o la hierba que prefieras, como albahaca, que también queda muy rica)",
+      "2 cucharadas de aceite de oliva",
+      "Sal al gusto"
+    ],
+    "tipo_comida": "almuerzo y cena",
+    "preparacion": "Cuece el camote. Sella el pollo en aceite de oliva, agrega el ajo machacado y sal; añade el tomate pelado y las hierbas, y deja espesar la salsa. Haz puré de los camotes con un poco del agua de cocción y mezcla con la crema de ricota. En un refractario coloca el pollo con la salsa y cubre con el puré. Hornea 15 minutos o hasta que el puré se dore por encima.",
+    "tiempo_prep_min": 15,
+    "fuente": "ALMUERZOS_Y_CENAS.pdf p.16",
+    "_archivo_origen": "04_almuerzos_cenas_diabeticos.json"
+  },
+  {
+    "nombre": "Ensalada de Garbanzos",
+    "ingredientes": [
+      "1 taza de garbanzos",
+      "1 taza de jitomate cherry en rodajas",
+      "1/4 de taza de cebolla morada picada",
+      "1/2 taza de perejil picado",
+      "1/2 taza de pepino picado",
+      "1 cucharada de aceite de oliva",
+      "1 cucharada de jugo de limón",
+      "Sal al gusto",
+      "Pimienta negra al gusto"
+    ],
+    "tipo_comida": "almuerzo y cena",
+    "preparacion": "Cocina los garbanzos hasta que estén suaves y deja enfriar. Mezcla todos los ingredientes sólidos en un recipiente y sazona con jugo de limón, aceite de oliva, sal y pimienta. Mezcla bien y sirve fría o tibia.",
+    "fuente": "ALMUERZOS_Y_CENAS.pdf p.17",
+    "_archivo_origen": "04_almuerzos_cenas_diabeticos.json"
+  },
+  {
+    "nombre": "Fricasé de Pollo Light",
+    "ingredientes": [
+      "1/2 pechuga de pollo",
+      "1/2 cebolla picada",
+      "2 dientes de ajo",
+      "2 cucharadas de queso crema light",
+      "1 vaso de yogur natural descremado",
+      "Queso blanco rallado",
+      "Sal al gusto",
+      "Pimienta negra al gusto",
+      "Perejil al gusto"
+    ],
+    "tipo_comida": "almuerzo y cena",
+    "preparacion": "Cocina la pechuga de pollo en olla de presión con agua 30 minutos; escurre y deshebra. Sofríe la cebolla y el ajo, agrega el pollo deshebrado, sazona con sal, pimienta y perejil, cocina unos minutos y añade el yogur mezclando bien. Vierte en un refractario, cubre con queso crema y después queso blanco rallado, y gratina en el horno unos minutos. Sirve de inmediato acompañado de arroz integral o camote y ensalada.",
+    "nota": "El paso 2 de la preparación menciona sofreír en aceite de oliva, ingrediente que no aparece listado en los ingredientes.",
+    "fuente": "ALMUERZOS_Y_CENAS.pdf p.18",
+    "_archivo_origen": "04_almuerzos_cenas_diabeticos.json"
+  },
+  {
+    "nombre": "Berenjena Horneada",
+    "ingredientes": [
+      "2 huevos",
+      "2 berenjenas",
+      "1 taza de harina de almendras",
+      "1 taza de queso parmesano rallado"
+    ],
+    "tipo_comida": "almuerzo y cena",
+    "preparacion": "Bate los huevos. Corta las berenjenas en rodajas finas. Mezcla el queso con la harina de almendras. Pasa las rodajas por el huevo y después por la mezcla de queso y harina. Coloca en una charola para horno (sin necesidad de engrasarla) y hornea precalentado durante 40 minutos, volteando a la mitad del tiempo.",
+    "tiempo_prep_min": 40,
+    "fuente": "ALMUERZOS_Y_CENAS.pdf p.19",
+    "_archivo_origen": "04_almuerzos_cenas_diabeticos.json"
+  },
+  {
+    "nombre": "Filete de Merluza Empanizado con Avena",
+    "ingredientes": [
+      "Filete de merluza – cantidad al gusto",
+      "Cebolla picada – 1 unidad mediana (70 g)",
+      "Ejotes picados – 5 cucharadas soperas colmadas (100 g)",
+      "Tomate sin piel y sin semillas, picado – 2 unidades medianas (200 g)",
+      "Perejil picado – 1 cucharada sopera colmada (6 g)",
+      "Aceite de oliva – 1 cucharada de postre rasa (5 g)",
+      "Sal al gusto",
+      "Clara de huevo – 2 unidades medianas (30 g) [para empanizar]",
+      "Avena en hojuelas finas – 1 taza (120 g) [para empanizar]",
+      "Harina de maíz – 1/2 taza (60 g) [para empanizar]",
+      "Aceite de oliva – 2 cucharadas soperas (16 g) [para empanizar]"
+    ],
+    "tipo_comida": "almuerzo y cena",
+    "preparacion": "Según el texto impreso: sofríe la cebolla en aceite, agrega el pescado, sal y salsa de tomate, y cocina hasta que el pescado se deshaga; añade leche y, al hervir, agrega harina, mezclando hasta formar una masa que se despegue de la olla; enfría en refrigerador, extiende la masa y corta con forma de filetes; pasa por claras batidas, empaniza con avena y harina de maíz, coloca en charola aceitada y hornea a 200 °C unos 20 minutos, volteando a la mitad.",
+    "nota": "El modo de preparación impreso menciona 'salsa de tomate' y 'leche', ingredientes que no aparecen en la lista de ingredientes de esta receta, y describe formar una masa/puré de pescado en vez de empanizar el filete entero como indica el título. Parece un error de plantilla o copiado del texto en el PDF original; requiere revisión del nutricionista antes de publicar.",
+    "fuente": "ALMUERZOS_Y_CENAS.pdf p.20",
+    "_archivo_origen": "04_almuerzos_cenas_diabeticos.json"
+  },
+  {
+    "nombre": "Croquetas de Pescado",
+    "ingredientes": [
+      "Filete de badejo – 2 filetes pequeños (200 g)",
+      "Harina de garbanzo – 1/2 taza",
+      "Huevo – 1 unidad mediana (50 g)",
+      "Pimienta negra molida – 1 cucharadita cafetera (1 g), o al gusto",
+      "Cebolla en trozos – 1/2 pieza mediana (35 g)",
+      "Cilantro picado – 1 cucharada sopera colmada (5 g)",
+      "Perejil picado – 2 cucharadas soperas colmadas (8 g)",
+      "Leche entera – 1/4 de taza (50 ml)",
+      "Sal al gusto",
+      "Aceite de oliva para engrasar"
+    ],
+    "tipo_comida": "almuerzo y cena",
+    "preparacion": "Coloca todos los ingredientes (excepto el aceite de oliva) en un procesador y procesa hasta obtener una mezcla homogénea. Forma 10 croquetas, colócalas en una charola forrada con papel aluminio y engrasada con aceite de oliva, y hornea 15 minutos, volteando las croquetas para que se cocinen por ambos lados.",
+    "tiempo_prep_min": 15,
+    "fuente": "ALMUERZOS_Y_CENAS.pdf p.21",
+    "_archivo_origen": "04_almuerzos_cenas_diabeticos.json"
+  },
+  {
+    "nombre": "Ñoquis Integrales de Camote",
+    "ingredientes": [
+      "2 tazas de camote machacado",
+      "1 huevo",
+      "2 cucharadas de harina de trigo 100% integral",
+      "aceite de oliva extra virgen (un chorrito, para que no se pegue)",
+      "sal y pimienta negra al gusto"
+    ],
+    "tipo_comida": "almuerzo/cena",
+    "preparacion": "Hornear el camote envuelto en papel aluminio hasta que esté muy suave. Mezclar la pulpa con el huevo, la harina, la sal y la pimienta hasta formar una masa homogénea, agregando más harina si hace falta. Formar un cilindro sobre una superficie engrasada y cortar los ñoquis. Cocinar en agua hirviendo hasta que suban a la superficie, pasarlos a agua muy fría (reservando 1/2 taza del agua de cocción) y luego dorarlos en sartén antiadherente con un chorrito de aceite. Acompañar con una salsa de preferencia.",
+    "porciones": 4,
+    "tiempo_prep_min": 50,
+    "fuente": "BONOS_ALMUERZOS_Y_CENAS_SALUDABLES.pdf p.2",
+    "_archivo_origen": "05_bonos_almuerzos_cenas_saludables.json"
+  },
+  {
+    "nombre": "Lomo con Pimiento",
+    "ingredientes": [
+      "2 pimientos rojos y 2 amarillos",
+      "1 kg de cebolla",
+      "2 dientes grandes de ajo",
+      "3 cucharadas de aceite de coco o aceite de oliva",
+      "1 cucharadita de romero seco",
+      "pimienta negra al gusto",
+      "4 cucharadas más 2 cucharaditas de vinagre de manzana",
+      "4 bisteces de lomo"
+    ],
+    "tipo_comida": "almuerzo/cena",
+    "preparacion": "Cortar los pimientos y la cebolla en rodajas finas, separar los aros de cebolla y machacar el ajo. Calentar el aceite y sofreír el pimiento, la cebolla, el ajo y el romero a fuego bajo unos 15 minutos hasta que el pimiento esté suave; sazonar con pimienta. Agregar el vinagre, tapar y cocinar 15 minutos más. Asar los bisteces en una parrilla muy caliente unos 7 minutos por lado, rociar con 1/2 cucharadita de vinagre cada uno y servir acompañados de la salsa de pimiento con cebolla.",
+    "porciones": 4,
+    "kcal_porcion": 512.6,
+    "tiempo_prep_min": 60,
+    "fuente": "BONOS_ALMUERZOS_Y_CENAS_SALUDABLES.pdf p.3",
+    "_archivo_origen": "05_bonos_almuerzos_cenas_saludables.json"
+  },
+  {
+    "nombre": "Albóndigas",
+    "ingredientes": [
+      "400 g de carne magra molida",
+      "100 g de carne de cerdo magra molida",
+      "1/2 taza de arroz integral cocido",
+      "1 cebolla finamente picada",
+      "4 galletas integrales saladas molidas",
+      "1 clara de huevo",
+      "1/2 cucharadita de paprika",
+      "sal y pimienta al gusto",
+      "1 lata de tomates sin piel (para la salsa)",
+      "3 cucharadas de catsup sin azúcar (para la salsa)",
+      "algunas gotas de salsa inglesa (para la salsa)",
+      "aceite de coco para engrasar (para la salsa)"
+    ],
+    "tipo_comida": "almuerzo/cena",
+    "preparacion": "Mezclar las carnes con la cebolla, el arroz y las galletas, amasando hasta obtener una masa homogénea. Agregar la clara, sazonar con sal y pimienta, y formar albóndigas del tamaño de un limón; colocarlas en un refractario engrasado con aceite de coco. Para la salsa, mezclar los tomates con el catsup, agregar unas gotas de salsa inglesa y sazonar. Bañar las albóndigas con la salsa y hornear a 180°C durante unos 40 minutos. Servir acompañadas de una ensalada.",
+    "porciones": 8,
+    "kcal_porcion": 140.0,
+    "tiempo_prep_min": 65,
+    "fuente": "BONOS_ALMUERZOS_Y_CENAS_SALUDABLES.pdf p.4",
+    "_archivo_origen": "05_bonos_almuerzos_cenas_saludables.json"
+  },
+  {
+    "nombre": "Pechuga de Pollo con Manzana",
+    "ingredientes": [
+      "4 pechugas de pollo sin piel a la mitad",
+      "3 mandioquinhas en rodajas de 1 cm",
+      "1 cebolla mediana en rodajas",
+      "1/2 taza de caldo de pollo",
+      "1 cucharadita de mostaza en polvo",
+      "1/2 cucharadita de sal",
+      "1/4 de cucharadita de nuez moscada",
+      "1/8 de cucharadita de pimienta negra",
+      "1 manzana en rebanadas",
+      "2 cucharadas de perejil picado"
+    ],
+    "tipo_comida": "almuerzo/cena",
+    "preparacion": "Freír las pechugas en un sartén amplio engrasado hasta que doren por ambos lados; bajar a fuego medio y cubrir con la mandioquinha y la cebolla. Mezclar el caldo de pollo con la mostaza, la sal, la nuez moscada y la pimienta, y verter sobre el sartén. Dejar hervir, bajar el fuego, tapar y cocinar hasta que las pechugas estén suaves. Destapar, colocar la manzana encima, tapar de nuevo y cocinar 3 minutos más. Retirar del fuego, espolvorear el perejil y servir.",
+    "porciones": 4,
+    "kcal_porcion": 399.8,
+    "tiempo_prep_min": 60,
+    "fuente": "BONOS_ALMUERZOS_Y_CENAS_SALUDABLES.pdf p.5",
+    "_archivo_origen": "05_bonos_almuerzos_cenas_saludables.json"
+  },
+  {
+    "nombre": "Pasta Integral con Verduras",
+    "ingredientes": [
+      "500 g de pasta espiral integral",
+      "1 calabacita mediana picada",
+      "2 jitomates picados",
+      "1 cucharada de albahaca",
+      "1 zanahoria mediana picada",
+      "1 cebolla mediana picada",
+      "1 cucharada de cebollín picado",
+      "orégano al gusto",
+      "sal y pimienta negra al gusto"
+    ],
+    "tipo_comida": "almuerzo/cena",
+    "preparacion": "Cocinar la pasta en agua con sal y un poco de aceite según las instrucciones del paquete; escurrir y reservar. En otra olla, agregar un poco de agua y añadir la cebolla, la calabacita, la zanahoria, los jitomates y las hierbas; dejar cocinar. Agregar el cebollín y sazonar con sal y pimienta negra al gusto. Colocar la pasta en un refractario, cubrir con la salsa por encima, espolvorear orégano al gusto y servir enseguida.",
+    "porciones": 4,
+    "tiempo_prep_min": 50,
+    "fuente": "BONOS_ALMUERZOS_Y_CENAS_SALUDABLES.pdf p.6",
+    "_archivo_origen": "05_bonos_almuerzos_cenas_saludables.json"
+  },
+  {
+    "nombre": "Ñoquis de Papa",
+    "ingredientes": [
+      "5 papas pequeñas",
+      "2 cucharadas de mantequilla",
+      "2 y 1/2 tazas de ricota",
+      "2 cucharadas de harina de avena",
+      "2 cucharadas de fibra de trigo",
+      "1 huevo",
+      "3 tazas de hojas de espinaca",
+      "1 cucharada de aceite de oliva",
+      "2 cucharaditas de sal",
+      "1/2 cucharadita de pimienta negra",
+      "1/2 cucharadita de nuez moscada",
+      "12 vasos de agua"
+    ],
+    "tipo_comida": "almuerzo/cena",
+    "preparacion": "Pelar y cortar las papas; cocerlas en una olla con agua hirviendo (6 vasos) durante 15 minutos a fuego alto, pasarlas por el prensapapas y reservar. Desmoronar la ricota con un tenedor hasta obtener una textura arenosa; reservar. Retirar las hojas de los tallos de espinaca, lavarlas y licuarlas con la mantequilla, el huevo y el aceite de oliva durante 1 minuto. En un tazón, mezclar el licuado con la harina de avena, la fibra de trigo, las papas y la ricota, y amasar hasta obtener una masa homogénea. Agregar la sal, la pimienta negra y la nuez moscada, y volver a mezclar; formar tiras con la masa y cortarlas en trozos pequeños, y cocinarlos en una olla con agua hirviendo a fuego bajo.",
+    "porciones": 4,
+    "kcal_porcion": 171.0,
+    "tiempo_prep_min": 100,
+    "fuente": "BONOS_ALMUERZOS_Y_CENAS_SALUDABLES.pdf p.7",
+    "nota": "El PDF corta la ficha de esta receta en el paso 10 (olla con agua hirviendo); no se muestran pasos finales de cocción/escurrido/servido como en recetas similares del libro.",
+    "_archivo_origen": "05_bonos_almuerzos_cenas_saludables.json"
+  },
+  {
+    "nombre": "Rosbif con Hierbas Verdes",
+    "ingredientes": [
+      "1 kg de filete mignon o contrafilete",
+      "1 diente de ajo machacado",
+      "2 cebollas en rodajas",
+      "2 pimientos verdes en cubitos",
+      "1 cucharada de perejil picado",
+      "1 cucharada de albahaca picada",
+      "1 cucharada de hierbabuena picada",
+      "3 cucharadas de vino blanco light",
+      "sal y pimienta negra al gusto",
+      "4 cucharadas de mantequilla",
+      "3 ramitos de brócoli"
+    ],
+    "tipo_comida": "almuerzo/cena",
+    "preparacion": "Lavar y secar el filete, colocarlo en un recipiente y sazonarlo con el ajo, la cebolla, los pimientos, las hierbas verdes, el vino, la sal y la pimienta; dejar marinar alrededor de 1 hora o más. Sacar el filete del adobo y amarrarlo con un cordel para que conserve la forma. Derretir la mantequilla, agregar el filete y dorarlo por todos lados; cuando esté dorado, agregar poco a poco la marinada de ajo. Cocinar hasta que la superficie esté más o menos dorada (unos 30 minutos). Retirar del fuego, quitar el cordel y cortar el rosbif en rebanadas delgadas. Acomodar en un platón, bañar con la salsa formada en la sartén y decorar con los brócolis cocidos en agua con sal, o con cebollín, pimiento rojo y romero.",
+    "porciones": 8,
+    "kcal_porcion": 145.7,
+    "tiempo_prep_min": 120,
+    "fuente": "BONOS_ALMUERZOS_Y_CENAS_SALUDABLES.pdf p.8",
+    "_archivo_origen": "05_bonos_almuerzos_cenas_saludables.json"
+  },
+  {
+    "nombre": "Bacalao al Horno",
+    "ingredientes": [
+      "450 g de bacalao desalado",
+      "1 pimiento rojo en rodajas",
+      "1/2 taza de aceite de oliva",
+      "2 cucharadas de perejil",
+      "3 cebollas en rodajas",
+      "3 jitomates sin piel cortados en rebanadas",
+      "aceitunas al gusto",
+      "sal y pimienta negra al gusto"
+    ],
+    "tipo_comida": "almuerzo/cena",
+    "preparacion": "Cortar las cebollas, los jitomates y el pimiento en rodajas. Llevar el bacalao ya desalado a una olla, cubrirlo con agua y dejarlo hervir cuidando que no se ablande demasiado; retirarlo de la olla. En un refractario, colocar una capa de cebolla, una de pimiento, una de bacalao y una de jitomates. Agregar aceitunas al gusto, espolvorear con el perejil y sazonar con sal y pimienta negra al gusto, cuidando no salar de más. Rociar con el aceite de oliva y meter al horno precalentado durante cerca de 30 minutos.",
+    "porciones": 4,
+    "tiempo_prep_min": 65,
+    "fuente": "BONOS_ALMUERZOS_Y_CENAS_SALUDABLES.pdf p.9",
+    "_archivo_origen": "05_bonos_almuerzos_cenas_saludables.json"
+  },
+  {
+    "nombre": "Asado de Olla",
+    "ingredientes": [
+      "1 lagarto",
+      "sal y pimienta negra al gusto",
+      "3 dientes de ajo machacados",
+      "1/2 taza de aceituna negra picada",
+      "1/2 taza de mayonesa light",
+      "2 tazas de vino blanco light",
+      "1/4 de taza de mantequilla",
+      "2 tazas de agua hirviendo",
+      "1 lata de crema de leche light"
+    ],
+    "tipo_comida": "almuerzo/cena",
+    "preparacion": "Retirar el exceso de grasa de la carne y sazonarla con sal, pimienta y ajo, tallando bien. Mezclar la aceituna con la mayonesa y rellenar una abertura hecha a lo largo de la carne. Rociar con la mitad del vino y dejar reposar 15 minutos. Untar una olla con la mantequilla y llevarla al fuego; cuando esté caliente, colocar la carne y dorarla por todos lados. Agregar el agua, tapar la olla y cocinar durante 1h30, bañando la carne algunas veces con el líquido que se forme (agregando más agua caliente si hace falta). Retirar la carne, cortarla en rebanadas y reservar. Agregar el resto del vino a la salsa formada y cocinar unos 10 minutos para reducirla; apagar el fuego, agregar la crema de leche y mezclar bien. Servir la carne acompañada de la salsa.",
+    "porciones": 8,
+    "kcal_porcion": 575.9,
+    "tiempo_prep_min": 160,
+    "fuente": "BONOS_ALMUERZOS_Y_CENAS_SALUDABLES.pdf p.10",
+    "_archivo_origen": "05_bonos_almuerzos_cenas_saludables.json"
+  },
+  {
+    "nombre": "Jugo Detox de Maracuyá",
+    "ingredientes": [
+      "2 hojas de col rizada picadas",
+      "Jugo de 1 naranja",
+      "1 maracuyá",
+      "1 cucharada de postre de linaza",
+      "Endulzante (opcional)",
+      "Hielo al gusto"
+    ],
+    "tipo_comida": "bebida",
+    "preparacion": "Licuar todos los ingredientes y beberlo sin colar.",
+    "fuente": "BONOS_ALMUERZOS_Y_CENAS_SALUDABLES.pdf p.12",
+    "_archivo_origen": "05_bonos_almuerzos_cenas_saludables.json"
+  },
+  {
+    "nombre": "Jugo Detox de Tomate",
+    "ingredientes": [
+      "150 ml de jugo de tomate listo",
+      "25 ml de jugo de limón",
+      "Agua mineral con gas"
+    ],
+    "tipo_comida": "bebida",
+    "preparacion": "Mezclar los ingredientes en un vaso y agregar hielo al momento de beber.",
+    "fuente": "BONOS_ALMUERZOS_Y_CENAS_SALUDABLES.pdf p.12",
+    "_archivo_origen": "05_bonos_almuerzos_cenas_saludables.json"
+  },
+  {
+    "nombre": "Ñoque Integral de Batata Dulce",
+    "ingredientes": [
+      "2 tazas de batata dulce amasada",
+      "1 huevo",
+      "2 cucharadas de sopa de harina de trigo 100% integral",
+      "aceite de oliva extra virgen (un hilo, para que no se pegue)",
+      "sal y pimienta al gusto"
+    ],
+    "tipo_comida": "almuerzo/cena",
+    "preparacion": "Cocinar la batata dulce envuelta en papel aluminio hasta que esté bien tierna para poder retirar fácilmente la pulpa. Mezclar la batata dulce con el huevo, la harina, la sal y la pimienta del reino hasta formar una masa homogénea; si es necesario, agregar más harina (¡de a poco!) hasta que sea posible moldear. Con la masa, hacer una 'cobrita' sobre una superficie enharinada y cortar los ñoques. Cocinarlos en una olla con agua hirviendo hasta que suban a la superficie; retirarlos con una espumadera y pasarlos a un recipiente con agua bien fría (o con cubos de hielo), reservando 1/2 taza del agua de cocción. Una vez cocidos todos, calentar bien una sartén antiadherente, agregar un chorrito de aceite y saltear los ñoques hasta que se doren a gusto. Servir con la salsa de preferencia. Tip: se pueden preparar con anticipación y congelar en bandeja con harina, luego guardar en bolsas herméticas.",
+    "porciones": 4,
+    "tiempo_prep_min": 50,
+    "fuente": "BONOS_ALMUERZOS_Y_CENAS_SALUDABLES.pdf p.13",
+    "_archivo_origen": "05_bonos_almuerzos_cenas_saludables.json"
+  },
+  {
+    "nombre": "Rollitos Campiranos",
+    "ingredientes": [
+      "6 hojas de col",
+      "1 1/2 taza de té de caldo de verduras \"0% de grasa\" (para la salsa)",
+      "1/2 taza (té) de puré de tomate (para la salsa)",
+      "Perejil picado, opcional (para la salsa)",
+      "200 g de carne molida magra (para el relleno)",
+      "1/2 cebolla rallada (para el relleno)",
+      "1/2 lata de elote (para el relleno)",
+      "1 cucharada de perejil picado (para el relleno)",
+      "1 cucharadita de sal (para el relleno)"
+    ],
+    "tipo_comida": "almuerzo/cena",
+    "preparacion": "Cortar cada hoja de col por la mitad y escaldarlas en agua hirviendo; reservar. Para el relleno, mezclar todos sus ingredientes y colocar un poco sobre cada mitad de hoja de col, enrollándolas como un puro. Para la salsa, mezclar sus ingredientes. En una olla, acomodar los rollitos uno al lado del otro y bañarlos con la salsa; tapar la olla y cocinar a fuego bajo durante aproximadamente 30 minutos. Espolvorear el perejil y servir. Se recomienda servir caliente con arroz integral o una ensalada fresca.",
+    "porciones": 6,
+    "kcal_porcion": 70.0,
+    "tiempo_prep_min": 60,
+    "fuente": "BONOS_ALMUERZOS_Y_CENAS_SALUDABLES.pdf p.14",
+    "_archivo_origen": "05_bonos_almuerzos_cenas_saludables.json"
+  },
+  {
+    "nombre": "Coliflor al Horno",
+    "ingredientes": [
+      "500 g de coliflor lavada y separada en ramilletes",
+      "500 ml de agua",
+      "1 sobre de caldo de carne en polvo",
+      "1 tomate sin semillas ni piel, cortado en rebanadas finas",
+      "2 huevos",
+      "2 cucharadas de leche descremada",
+      "2 cucharadas de queso parmesano light rallado",
+      "sal al gusto",
+      "2 cucharadas de perejil",
+      "1 cucharada de finas hierbas",
+      "200 g de champiñones en conserva cortados en rebanadas",
+      "1 cucharada de harina de almendra o hojuelas de trigo"
+    ],
+    "tipo_comida": "almuerzo/cena",
+    "preparacion": "Cocinar la coliflor en agua sazonada con caldo de carne. Escurrir y colocarla en un refractario. Distribuir las tiras de tomate sobre la coliflor. Batir los huevos hasta que espumen; retirar de la batidora y agregar la leche, el queso, la sal, el perejil, las hierbas y los champiñones. Colocar esta mezcla sobre la coliflor. Espolvorear la harina y llevar al horno precalentado (200°C) durante aproximadamente 20 minutos. Servir caliente y disfrutar con arroz integral o una ensalada fresca.",
+    "kcal_porcion": 41.13,
+    "tiempo_prep_min": 60,
+    "fuente": "BONOS_ALMUERZOS_Y_CENAS_SALUDABLES.pdf p.15",
+    "nota": "El PDF indica 'PORCIÓN 120 G (MEDIDA CASERA)' en lugar de un número de porciones por receta, por lo que el campo 'porciones' se omitió.",
+    "_archivo_origen": "05_bonos_almuerzos_cenas_saludables.json"
+  },
+  {
+    "nombre": "Quibe de Verduras",
+    "ingredientes": [
+      "200 g de trigo para quibe",
+      "200 g de calabacitas verdes",
+      "200 g de zanahorias",
+      "200 g de brócoli",
+      "200 g de palmito",
+      "200 g de champiñón",
+      "3 cucharadas de menta",
+      "3 cucharadas de cebolla",
+      "salsa de soya light para pincelar"
+    ],
+    "tipo_comida": "almuerzo/cena",
+    "preparacion": "Dejar el trigo en remojo en agua con sal durante dos horas y luego escurrirlo. Pelar las calabacitas, cortarlas (aprovechando también el centro), y sofreírlas rápidamente con ajo y aceite a fuego alto; agregar sal, dejando las calabacitas al dente o a la consistencia preferida, y reservar. Cocinar las zanahorias, también cortadas en cubitos, con sal y ajo. Hervir agua y agregar el brócoli (sin sal, para que no cambie de color). Hervir los palmitos en agua con sal por al menos cinco minutos y cortarlos en trozos pequeños. Cortar los champiñones y mezclar muy bien todos los ingredientes con el trigo, agregando la cebolla y la menta; reservar algunas hojitas para decorar. Pincelar con salsa de soya light y llevar al horno unos minutos para dorar. Retirar y decorar al gusto.",
+    "porciones": 8,
+    "kcal_porcion": 35.0,
+    "tiempo_prep_min": 60,
+    "fuente": "BONOS_ALMUERZOS_Y_CENAS_SALUDABLES.pdf p.16",
+    "_archivo_origen": "05_bonos_almuerzos_cenas_saludables.json"
+  },
+  {
+    "nombre": "Sopa Crema de Ejote",
+    "ingredientes": [
+      "400 gramos de ejote natural",
+      "100 gramos de filete de pollo",
+      "3 unidades de diente de ajo",
+      "1 unidad de cebolla picada",
+      "2 cucharaditas de orégano deshidratado",
+      "1 cucharada de aceite de oliva",
+      "2 1/2 cucharadas de fécula de maíz",
+      "240 mililitros de leche descremada",
+      "2 cucharadas de salsa de tomate casera",
+      "2 1/2 gramos de pimienta cayena (dedo de moça)",
+      "1 1/2 litros de agua caliente"
+    ],
+    "tipo_comida": "almuerzo/cena",
+    "preparacion": "Lavar y desinfectar los ejotes, la cebolla, la pimienta y los dientes de ajo; retirar el hilo lateral de los ejotes si lo tienen y cortarlos en 3 partes, pelar y picar la cebolla y la pimienta (sin semillas), y pelar y exprimir los ajos. Sazonar el pollo de la forma habitual, asarlo y luego deshebrarlo. Sofreír durante 1 minuto en el aceite la cebolla, los ajos y el orégano. Agregar el agua caliente y los ejotes. Añadir la fécula disuelta en la leche, agregar el pollo, una pizca de sal, la salsa de tomate y la pimienta, y cocinar a fuego medio durante 25 minutos (si se desea más cremosa, aumentar un poco la fécula). Servir enseguida.",
+    "kcal_porcion": 44.3,
+    "tiempo_prep_min": 60,
+    "fuente": "BONOS_ALMUERZOS_Y_CENAS_SALUDABLES.pdf p.17",
+    "nota": "El PDF indica 'PORCIÓN 120 G (MEDIDA CASERA)' en lugar de un número de porciones por receta, por lo que el campo 'porciones' se omitió.",
+    "_archivo_origen": "05_bonos_almuerzos_cenas_saludables.json"
+  },
+  {
+    "nombre": "Galantina de Pollo",
+    "ingredientes": [
+      "300 g de pechuga de pollo cocida y deshebrada",
+      "aceite de coco o aceite de oliva al gusto",
+      "sal y pimienta negra al gusto",
+      "1 sobre de gelatina sin sabor",
+      "1/2 litro de caldo de pollo",
+      "300 g de zanahoria cocida en rodajas",
+      "4 ramas de perejil",
+      "400 g de ejote cocido en rodajas finas",
+      "10 aceitunas verdes picadas",
+      "1/2 taza (té) de palmito picadito (para decorar)",
+      "1/2 taza (té) de chícharo (para decorar)",
+      "1/2 taza (té) de elote (para decorar)"
+    ],
+    "tipo_comida": "almuerzo/cena",
+    "preparacion": "Colocar en un tazón el pollo, sazonarlo con aceite, sal y pimienta, y dejar reposar durante 1 hora. Disolver la gelatina en 1 taza de agua caliente y agregar poco a poco el caldo de pollo, mezclando bien; reservar. Humedecer un molde para pan con agua y verter un poco de la mezcla del caldo; decorar con la zanahoria y el perejil, y llevar al congelador para que endurezca. Después colocar una capa de pollo, los ejotes y la aceituna; agregar un poco más de la mezcla del caldo y llevar de nuevo al congelador. Repetir la operación hasta terminar los ingredientes, de modo que la última capa sea de gelatina. Desmoldar la galantina enrollando por unos instantes el molde en un paño humedecido con agua caliente (o colocándola al vapor sobre una olla con agua caliente). Voltear el molde sobre el plato de servir y decorar alrededor con el palmito, el chícharo y el elote.",
+    "porciones": 6,
+    "kcal_porcion": 189.1,
+    "tiempo_prep_min": 90,
+    "fuente": "BONOS_ALMUERZOS_Y_CENAS_SALUDABLES.pdf p.18",
+    "_archivo_origen": "05_bonos_almuerzos_cenas_saludables.json"
+  },
+  {
+    "nombre": "Sopa Divina de Verduras",
+    "ingredientes": [
+      "400 g de pechuga de pollo cortada en cubos",
+      "2 chayotes picados",
+      "2 zanahorias picadas",
+      "3 tazas (té) de repollo picado en tiras",
+      "1 manojo de berro picado",
+      "2 tomates medianos picados",
+      "2 dientes de ajo picados",
+      "1/2 calabacita picada",
+      "1 litro de agua",
+      "caldo zero de pollo",
+      "1 cucharada de aceite de oliva",
+      "sal y pimienta negra al gusto"
+    ],
+    "tipo_comida": "almuerzo/cena",
+    "preparacion": "En una olla caliente con el aceite de oliva, sofreír el ajo cuidando que no se queme. Agregar los cubos de pollo y el caldo zero de pollo, y dejar sofreír hasta que el pollo quede bien dorado. Agregar a la olla los demás ingredientes picados y cubrir con agua. Sazonar con sal y pimienta negra al gusto y cocinar en olla de presión durante aproximadamente 5 minutos. Retirar del fuego y servir enseguida.",
+    "porciones": 6,
+    "tiempo_prep_min": 50,
+    "fuente": "BONOS_ALMUERZOS_Y_CENAS_SALUDABLES.pdf p.19",
+    "_archivo_origen": "05_bonos_almuerzos_cenas_saludables.json"
+  },
+  {
+    "nombre": "Alcatra Rellena",
+    "ingredientes": [
+      "1 kg de centro de alcatra cortado en un bistec grande",
+      "750 ml de caldo de carne",
+      "50 g de carne molida magra (para el relleno)",
+      "4 galletas de avena (para el relleno)",
+      "4 cucharadas de leche descremada (para el relleno)",
+      "1 cebolla mediana picada (para el relleno)",
+      "1 zanahoria rallada, sin cáscara (para el relleno)",
+      "1 diente de ajo picado (para el relleno)",
+      "2 cucharadas de perejil picado (para el relleno)",
+      "1 clara batida a punto de nieve (para el relleno)",
+      "2 tallos de apio picados (para el relleno)",
+      "sal y pimienta al gusto (para el relleno)",
+      "aceite de coco o aceite de oliva para dorar y engrasar (para el relleno)",
+      "ramitas de perejil y tomates cortados en cuatro para decorar"
+    ],
+    "tipo_comida": "almuerzo/cena",
+    "preparacion": "Retirar toda la grasa de la carne, sazonar y reservar. Procesar la carne molida con las galletas y la leche. Vaciar en un recipiente y agregar la zanahoria rallada, el ajo, el perejil y el apio. Engrasar una sartén con aceite, sofreír la cebolla y agregarla a la preparación anterior. Añadir la clara batida a punto de nieve, sazonar y mezclar bien. Rellenar el bistec con la preparación, enrollarlo bien y cerrarlo con hilo culinario. En una olla, calentar 4 cucharadas de aceite y dorar la carne por todos lados. Bajar el fuego y añadir el caldo de carne hirviendo. Cocinar durante aproximadamente 55 minutos, bañando la carne de vez en cuando con su propio líquido de cocción. Dejar reposar durante 5 minutos. Cortar la carne en rebanadas y servirla decorada con las ramitas de perejil y los tomates.",
+    "porciones": 8,
+    "kcal_porcion": 305.0,
+    "tiempo_prep_min": 90,
+    "fuente": "BONOS_ALMUERZOS_Y_CENAS_SALUDABLES.pdf p.20",
+    "_archivo_origen": "05_bonos_almuerzos_cenas_saludables.json"
+  },
+  {
+    "nombre": "Badejo con Salsa de Pimiento",
+    "ingredientes": [
+      "1/2 pimiento en tiras",
+      "1 taza (té) de caldo de pollo",
+      "1 taza (té) de puré de tomate",
+      "30 g de cebollín picado",
+      "1/2 hoja de laurel",
+      "1/8 de cucharadita de orégano",
+      "sal de ajo al gusto",
+      "paprika al gusto",
+      "6 filetes de badejo",
+      "sal y pimienta negra al gusto"
+    ],
+    "tipo_comida": "almuerzo/cena",
+    "preparacion": "En una olla, colocar el pimiento y el caldo de pollo, y cocinar hasta que el pimiento esté suave. Añadir el puré de tomate, el cebollín, el laurel, el orégano, la sal de ajo y la paprika, y cocinar durante 10 minutos; retirar el laurel. Mientras tanto, sazonar los filetes de pescado con sal y pimienta. Acomodarlos en un pirex y verter la salsa por encima. Llevar al horno a 190°C y hornear durante 15 minutos.",
+    "porciones": 6,
+    "kcal_porcion": 107.9,
+    "tiempo_prep_min": 30,
+    "fuente": "BONOS_ALMUERZOS_Y_CENAS_SALUDABLES.pdf p.21",
+    "_archivo_origen": "05_bonos_almuerzos_cenas_saludables.json"
+  },
+  {
+    "nombre": "Camarones a la Parrilla con Hierbas",
+    "ingredientes": [
+      "12 camarones grandes",
+      "1 diente de ajo picado",
+      "3 cucharadas de aceite de oliva",
+      "1 cucharadita de albahaca",
+      "1 cucharadita de tomillo",
+      "1 cucharadita de mantequilla o aceite de coco",
+      "1 cucharadita de salvia",
+      "1 cucharada de perejil",
+      "sal y pimienta negra al gusto"
+    ],
+    "tipo_comida": "almuerzo/cena",
+    "preparacion": "Limpiar los camarones y sazonarlos con sal y pimienta negra al gusto. Colocarlos en un recipiente, añadir un poco del aceite de oliva y dejarlos marinar aproximadamente 10 minutos. En un sartén caliente con el resto del aceite de oliva, asar los camarones por ambos lados hasta que queden bien dorados; retirarlos y reservar. En la misma sartén, sofreír el ajo con la mantequilla y agregar las hierbas. Colocar los camarones en un plato y verter encima la salsa con las hierbas.",
+    "porciones": 3,
+    "tiempo_prep_min": 30,
+    "fuente": "BONOS_ALMUERZOS_Y_CENAS_SALUDABLES.pdf p.22",
+    "_archivo_origen": "05_bonos_almuerzos_cenas_saludables.json"
+  },
+  {
+    "nombre": "Tomate Relleno con Crema de Pollo",
+    "ingredientes": [
+      "6 tomates grandes, maduros y firmes",
+      "1 cebolla picada",
+      "350 g de pechuga de pollo cocida y deshebrada",
+      "2 cucharaditas de aceite de oliva o leche de coco",
+      "3 cucharadas de crema de leche light",
+      "sal y pimienta negra al gusto"
+    ],
+    "tipo_comida": "almuerzo/cena",
+    "preparacion": "En una olla caliente con el aceite de oliva, sofreír el ajo cuidando que no se queme. Agregar los cubos de pollo y el caldo zero de pollo, y dejar sofreír hasta que el pollo quede bien dorado. Agregar a la olla los demás ingredientes picados y cubrir con agua. Sazonar con sal y pimienta negra al gusto y cocinar en olla de presión durante aproximadamente 5 minutos. Retirar del fuego y servir enseguida.",
+    "porciones": 6,
+    "tiempo_prep_min": 50,
+    "fuente": "BONOS_ALMUERZOS_Y_CENAS_SALUDABLES.pdf p.23",
+    "nota": "PROBLEMA DE CALIDAD DE DATOS: el texto de 'Modo de preparación' impreso en esta página es idéntico, palabra por palabra, al de 'Sopa Divina de Verduras' (p.19) y no coincide con el nombre del plato ni con su lista de ingredientes (no menciona rellenar tomates, hornear, etc., y menciona 'ajo' y 'caldo zero de pollo' que no figuran en los ingredientes de esta ficha). Parece un error de diagramación en el PDF original. Se transcribe tal cual aparece impreso, sin inventar pasos; requiere revisión y corrección por el nutricionista antes de publicar.",
+    "_archivo_origen": "05_bonos_almuerzos_cenas_saludables.json"
+  },
+  {
+    "nombre": "Pollo a la Parrilla con Hierbas",
+    "ingredientes": [
+      "4 filetes de pollo (media de 750 g)",
+      "2 cucharadas de aceite de coco o aceite de oliva",
+      "1/4 de taza de jugo de limón",
+      "sal y pimienta negra al gusto",
+      "1 cucharadita de ajo picadito",
+      "1/2 cucharadita de cilantro seco",
+      "1/8 de cucharadita de chile quebrado en hojuelas",
+      "1 cucharadita de orégano",
+      "1 cucharada de mantequilla"
+    ],
+    "tipo_comida": "almuerzo/cena",
+    "preparacion": "Preparar la parrilla a fuego medio. Limpiar bien los filetes, retirando cualquier grasa. En un refractario rectangular, colocar el aceite, el jugo de limón, la sal, la pimienta, el ajo, el cilantro, el chile quebrado y el orégano, y mezclar bien. Colocar los filetes en el refractario, volteándolos varias veces y bañándolos con el sazonador. Cubrir el refractario con papel aluminio y dejar reposar durante cerca de 1 hora. Colocar los filetes sobre la parrilla y dejar cocinar durante cerca de 3 minutos; voltearlos y cocinar 3 minutos más, siguiendo volteando los filetes durante 10 minutos en total. Pasarlos a una fuente y untarlos con la mantequilla derretida. Servirlos acompañados de verduras o elote cocido.",
+    "porciones": 4,
+    "kcal_porcion": 468.1,
+    "tiempo_prep_min": 90,
+    "fuente": "BONOS_ALMUERZOS_Y_CENAS_SALUDABLES.pdf p.24",
+    "_archivo_origen": "05_bonos_almuerzos_cenas_saludables.json"
+  },
+  {
+    "nombre": "Risotto de Arroz Integral con Pollo Deshebrado",
+    "ingredientes": [
+      "200 g de pechuga de pollo deshebrada",
+      "280 g de arroz integral",
+      "4 cucharadas de requesón light",
+      "50 ml de agua",
+      "1/2 cebolla picada",
+      "1/2 cucharadita de caldo de pollo",
+      "1 cucharada de aceite de oliva",
+      "1 diente de ajo picado",
+      "1/2 pimiento rojo picado",
+      "1/2 zanahoria rallada",
+      "hierbas finas al gusto",
+      "sal al gusto"
+    ],
+    "tipo_comida": "almuerzo/cena",
+    "preparacion": "En una olla, agregar el aceite de oliva y sofreír la cebolla y el ajo; después agregar el pimiento, la zanahoria, el pollo y el caldo de pollo. Dejar sofreír un poco más y agregar el agua. Para el arroz integral, hacer algunos agujeros en el paquete con un tenedor y comprimir suavemente los granos hasta que queden sueltos; calentar en el microondas durante dos minutos (cuidado, el empaque estará caliente). Abrir el paquete y verter el contenido junto al sofrito; enseguida agregar el requesón y mezclar bien. Finalizar con las hierbas finas y servir.",
+    "porciones": 3,
+    "tiempo_prep_min": 30,
+    "fuente": "BONOS_ALMUERZOS_Y_CENAS_SALUDABLES.pdf p.26",
+    "_archivo_origen": "05_bonos_almuerzos_cenas_saludables.json"
+  },
+  {
+    "nombre": "Feijoada",
+    "ingredientes": [
+      "1 cucharada de mantequilla sin sal",
+      "100 gramos de lomo congelado",
+      "100 gramos de carne seca magra",
+      "150 gramos de frijol negro",
+      "hierbas finas picadas al gusto",
+      "cebolla picada al gusto",
+      "diente de ajo picado al gusto",
+      "laurel al gusto"
+    ],
+    "tipo_comida": "almuerzo/cena",
+    "preparacion": "Dejar el frijol remojando en agua desde la víspera. Por separado, dejar las carnes saladas remojando en agua, también desde la víspera, cambiando varias veces el agua durante este período. Al día siguiente, hervir las carnes saladas y tirar el agua; hervirlas nuevamente (si el agua todavía está grasosa, colocarla ya fría en el congelador o refrigerador para que la grasa se solidifique en la superficie y pueda retirarse fácilmente con una cuchara). Cambiar el agua y volver a hervir; esta agua se aprovechará para la cocción de la feijoada. Cocinar el frijol y agregar un sofrito hecho en sartén antiadherente, sin aceite, con la cebolla, el ajo, las hierbas finas, el laurel y las carnes en trozos. Verificar la sal y servir.",
+    "kcal_porcion": 160.8,
+    "tiempo_prep_min": 120,
+    "fuente": "BONOS_ALMUERZOS_Y_CENAS_SALUDABLES.pdf p.27",
+    "nota": "El PDF indica 'PORCIÓN 120G (MEDIDA CASERA)' en lugar de un número de porciones por receta, por lo que el campo 'porciones' se omitió.",
+    "_archivo_origen": "05_bonos_almuerzos_cenas_saludables.json"
+  },
+  {
+    "nombre": "Caldo Verde",
+    "ingredientes": [
+      "2 cucharadas (13ml) de aceite de coco o aceite de oliva",
+      "1 taza (84g) de cebolla picada",
+      "2 dientes (10g) de ajo picado",
+      "2 cubitos de caldo de carne",
+      "1/2 taza (18g) de tomate picado",
+      "2 hojas de laurel",
+      "10 tazas (1600ml) de agua",
+      "2 cucharaditas (10,16g) de sal",
+      "1/2 taza (44g) de harina de maíz",
+      "1 1/2 taza (37,5g) de hojas de col",
+      "3 cucharadas (18g) de cilantro y cebollín picados"
+    ],
+    "tipo_comida": "almuerzo/cena",
+    "preparacion": "Dorar la cebolla y el ajo. Agregar el tomate, el laurel, las hierbas, los cubitos de caldo de carne y la col picada. Añadir 7 1/2 tazas de agua. Por separado, disolver la harina de maíz en 2 1/2 tazas de agua. Llevar al fuego para cocinar la harina de maíz durante 5 minutos (e incorporarla al caldo). Opciones para agregar al caldo: hojuelas de trigo o hojuelas de avena.",
+    "porciones": 7,
+    "kcal_porcion": 113.45,
+    "tiempo_prep_min": 30,
+    "fuente": "BONOS_ALMUERZOS_Y_CENAS_SALUDABLES.pdf p.28",
+    "_archivo_origen": "05_bonos_almuerzos_cenas_saludables.json"
+  },
+  {
+    "nombre": "Pollo Horneado con Manzana y Papa",
+    "ingredientes": [
+      "1 pollo de 1,500 g",
+      "1 manzana mediana en cuatro",
+      "1 cebolla mediana en cuatro",
+      "2 dientes de ajo grandes en cuatro",
+      "8 papas medianas con cáscara",
+      "1/2 taza de mantequilla derretida",
+      "1 cucharadita de tomillo seco",
+      "1 cucharadita de paprika",
+      "1/2 cucharadita de sal"
+    ],
+    "tipo_comida": "almuerzo/cena",
+    "preparacion": "Lavar bien el pollo, secarlo y doblar las alas hacia atrás. Mezclar la manzana, la cebolla y el ajo, y rellenar la cavidad del ave. Amarrar los muslos y colocar el pollo en una charola para hornear con la pechuga hacia arriba. Cortar las papas en rodajas de 1,2 cm sin pelarlas y acomodarlas alrededor del pollo. Mezclar los ingredientes restantes (mantequilla, tomillo, paprika, sal) y untarlos sobre el pollo y las papas. Hornear en horno moderado a 190°C hasta que el pollo esté cocido y las papas suaves (cerca de 1h45). Cada 30 minutos, untar el pollo y las papas con la mezcla de mantequilla.",
+    "porciones": 7,
+    "kcal_porcion": 465.3,
+    "tiempo_prep_min": 160,
+    "fuente": "BONOS_ALMUERZOS_Y_CENAS_SALUDABLES.pdf p.29",
+    "_archivo_origen": "05_bonos_almuerzos_cenas_saludables.json"
+  },
+  {
+    "nombre": "Ensalada California",
+    "ingredientes": [
+      "3 filetes de pollo",
+      "3 huevos cocidos",
+      "3 cucharaditas de maíz",
+      "1/2 taza de palmito",
+      "6 hojas de lechuga americana",
+      "2 tazas de berro sin tallo",
+      "1/2 taza de aguacate",
+      "2 cucharadas de aceite de oliva",
+      "sal, vinagre de manzana y pimienta negra al gusto"
+    ],
+    "tipo_comida": "almuerzo/cena",
+    "preparacion": "Sazonar los filetes de pollo con sal y pimienta negra al gusto, y llevarlos a asar en una sartén caliente con el aceite de oliva. Cortar los filetes en tiras y reservar. Lavar y desgarrar las hojas de lechuga con las manos, colocarlas en un plato y agregar el berro. Cortar el aguacate y el palmito, y acomodarlos en el plato. Agregar el maíz. Cocinar los huevos durante cerca de 15 minutos, pelarlos, cortarlos en rodajas y acomodarlos en el plato. Después de que el pollo se enfríe, colocarlo junto a los demás ingredientes. Sazonar con el aceite de oliva, el vinagre de manzana y la sal al gusto.",
+    "porciones": 3,
+    "tiempo_prep_min": 30,
+    "fuente": "BONOS_ALMUERZOS_Y_CENAS_SALUDABLES.pdf p.30",
+    "_archivo_origen": "05_bonos_almuerzos_cenas_saludables.json"
+  },
+  {
+    "nombre": "Picaña Asada al Ajo con Mandarina",
+    "ingredientes": [
+      "1 picaña de aproximadamente 1kg sin grasa",
+      "1 cucharada de sal",
+      "6 dientes de ajo machacados",
+      "sal y pimienta negra al gusto",
+      "2 tazas de jugo de mandarina"
+    ],
+    "tipo_comida": "almuerzo/cena",
+    "preparacion": "Sazonar la picaña con sal, ajo y pimienta. Llevarla al horno precalentado a 220°C durante 1 hora y 30 minutos. Verter el jugo de mandarina poco a poco sobre la picaña y hornear durante 15 minutos más. Voltear la picaña y bañarla con más jugo hasta que quede dorada. Servir bien caliente.",
+    "porciones": 10,
+    "kcal_porcion": 165.0,
+    "tiempo_prep_min": 120,
+    "fuente": "BONOS_ALMUERZOS_Y_CENAS_SALUDABLES.pdf p.31",
+    "_archivo_origen": "05_bonos_almuerzos_cenas_saludables.json"
+  },
+  {
+    "nombre": "Lasaña de Berenjena",
+    "ingredientes": [
+      "1 kg de berenjena",
+      "250g de carne magra molida",
+      "1 cebolla mediana cortada en cubitos",
+      "520g de pulpa de tomate",
+      "1 vaso de agua",
+      "sal",
+      "200g de queso fresco cortado en cubitos",
+      "1 cucharada de queso parmesano rallado"
+    ],
+    "tipo_comida": "almuerzo/cena",
+    "preparacion": "Pelar la berenjena, cortarla en rebanadas regulares y cocinarla en agua con sal durante aproximadamente 4 minutos. Sofreír la carne molida con la cebolla, agregar la pulpa de tomate y el agua, y dejar al fuego hasta que espese. Poner sal al gusto y armar la lasaña en un molde mediano: colocar un poco de salsa y acomodar capas de berenjena intercaladas con queso fresco, bañando siempre con salsa. Espolvorear el queso rallado y llevar al horno caliente durante aproximadamente 5 minutos. Servir inmediatamente.",
+    "porciones": 4,
+    "kcal_porcion": 111.0,
+    "tiempo_prep_min": 90,
+    "fuente": "BONOS_ALMUERZOS_Y_CENAS_SALUDABLES.pdf p.32",
+    "_archivo_origen": "05_bonos_almuerzos_cenas_saludables.json"
+  },
+  {
+    "nombre": "Canelones de Berenjena",
+    "ingredientes": [
+      "1 berenjena grande rebanada en bistecs",
+      "50g de espinaca cocida y picada",
+      "1 taza de extracto de tomate",
+      "100g de ricota light picada",
+      "1/2 taza de queso blanco rallado",
+      "sal y pimienta negra al gusto"
+    ],
+    "tipo_comida": "almuerzo/cena",
+    "preparacion": "Asar las rebanadas (bistecs) de berenjena en una sartén y reservarlas. En un tazón, mezclar la espinaca y la ricota, y sazonar con sal y pimienta negra al gusto. Rellenar las rebanadas de berenjena con el relleno de espinaca y ricota. Enrollar los canelones de berenjena. En un refractario, colocar los canelones uno al lado del otro y cubrirlos con el extracto de tomate. Espolvorear el queso blanco por encima y llevarlos al horno precalentado a 160°C durante aproximadamente 15 minutos.",
+    "porciones": 4,
+    "tiempo_prep_min": 50,
+    "fuente": "BONOS_ALMUERZOS_Y_CENAS_SALUDABLES.pdf p.33",
+    "_archivo_origen": "05_bonos_almuerzos_cenas_saludables.json"
+  },
+  {
+    "nombre": "Salsa César",
+    "ingredientes": [
+      "Queso parmesano rallado (cantidad no especificada)",
+      "Picatostes al gusto",
+      "Pollo a la parrilla troceado",
+      "Lechuga iceberg (cantidad no especificada)"
+    ],
+    "tipo_comida": "ensalada",
+    "preparacion": "El documento solo lista los ingredientes (queso parmesano, picatostes, pollo a la parrilla troceado y lechuga iceberg); no incluye pasos de preparación específicos para esta ficha más allá del método general de montaje en frasco descrito al inicio del libro (capas con el aderezo en el fondo).",
+    "fuente": "Ensaladas_en_Frasco.pdf p.8",
+    "nota": "A pesar de llamarse 'Salsa César', la ficha lista ingredientes de una ensalada César completa (pollo, lechuga, queso, picatostes), no solo un aderezo. Transcrito tal cual aparece en el documento.",
+    "_archivo_origen": "06_ensaladas_en_frasco.json"
+  },
+  {
+    "nombre": "Ensalada con Mandioquinha",
+    "ingredientes": [
+      "1 taza de brócoli cocido",
+      "1/3 taza de yuca cocida en trozos",
+      "1/2 taza de zanahoria cruda rallada"
+    ],
+    "tipo_comida": "ensalada",
+    "preparacion": "Versión práctica y nutritiva que prescinde de verduras de hoja verde, con base de zanahoria, brócoli y yuca (batata/mandioquinha). El documento no detalla pasos numerados; solo describe los componentes base a combinar en el frasco.",
+    "fuente": "Ensaladas_en_Frasco.pdf p.9",
+    "nota": "El texto descriptivo menciona 'batatas' como parte de la base, pero no aparece como ingrediente en la lista (posible inconsistencia del documento original); se transcribió exactamente como está impreso.",
+    "_archivo_origen": "06_ensaladas_en_frasco.json"
+  },
+  {
+    "nombre": "Ensalada con Atún",
+    "ingredientes": [
+      "1/3 taza de zanahoria cruda rallada",
+      "1/3 taza de soja cocida (soja precocida enlatada)",
+      "1/2 lata de atún desmenuzado (sin aceite)",
+      "1 taza de hojas verdes mixtas (lechuga rizada, lechuga roja y rúcula)"
+    ],
+    "tipo_comida": "ensalada",
+    "preparacion": "El atún es el protagonista de esta ensalada para días calurosos. Se completa con zanahorias frescas ralladas, soja cocida, una mezcla de hojas verdes (lechuga rizada, lechuga roja y rúcula) y el aderezo favorito del comensal, montado en frasco.",
+    "fuente": "Ensaladas_en_Frasco.pdf p.10",
+    "_archivo_origen": "06_ensaladas_en_frasco.json"
+  },
+  {
+    "nombre": "Ensalada con Salmón",
+    "ingredientes": [
+      "Tomates cherry al gusto",
+      "100 g de salmón",
+      "Zanahoria rallada al gusto",
+      "Remolacha al gusto",
+      "Castañas al gusto",
+      "Hojas verdes al gusto"
+    ],
+    "tipo_comida": "ensalada",
+    "preparacion": "El salmón cocido es el protagonista. El plato se enriquece con tomates cherry, zanahorias, remolacha, el toque crujiente de las castañas y una mezcla de hojas verdes, terminando con la salsa de elección del comensal.",
+    "fuente": "Ensaladas_en_Frasco.pdf p.11",
+    "_archivo_origen": "06_ensaladas_en_frasco.json"
+  },
+  {
+    "nombre": "Ensalada Calabacín",
+    "ingredientes": [
+      "1 calabacín, cortado en rodajas muy finas",
+      "1 diente de ajo picado",
+      "Ralladura de 1 limón siciliano",
+      "Zumo de 1 limón siciliano",
+      "1 chile picado (sin semillas)",
+      "Perejil picado",
+      "Aceite de oliva y sal al gusto"
+    ],
+    "tipo_comida": "ensalada",
+    "preparacion": "El calabacín fresco en rodajas finas es el protagonista, aportando textura crujiente. Se sazona con la frescura del limón (siciliano o tahitiano) y el toque picante del chile o pimiento morrón; el ajo aporta aroma. Se menciona también cebolla morada para la presentación, aunque no figura en la lista de ingredientes.",
+    "fuente": "Ensaladas_en_Frasco.pdf p.12",
+    "nota": "El texto descriptivo menciona 'cebolla morada' y 'pimiento morrón' como opciones, que no aparecen en la lista de ingredientes impresa; se transcribió la lista tal cual figura en el documento.",
+    "_archivo_origen": "06_ensaladas_en_frasco.json"
+  },
+  {
+    "nombre": "Salsa de yogur (Mezcla)",
+    "ingredientes": [
+      "2 cucharadas de yogur desnatado",
+      "2 cucharadas de mayonesa light",
+      "4 cucharadas de agua",
+      "1 cucharada de jugo de limón",
+      "1 cucharada de menta picada"
+    ],
+    "tipo_comida": "aderezo",
+    "preparacion": "Aderezo versátil para realzar el sabor de ensaladas envasadas. Se prepara mezclando yogur descremado, mayonesa ligera, agua, jugo de limón y menta fresca picada.",
+    "fuente": "Ensaladas_en_Frasco.pdf p.14",
+    "_archivo_origen": "06_ensaladas_en_frasco.json"
+  },
+  {
+    "nombre": "Salsa Mostaza y miel",
+    "ingredientes": [
+      "1/2 limón",
+      "1 cucharada de aceite de oliva",
+      "1 cucharada de mostaza",
+      "2 cucharadas de miel"
+    ],
+    "tipo_comida": "aderezo",
+    "preparacion": "Aderezo práctico y clásico que se prepara mezclando el zumo de medio limón, aceite de oliva, miel y mostaza.",
+    "fuente": "Ensaladas_en_Frasco.pdf p.15",
+    "_archivo_origen": "06_ensaladas_en_frasco.json"
+  },
+  {
+    "nombre": "Salsa griega (Yogur)",
+    "ingredientes": [
+      "1 pepino sin semillas",
+      "1 cucharada de aceite de oliva",
+      "1 cucharadita de vinagre",
+      "1/2 cucharadita de sal",
+      "Jugo de 1/2 limón",
+      "1 diente de ajo (sin el brote)",
+      "10 hojas de menta",
+      "1 ramita de romero",
+      "1 taza de yogur natural"
+    ],
+    "tipo_comida": "aderezo",
+    "preparacion": "Salsa de yogur con inspiración helénica (estilo tzatziki), ideal para acompañar ensaladas, proteínas y sándwiches. Se combinan el pepino sin semillas, aceite de oliva, vinagre, sal, jugo de limón, ajo, menta, romero y yogur natural; el documento no detalla el orden de mezcla más allá de listar los ingredientes.",
+    "fuente": "Ensaladas_en_Frasco.pdf p.16",
+    "_archivo_origen": "06_ensaladas_en_frasco.json"
+  },
+  {
+    "nombre": "Salsa Agridulce",
+    "ingredientes": [
+      "1/2 taza de vinagre de vino blanco",
+      "1/2 taza de agua",
+      "3 cucharadas de azúcar",
+      "1/2 taza de kétchup",
+      "1/2 taza de agua",
+      "1 cucharada de maicena"
+    ],
+    "tipo_comida": "aderezo",
+    "preparacion": "El documento solo lista los ingredientes (vinagre de vino blanco, agua, azúcar, kétchup, agua y maicena); no se incluyen pasos de preparación propios de esta salsa. El texto descriptivo impreso en esta página corresponde en realidad a la salsa de yogur griega (menciona 'esta salsa de yogur'), por lo que parece un error de copia en el documento original.",
+    "fuente": "Ensaladas_en_Frasco.pdf p.17",
+    "nota": "El párrafo descriptivo de esta página está duplicado/equivocado: repite el texto de la 'Salsa griega (Yogur)' (menciona inspiración helénica y salsa de yogur) en vez de describir la salsa agridulce. Ingredientes transcritos exactamente como figuran impresos; el agua aparece listada dos veces (1/2 taza de agua, y luego de nuevo 1/2 taza de agua) tal como en el original.",
+    "_archivo_origen": "06_ensaladas_en_frasco.json"
+  },
+  {
+    "nombre": "Ensalada César",
+    "ingredientes": [
+      "6 cucharadas de mayonesa",
+      "40 gramos de queso parmesano rallado gruesamente",
+      "3 cucharadas de jugo de limón",
+      "2 cucharadas de aceite de oliva",
+      "1 a 2 filetes de pechuga de pollo",
+      "1 a 2 filetes de anchoas",
+      "1 diente de ajo picado",
+      "Sal y pimienta negra al gusto",
+      "1 cabeza de lechuga romana",
+      "½ taza de crutones"
+    ],
+    "tipo_comida": "ensalada",
+    "preparacion": "Distribuye toda la lechuga en un tazón grande, coloca las tiras de pollo y los crutones por encima, agrega bastante aderezo (preparado con mayonesa, parmesano, jugo de limón, aceite, anchoas y ajo) y termina con el queso parmesano. Sirve.",
+    "fuente": "Guia_de_Ensaladas_BONO2.pdf p.2",
+    "_archivo_origen": "07_guia_ensaladas_bono2.json"
+  },
+  {
+    "nombre": "Carne Asada (Deshebrada)",
+    "ingredientes": [
+      "300 gramos de músculo de res",
+      "4 dientes de ajo machacados",
+      "1 tomate picado en cubos",
+      "1 cebolla de tamaño mediano picada",
+      "4 cucharadas de aceite de oliva",
+      "1 cucharada de perejil finamente picado",
+      "Pimienta negra molida al gusto",
+      "Sal al gusto"
+    ],
+    "tipo_comida": "preparación base / proteína para ensalada",
+    "preparacion": "Cocina 300 g de músculo de res en cubos de 3 cm. Sofríe la cebolla picada y los dientes de ajo machacados en el aceite. Agrega la carne, el tomate picado y el perejil. Sazona con sal y pimienta al gusto. Cocina a presión por 1 hora; después deja enfriar, deshebra con un tenedor y reserva para la ensalada.",
+    "fuente": "Guia_de_Ensaladas_BONO2.pdf p.3",
+    "_archivo_origen": "07_guia_ensaladas_bono2.json"
+  },
+  {
+    "nombre": "Ensalada de Calabaza asada con queso gorgonzola",
+    "ingredientes": [
+      "150 g de grano de bico cocido",
+      "50 gramos de semillas de girasol",
+      "4 cucharadas de sopa de aceite de oliva",
+      "½ taza de queso gorgonzola en cubos",
+      "½ calabaza japonesa sin cáscara (aprox. 500 g)",
+      "1 manojo de lechuga crespa",
+      "½ manojo de berros",
+      "Pimentón picante, sal y pimienta negra molida al gusto"
+    ],
+    "tipo_comida": "ensalada",
+    "preparacion": "Carne: deshebre 300 g de pechuga de pollo con tenedor, cocinada previamente en olla de presión por 1 hora. Calabaza: corte en cubos, condimente con aceite de oliva, pimentón y sal, y hornee a 220 °C por 30 min. Grano de bico (garbanzo): ase los garbanzos cocidos con pimentón y aceite de oliva por 15 min a 200 °C. Hojas verdes: lave y seque bien la lechuga crespa y los berros, y combine todo con el queso gorgonzola y las semillas de girasol.",
+    "fuente": "Guia_de_Ensaladas_BONO2.pdf p.4",
+    "nota": "Las instrucciones impresas mencionan deshebrar pechuga de pollo, pero el pollo no aparece en la lista de ingredientes de esta tarjeta; probablemente es un paso de preparación compartido con otras recetas del libro (meal-prep). Además 'grano de bico' parece una errata de 'garbanzo' (así lo nombran las instrucciones).",
+    "_archivo_origen": "07_guia_ensaladas_bono2.json"
+  },
+  {
+    "nombre": "Ensalada de Pollo al Estilo Loto",
+    "ingredientes": [
+      "Bifum (250 g)",
+      "Calabaza japonesa (500 g sin cáscara)",
+      "Músculo de res (300 g)",
+      "Pechuga de pollo (300 g en cubos)",
+      "Brócoli (150 g cocido)",
+      "Queso gorgonzola (½ taza en cubos)",
+      "Repollo morado (1 taza rebanado)",
+      "Lechuga crespa y rúcula (1 manojo de cada una)",
+      "Semillas de girasol (50 g)",
+      "Nuez de la India (tostada) (50 g)",
+      "Aceite de oliva, sal y pimienta al gusto",
+      "Ajo (4 dientes) y cebolla (1 mediana)",
+      "Salsa de soya, azúcar mascabado, jugo de limón y jengibre rallado",
+      "Tomate, perejil, cebollín y chile serrano picados"
+    ],
+    "tipo_comida": "ensalada",
+    "preparacion": "Sofríe el músculo con cebolla, ajo, tomate y salsa de soya; cocina a presión por 1 hora y deshebra. Marina el pollo en soya con azúcar por 30 min y cocina hasta que se caramelice. Asa la calabaza sazonada (220 °C/30 min) y el brócoli al vapor (200 °C/15 min). Cocina el bifum por 2 min y enjuaga con agua fría para detener la cocción. Mezcla las hojas con los ingredientes preparados y termina con el queso, las semillas y el aderezo.",
+    "fuente": "Guia_de_Ensaladas_BONO2.pdf p.5",
+    "_archivo_origen": "07_guia_ensaladas_bono2.json"
+  },
+  {
+    "nombre": "Salpicón Fit",
+    "ingredientes": [
+      "Carnes: 500 g de pollo deshebrado, 300 g de muslo y 300 g de pollo en cubos",
+      "Verduras: lechuga, apio, col morada, zanahoria, tomate y puerro",
+      "Granos y pastas: bifum, garbanzo, maíz y chícharos",
+      "Frutas y semillas: calabaza japonesa, semillas de girasol, nuez de la India y uva pasa",
+      "Lácteos: yogur natural y queso gorgonzola",
+      "Sazonadores y aroma: aceite de oliva, salsa de soya, azúcar mascabado, limón, jengibre, ajo y cebolla",
+      "Toque final: ajonjolí, pimienta dedo de moça, paprika, perejil, sal y pimienta negra"
+    ],
+    "tipo_comida": "ensalada",
+    "preparacion": "Muslo: cocina con cebolla, ajo, tomate y perejil en olla de presión durante 1 hora. Pollo en cubos: marina con salsa de soya y azúcar mascabado, después hornea hasta caramelizar. Horno: asa la calabaza sazonada (220 °C/30 min) y el garbanzo (200 °C/15 min). Bifum: hidrata en agua hirviendo por 2 minutos y deja enfriar en agua helada. Pollo deshebrado: cocina con sal, deshebra y mezcla con verduras crudas, uvas pasas y aderezo de yogur. Montaje: combina las hojas verdes con los demás ingredientes y finaliza con semillas, nueces de la India y ajonjolí.",
+    "fuente": "Guia_de_Ensaladas_BONO2.pdf p.6",
+    "_archivo_origen": "07_guia_ensaladas_bono2.json"
+  },
+  {
+    "nombre": "Chips de Camote Dulce",
+    "ingredientes": [
+      "2 camotes dulces cortados en rebanadas muy delgadas",
+      "Aceite al gusto",
+      "Sal",
+      "Paprika picante al gusto",
+      "Pimienta negra molida al gusto"
+    ],
+    "tipo_comida": "guarnición / botana",
+    "tiempo_prep_min": 30,
+    "preparacion": "Cortar el camote en rebanadas muy delgadas. Colocar las rebanadas en un tazón, mezclar con aceite, sal, paprika y pimienta negra. Mezclar con las manos para que el condimento se adhiera bien a todas las rebanadas. Llevar al horno precalentado a 200 °C y hornear por aproximadamente 30 minutos, hasta que estén doradas y crujientes.",
+    "fuente": "Guia_de_Ensaladas_BONO2.pdf p.7",
+    "_archivo_origen": "07_guia_ensaladas_bono2.json"
+  },
+  {
+    "nombre": "Ensalada Light",
+    "ingredientes": [
+      "1 taza de crutones",
+      "400 g de salmón cortado en lascas",
+      "1/2 manojo de hojas de lechuga",
+      "1/4 de taza de queso parmesano rallado grueso",
+      "Albahaca",
+      "2 tazas de tomates cherry",
+      "Sal al gusto",
+      "1/2 manojo de hojas de rúcula",
+      "Pimienta negra al gusto"
+    ],
+    "tipo_comida": "ensalada",
+    "preparacion": "Lava bien las hojas de rúcula y lechuga, y los tomates cherry. Rasga las hojas en trozos pequeños y corta los tomates a la mitad. Salpimienta las lascas de salmón con albahaca, sal y pimienta negra, y ásalas o cocínalas rápidamente hasta que estén cocidas. En un tazón grande mezcla la rúcula y la lechuga, agrega los tomates y las lascas de salmón, y finaliza con el queso parmesano y los crutones. Sazona toda la ensalada con sal y pimienta al gusto antes de servir.",
+    "fuente": "Guia_de_Ensaladas_BONO2.pdf p.8",
+    "_archivo_origen": "07_guia_ensaladas_bono2.json"
+  },
+  {
+    "nombre": "Ensalada de Repollo",
+    "ingredientes": [
+      "1/2 repollo pequeño finamente rebanado",
+      "1/2 taza de granos de elote",
+      "1/2 taza de uvas pasas",
+      "1/2 taza de yogur natural vegano",
+      "1 cucharada de mostaza",
+      "1 cucharada de aceite de oliva",
+      "1 cucharada de mayonesa vegana",
+      "Sal y pimienta al gusto"
+    ],
+    "tipo_comida": "ensalada",
+    "preparacion": "Coloca el repollo, el elote y las uvas pasas en un tazón grande. En otro recipiente, mezcla el yogur vegano, la mostaza, el aceite de oliva y la mayonesa vegana para el aderezo. Sazona con sal y pimienta al gusto. Vierte el aderezo sobre la ensalada y mezcla bien.",
+    "fuente": "Guia_de_Ensaladas_BONO2.pdf p.10",
+    "_archivo_origen": "07_guia_ensaladas_bono2.json"
+  },
+  {
+    "nombre": "Ensalada cruda de zanahoria",
+    "ingredientes": [
+      "2 zanahorias",
+      "Aceite al gusto",
+      "Pimienta negra molida al gusto",
+      "Sal al gusto",
+      "Vinagre al gusto"
+    ],
+    "tipo_comida": "ensalada",
+    "preparacion": "Ralla las zanahorias finamente. Colócalas en un recipiente. Agrega el aceite, la pimienta negra, la sal, el limón y el vinagre. Mezcla bien. Deja reposar para que se marinen los sabores.",
+    "fuente": "Guia_de_Ensaladas_BONO2.pdf p.11",
+    "nota": "Las instrucciones mencionan agregar 'el limón', pero el jugo de limón no aparece en la lista de ingredientes impresa.",
+    "_archivo_origen": "07_guia_ensaladas_bono2.json"
+  },
+  {
+    "nombre": "Ensalada colorida de repollo morado",
+    "ingredientes": [
+      "1/2 repollo morado pequeño finamente rebanado",
+      "1 zanahoria grande rallada",
+      "1 taza de palmito en conserva picado",
+      "3 cucharadas de sopa de mezcla de semillas (calabaza, girasol y linaza)",
+      "Sal y pimienta al gusto",
+      "1 cucharadita de cúrcuma",
+      "1 cucharada de sopa de vinagre",
+      "2 cucharadas de sopa de aceite de oliva"
+    ],
+    "tipo_comida": "ensalada",
+    "preparacion": "Combina los vegetales y las semillas en un tazón grande. Agrega sal, pimienta, cúrcuma, vinagre y aceite. Mezcla todo muy bien hasta que quede homogéneo.",
+    "fuente": "Guia_de_Ensaladas_BONO2.pdf p.12",
+    "_archivo_origen": "07_guia_ensaladas_bono2.json"
+  },
+  {
+    "nombre": "Ensalada de papa con atún",
+    "ingredientes": [
+      "1/2 cebolla picada",
+      "10 aceitunas picadas",
+      "1/2 pimiento rojo picado",
+      "1/2 taza de chícharos cocidos",
+      "2 papas medianas cocidas y cortadas en cubos",
+      "2 cucharadas de aceite de oliva",
+      "1 lata de atún (sin el líquido)",
+      "Sal, pimienta y perejil al gusto"
+    ],
+    "tipo_comida": "ensalada",
+    "preparacion": "Mezcla la cebolla, las aceitunas, el pimiento, los chícharos, las papas y el atún en un tazón. Agrega el aceite de oliva y sazona con sal, pimienta y perejil al gusto. Revuelve todos los ingredientes con cuidado hasta que queden bien integrados.",
+    "fuente": "Guia_de_Ensaladas_BONO2.pdf p.13",
+    "_archivo_origen": "07_guia_ensaladas_bono2.json"
+  },
+  {
+    "nombre": "Ensalada con Parmesano",
+    "ingredientes": [
+      "Lechuga crespa al gusto",
+      "Lechuga romana al gusto",
+      "Rúcula al gusto",
+      "Melón al gusto",
+      "Tomate al gusto",
+      "Jamón serrano al gusto",
+      "Ricotta al gusto",
+      "3 cucharadas de jugo de naranja",
+      "2 cucharadas de vinagre balsámico",
+      "1 cucharada de miel de abeja",
+      "1 cucharada de mostaza",
+      "Pimienta negra molida al gusto"
+    ],
+    "tipo_comida": "ensalada",
+    "preparacion": "Corta las hojas, el melón, el tomate y el jamón en trozos pequeños. Desmenuza la ricotta y combina con los demás ingredientes en un recipiente. Prepara el aderezo en un frasco o recipiente aparte, integrando el jugo de naranja, el vinagre balsámico, la miel, la mostaza y la pimienta. Agita la mezcla con el aderezo y mezcla bien.",
+    "fuente": "Guia_de_Ensaladas_BONO2.pdf p.14",
+    "_archivo_origen": "07_guia_ensaladas_bono2.json"
+  },
+  {
+    "nombre": "Ensalada Fresca con Kani",
+    "ingredientes": [
+      "Lechuga romana al gusto",
+      "Repollo al gusto",
+      "Tomate al gusto",
+      "Zanahoria al gusto",
+      "Kani al gusto",
+      "2 cucharadas de miel",
+      "2 cucharadas de mostaza dijon",
+      "1/2 taza de aceite de oliva",
+      "Sal y pimienta al gusto"
+    ],
+    "tipo_comida": "ensalada",
+    "preparacion": "Fragmenta la lechuga y pica el repollo finamente. Pica el tomate sin semillas y ralla la zanahoria. Corta el kani y combina todo en un tazón grande. Mezcla la miel, la mostaza, el aceite, la sal y la pimienta hasta que quede homogéneo. Vierte el aderezo sobre la ensalada y mezcla bien.",
+    "fuente": "Guia_de_Ensaladas_BONO2.pdf p.15",
+    "_archivo_origen": "07_guia_ensaladas_bono2.json"
+  },
+  {
+    "nombre": "Ensalada de Pollo y Aguacate",
+    "ingredientes": [
+      "1/2 aguacate",
+      "Pollo deshebrado y desmenuzado al gusto",
+      "1/2 zanahoria rallada",
+      "1/2 tomate",
+      "1/2 pimiento verde",
+      "Aceitunas negras al gusto",
+      "Alcaparras al gusto",
+      "Hojas de lechuga baby al gusto",
+      "Nueces y semillas al gusto",
+      "Sal al gusto",
+      "Aceite de oliva al gusto"
+    ],
+    "tipo_comida": "ensalada",
+    "preparacion": "Combina el pollo, la zanahoria, el tomate y el pimiento. Rellena la cavidad del aguacate con esta mezcla. Decora con aceitunas, alcaparras, hojas de lechuga baby, nueces y semillas. Finaliza sazonando con sal y aceite de oliva.",
+    "fuente": "Guia_de_Ensaladas_BONO2.pdf p.16",
+    "_archivo_origen": "07_guia_ensaladas_bono2.json"
+  },
+  {
+    "nombre": "Ensalada a la Portuguesa",
+    "ingredientes": [
+      "2 huevos",
+      "75 g de chícharos frescos",
+      "Jamón serrano al gusto",
+      "1 lechuga romana",
+      "100 g de palmito",
+      "2 cucharadas de mayonesa",
+      "2 cucharadas de mostaza",
+      "Aceite al gusto",
+      "Sal al gusto",
+      "Pimienta negra molida al gusto",
+      "Vinagre al gusto"
+    ],
+    "tipo_comida": "ensalada",
+    "preparacion": "Cocina los huevos y los chícharos en agua hirviendo. Fríe el jamón serrano hasta obtener una textura crujiente y déjalo enfriar. Mezcla la lechuga, el palmito y los chícharos en un recipiente. Coloca los huevos en rebanadas y el jamón sobre la base. Combina la mayonesa, la mostaza, el aceite, la sal, la pimienta y el vinagre para preparar el aderezo. Vierte el aderezo sobre la ensalada y mezcla suavemente.",
+    "fuente": "Guia_de_Ensaladas_BONO2.pdf p.17",
+    "_archivo_origen": "07_guia_ensaladas_bono2.json"
+  },
+  {
+    "nombre": "Ensalada Proteica de Garbanzo",
+    "ingredientes": [
+      "200 gramos de garbanzo cocido",
+      "Aceite al gusto",
+      "1/2 cebolla picada",
+      "1 cucharada de sopa de cebollín",
+      "2 cucharadas de sopa de gengibre picado",
+      "1 cucharada de sopa de jugo de limón",
+      "2 cucharadas de sopa de salsa de soya",
+      "1 diente de ajo entero picado",
+      "Espinaca al gusto",
+      "1/4 taza de té de salsa de soya",
+      "3 cucharadas de sopa de aceite de ajonjolí o aceite vegetal",
+      "1/4 taza de té de jugo de limón",
+      "2 cucharadas de sopa de cebollín",
+      "2 cucharadas de sopa de perejil"
+    ],
+    "tipo_comida": "ensalada",
+    "preparacion": "Cocina el garbanzo, la cebolla, el cebollín, el jengibre, el ajo y la espinaca en un recipiente. Prepara el aderezo mezclando el aceite, el jugo de limón, la salsa de soya, el aceite de ajonjolí y la sal. Vierte el aderezo sobre los vegetales y mezcla bien para que el sabor se distribuya por toda la ensalada. Deja reposar unos minutos para que los sabores se integren antes de servir.",
+    "fuente": "Guia_de_Ensaladas_BONO2.pdf p.18",
+    "_archivo_origen": "07_guia_ensaladas_bono2.json"
+  },
+  {
+    "nombre": "Ensalada de aguacate con elote",
+    "ingredientes": [
+      "1/2 cebolla morada picada en cubos pequeños",
+      "2 tomates medianos maduros picados en cubos",
+      "1/2 taza de granos de elote cocidos",
+      "1 aguacate pequeño picado en cubos",
+      "Jugo de medio limón",
+      "Sal al gusto",
+      "Aceite de oliva al gusto",
+      "Hojas de lechuga lisa al gusto"
+    ],
+    "tipo_comida": "ensalada",
+    "preparacion": "Mezcla la cebolla morada, los tomates, el elote y el aguacate en un recipiente. Agrega la lechuga lisa al gusto. Aliña con el jugo de limón, sal y aceite de oliva. Mezcla suavemente hasta que todos los ingredientes queden bien integrados. Refrigera por unos minutos antes de servir para que esté más fresca.",
+    "fuente": "Guia_de_Ensaladas_BONO2.pdf p.19",
+    "_archivo_origen": "07_guia_ensaladas_bono2.json"
+  },
+  {
+    "nombre": "Ensalada de garbanzo con camote (batata-dulce)",
+    "ingredientes": [
+      "1/2 cebolla morada picada",
+      "1/4 taza de vinagre de manzana",
+      "1 taza de agua",
+      "1 cucharada de azúcar",
+      "1/2 cucharada de sal",
+      "Granos de pimienta al gusto",
+      "Hojas de rúcula al gusto",
+      "1 taza de garbanzos cocidos",
+      "1/2 camote (batata-dulce) cocido y cortado en cubos",
+      "1/2 pepino japonés cortado en cubos (con cáscara)",
+      "Perejil al gusto",
+      "Hojas de tomillo seco al gusto",
+      "2 cucharadas de aceite de oliva",
+      "2 cucharadas de vinagre de manzana",
+      "1 cucharada de sal",
+      "Pimienta negra molida al gusto"
+    ],
+    "tipo_comida": "ensalada",
+    "preparacion": "Mezcla el vinagre, el agua, el azúcar, la sal y los granos de pimienta; reserva (para encurtir la cebolla morada). En un tazón junta la rúcula, el garbanzo, el camote, el pepino y la cebolla morada. Aliña con el aceite de oliva, el vinagre de manzana, la sal y la pimienta negra molida. Finaliza espolvoreando el perejil y el tomillo seco al gusto.",
+    "fuente": "Guia_de_Ensaladas_BONO2.pdf p.20",
+    "_archivo_origen": "07_guia_ensaladas_bono2.json"
+  },
+  {
+    "nombre": "Ensalada oriental de acelga",
+    "ingredientes": [
+      "8 hojas de acelga en tiras (del ancho de un dedo)",
+      "1/2 zanahoria rallada (rallado fino)",
+      "1/2 cebolla en rebanadas finas",
+      "1/2 pimiento verde en tiras finas",
+      "1/2 taza de café de aceite",
+      "4 dientes de ajo cortados en láminas finas",
+      "4 cm de jengibre picado",
+      "1 taza de café de salsa de soya",
+      "2/3 de taza de café de vinagre",
+      "Ajonjolí blanco al gusto"
+    ],
+    "tipo_comida": "ensalada",
+    "preparacion": "Sofríe la acelga, la zanahoria, la cebolla y el pimiento en aceite con ajo y jengibre. Agrega la salsa de soya y el vinagre; mezcla bien. Finaliza espolvoreando ajonjolí blanco al gusto.",
+    "fuente": "Guia_de_Ensaladas_BONO2.pdf p.21",
+    "_archivo_origen": "07_guia_ensaladas_bono2.json"
+  },
+  {
+    "nombre": "Ensalada de frijol negro",
+    "ingredientes": [
+      "1 y 1/2 cucharadita de frijol negro",
+      "1/2 cebolla",
+      "1/2 pimiento verde",
+      "Tomates cherry al gusto",
+      "1/2 pepino",
+      "Jugo de 1/2 limón",
+      "Sal, cilantro fresco y orégano al gusto",
+      "Sal y pimienta negra molida al gusto",
+      "Un chorrito de aceite de oliva, vinagre y azúcar para el aderezo"
+    ],
+    "tipo_comida": "ensalada",
+    "preparacion": "Instrucciones impresas en la tarjeta (ver nota): 'Saltea la acelga, la zanahoria, la cebolla y el pimiento en aceite de oliva con ajo y jengibre. Agrega la salsa de soya y el vinagre; mezcla bien. Finaliza espolvoreando ajonjolí blanco al gusto.'",
+    "fuente": "Guia_de_Ensaladas_BONO2.pdf p.22",
+    "nota": "Problema de calidad de datos: las instrucciones impresas en esta tarjeta son casi idénticas a las de 'Ensalada oriental de acelga' (p.21) y no corresponden a los ingredientes de esta receta (frijol negro, cebolla, pimiento, tomates cherry, pepino, limón, cilantro, orégano); mencionan acelga, zanahoria, ajo, jengibre, salsa de soya y ajonjolí, que no aparecen en la lista de ingredientes de esta tarjeta. Aparenta ser un error de copiado/maquetación del PDF original; se transcribe tal como está impreso, pendiente de revisión por el nutricionista.",
+    "_archivo_origen": "07_guia_ensaladas_bono2.json"
+  },
+  {
+    "nombre": "Porridge Proteico",
+    "ingredientes": [
+      "200 ml de leche entera sin lactosa",
+      "2 cucharadas de postre de avena en salvado o en hojuelas",
+      "Canela en polvo"
+    ],
+    "tipo_comida": "postre",
+    "preparacion": "Mezclar el agua y la leche con la avena. Llevar al fuego hasta que espese. Cuando comience a espesar, retirar del fuego y agregar la canela.",
+    "fuente": "POSTRES_SIN_AZUCAR.pdf p.2",
+    "_archivo_origen": "08_postres_sin_azucar.json"
+  },
+  {
+    "nombre": "Pastel de Cajuzinho",
+    "ingredientes": [
+      "3 huevos",
+      "3 plátanos",
+      "1 taza de harina de coco",
+      "1 taza de harina de cacahuate",
+      "3/4 de taza de agua",
+      "1 cucharada de canela",
+      "4 cucharadas de cacao en polvo",
+      "1 cucharada de polvo para hornear"
+    ],
+    "tipo_comida": "postre",
+    "preparacion": "Licuar todos los ingredientes y hornear durante aproximadamente 40 minutos. Cobertura: ganache de chocolate 70% con crema de leche.",
+    "fuente": "POSTRES_SIN_AZUCAR.pdf p.3",
+    "_archivo_origen": "08_postres_sin_azucar.json"
+  },
+  {
+    "nombre": "Pastel en Taza",
+    "ingredientes": [
+      "1 plátano mediano (40 g)",
+      "1 huevo de gallina crudo, tamaño mediano (50 g)",
+      "1 cucharadita colmada de avena (4 g)"
+    ],
+    "tipo_comida": "postre",
+    "preparacion": "Mezclar todos los ingredientes y llevar al microondas.",
+    "fuente": "POSTRES_SIN_AZUCAR.pdf p.4",
+    "_archivo_origen": "08_postres_sin_azucar.json"
+  },
+  {
+    "nombre": "Pastel Fit de Zanahoria",
+    "ingredientes": [
+      "2 unidades de huevo de gallina",
+      "1 unidad mediana de zanahoria",
+      "3 cucharadas soperas de salvado de avena o harina de avena",
+      "1 cucharada sopera de aceite de oliva",
+      "1/2 cucharada de postre de levadura biológica",
+      "1 cucharada sopera colmada de edulcorante al gusto o xilitol"
+    ],
+    "tipo_comida": "postre",
+    "preparacion": "Licuar todos los ingredientes hasta obtener una masa homogénea, agregándolos poco a poco. Si la masa empieza a quedar muy espesa, añadir un poco de leche gradualmente. Colocar la mezcla en moldes pequeños y hornear a 180 °C durante aproximadamente 20 minutos. Alternativamente, calentar un sartén antiadherente con un chorrito de aceite de oliva, añadir porciones de la masa poco a poco y dorarlas por ambos lados.",
+    "fuente": "POSTRES_SIN_AZUCAR.pdf p.5",
+    "nota": "Posible solapamiento conceptual con 'Pastel Fit' (p.18), que también ofrece zanahoria rallada como opción de ingrediente base; se incluyen ambas recetas por tener listas e instrucciones distintas.",
+    "_archivo_origen": "08_postres_sin_azucar.json"
+  },
+  {
+    "nombre": "Panqueques de Plátano",
+    "ingredientes": [
+      "2 huevos",
+      "2 cucharadas de salvado de avena",
+      "1 plátano",
+      "Cacao en polvo al gusto",
+      "Canela en polvo al gusto",
+      "Leche descremada al gusto (solo para licuar mejor la mezcla)"
+    ],
+    "tipo_comida": "postre",
+    "preparacion": "Licuar todos los ingredientes hasta obtener una mezcla lisa y homogénea. Calentar un sartén y agregar un chorrito de aceite. Cuando esté bien caliente, verter la mezcla y dorar por ambos lados.",
+    "fuente": "POSTRES_SIN_AZUCAR.pdf p.6",
+    "_archivo_origen": "08_postres_sin_azucar.json"
+  },
+  {
+    "nombre": "Petit Gâteau Fit",
+    "ingredientes": [
+      "Mantequilla – 1 cucharada sopera rasa (20 g)",
+      "Chocolate amargo 70% cacao – 1 barra pequeña (30 g)",
+      "Huevo – 1 unidad mediana (45 g)",
+      "Harina de avena – 1 cucharada sopera (18 g)",
+      "Xilitol – 1 cucharada sopera (10 g)",
+      "Cacao en polvo – 1 cucharada sopera (15 g)"
+    ],
+    "tipo_comida": "postre",
+    "preparacion": "Derretir el chocolate y la mantequilla en el microondas. Agregar el huevo y mezclar bien. Incorporar la harina, el endulzante y el cacao. Engrasar una taza con mantequilla y cacao. Hornear durante 15 minutos a 180 °C (vigilar, ya que el tiempo puede variar según la potencia del horno).",
+    "fuente": "POSTRES_SIN_AZUCAR.pdf p.7",
+    "_archivo_origen": "08_postres_sin_azucar.json"
+  },
+  {
+    "nombre": "Helado Proteico de Fresa con Plátano",
+    "ingredientes": [
+      "Plátano – 1 unidad mediana (40 g)",
+      "Fresa – 10 unidades medianas (120 g)",
+      "Proteína whey aislada (sabor fresa o vainilla) – 1 medida (30 g)",
+      "Yogur natural – 1 porción (200 g)"
+    ],
+    "tipo_comida": "postre",
+    "preparacion": "Licuar en la licuadora las dos frutas, la proteína whey y el yogur. Colocar en un recipiente y dejar en el congelador hasta alcanzar la consistencia deseada.",
+    "fuente": "POSTRES_SIN_AZUCAR.pdf p.8",
+    "_archivo_origen": "08_postres_sin_azucar.json"
+  },
+  {
+    "nombre": "Pastel de Biomasa de Plátano Verde",
+    "ingredientes": [
+      "250 g de biomasa de plátano verde",
+      "5 huevos enteros",
+      "5 cucharadas de endulzante culinario (en polvo)",
+      "5 cucharadas de cacao en polvo",
+      "2 cucharadas de polvo para hornear"
+    ],
+    "tipo_comida": "postre",
+    "preparacion": "Mezclar todos los ingredientes secos. Licuar la biomasa con los huevos. Incorporar la mezcla líquida a los ingredientes secos y batir hasta obtener una mezcla homogénea. Verter en un molde y hornear a temperatura media durante 20 a 30 minutos.",
+    "fuente": "POSTRES_SIN_AZUCAR.pdf p.9",
+    "_archivo_origen": "08_postres_sin_azucar.json"
+  },
+  {
+    "nombre": "Galletas de Avena",
+    "ingredientes": [
+      "200 g de avena",
+      "2 cucharadas de canela en polvo",
+      "1 taza de harina de arroz",
+      "1 cucharada de levadura en polvo",
+      "1/2 taza de mantequilla",
+      "1 cucharada de leche descremada"
+    ],
+    "tipo_comida": "postre",
+    "preparacion": "Mezclar todos los ingredientes y amasar bien hasta obtener una masa homogénea. Añadir la leche al final y mezclar nuevamente. Extender la masa sobre una superficie lisa y cortar las galletas en la forma que se prefiera. Colocar en un horno precalentado a 180 °C durante aproximadamente 30 minutos, prestando atención para que no se quemen.",
+    "fuente": "POSTRES_SIN_AZUCAR.pdf p.10",
+    "_archivo_origen": "08_postres_sin_azucar.json"
+  },
+  {
+    "nombre": "Cookie de Cacahuate",
+    "ingredientes": [
+      "1 taza de harina de cacahuate (puede comprarse ya lista o hacerse en casa con cacahuates sin sal y tostados, licuados o procesados)",
+      "1 clara de huevo",
+      "2 cucharadas de endulzante de coco o mascabado o xilitol"
+    ],
+    "tipo_comida": "postre",
+    "preparacion": "Mezclar todos los ingredientes y amasar bien hasta obtener una masa homogénea. Formar bolitas y colocarlas en un horno precalentado a aproximadamente 180 °C durante unos 30 minutos, cuidando que no se quemen las galletas.",
+    "fuente": "POSTRES_SIN_AZUCAR.pdf p.11",
+    "_archivo_origen": "08_postres_sin_azucar.json"
+  },
+  {
+    "nombre": "Brownie de Plátano",
+    "ingredientes": [
+      "2 plátanos maduros",
+      "2 cucharadas de aceite de coco",
+      "2 cucharadas de avena en hojuelas finas",
+      "2 cucharadas de cacao en polvo",
+      "2 cucharadas de azúcar de coco"
+    ],
+    "tipo_comida": "postre",
+    "preparacion": "Mezclar todos los ingredientes en un recipiente y batir en la licuadora hasta obtener una masa homogénea. Untar un refractario pequeño con aceite de coco y verter la masa. Llevar al horno precalentado a 180 °C y hornear durante 15 minutos.",
+    "fuente": "POSTRES_SIN_AZUCAR.pdf p.12",
+    "_archivo_origen": "08_postres_sin_azucar.json"
+  },
+  {
+    "nombre": "Mermelada de Fresa",
+    "ingredientes": [
+      "10 fresas (frescas o congeladas)",
+      "1 cucharada sopera de endulzante",
+      "2 cucharadas soperas de semillas de chía"
+    ],
+    "tipo_comida": "postre",
+    "preparacion": "Llevar al fuego las fresas con el endulzante a fuego bajo y machacar cuando estén cocidas, agregar la chía y listo.",
+    "fuente": "POSTRES_SIN_AZUCAR.pdf p.13",
+    "_archivo_origen": "08_postres_sin_azucar.json"
+  },
+  {
+    "nombre": "Barra de Cereal",
+    "ingredientes": [
+      "200 g de avena",
+      "200 g de mantequilla",
+      "1/2 taza de harina de trigo integral",
+      "1 taza de azúcar de coco",
+      "100 g de nueces picadas",
+      "100 g de castañas de Brasil picadas",
+      "Coco rallado al gusto"
+    ],
+    "tipo_comida": "postre",
+    "preparacion": "Derretir la mantequilla durante 30 segundos en el microondas. Mezclar todos los ingredientes hasta formar una masa homogénea. Colocar la mezcla en un molde forrado con papel aluminio, presionando bien y nivelando la superficie. Marcar las porciones en la masa con una cuchara. Hornear en horno precalentado a temperatura media durante 30 minutos. Retirar del horno, dejar enfriar y refrigerar por 5 horas antes de cortar en cuadritos. Puede conservarse en el refrigerador.",
+    "fuente": "POSTRES_SIN_AZUCAR.pdf p.14",
+    "_archivo_origen": "08_postres_sin_azucar.json"
+  },
+  {
+    "nombre": "Yogur de Mango",
+    "ingredientes": [
+      "1 pote de yogur natural integral",
+      "2 trozos medianos de mango",
+      "1 cucharada de semillas de chía"
+    ],
+    "tipo_comida": "postre",
+    "preparacion": "Licuar todos los ingredientes en una licuadora hasta obtener una mezcla homogénea.",
+    "fuente": "POSTRES_SIN_AZUCAR.pdf p.15",
+    "_archivo_origen": "08_postres_sin_azucar.json"
+  },
+  {
+    "nombre": "Brigadeiro Fit",
+    "ingredientes": [
+      "1 taza de leche en polvo sin azúcar",
+      "1/4 taza de agua caliente",
+      "Xilitol"
+    ],
+    "tipo_comida": "postre",
+    "preparacion": "Batir todos los ingredientes en la licuadora y después colocar la mezcla en el refrigerador por 5 horas (para que quede más consistente). Enseguida, colocar la leche condensada en una cacerola con 2 cucharadas de sopa de cacao en polvo y mezclar hasta lograr el punto de brigadeiro.",
+    "fuente": "POSTRES_SIN_AZUCAR.pdf p.16",
+    "nota": "El modo de preparación impreso menciona 'leche condensada' como paso final, pero ese ingrediente no aparece en la lista de INGREDIENTES de la tarjeta original; se transcribe tal cual está impreso, posible erratum del material fuente.",
+    "_archivo_origen": "08_postres_sin_azucar.json"
+  },
+  {
+    "nombre": "Gelatina de Damasco",
+    "ingredientes": [
+      "4 cucharadas de granola sin azúcar",
+      "7 cucharadas de gelatina de damasco sin azúcar",
+      "3 botes de yogur natural",
+      "Almendras laminadas para decorar"
+    ],
+    "tipo_comida": "postre",
+    "preparacion": "Mezclar 3 cucharadas de la gelatina con 1 bote de yogur hasta formar una crema. En 4 tazas, distribuir el resto de los ingredientes en capas, comenzando con la gelatina, luego yogur y granola. Terminar con la capa de crema y decorar con las almendras laminadas. Servir congelado.",
+    "porciones": 4,
+    "fuente": "POSTRES_SIN_AZUCAR.pdf p.17",
+    "_archivo_origen": "08_postres_sin_azucar.json"
+  },
+  {
+    "nombre": "Pastel Fit",
+    "ingredientes": [
+      "1 taza de té de jugo de naranja o 3 manzanas o 3 plátanos medianos o 1 zanahoria grande rallada",
+      "3 huevos enteros",
+      "2 cucharadas soperas rasas de mantequilla o aceite de coco extra virgen",
+      "2 tazas de té de salvado de trigo o harina de avena",
+      "1/2 taza de té de xilitol o eritritol",
+      "1 cucharada sopera de polvo para hornear",
+      "Canela en polvo (opcional)"
+    ],
+    "tipo_comida": "postre",
+    "preparacion": "Mezclar todos los ingredientes (agregando por último el polvo para hornear). Engrasar un molde con aceite de coco o mantequilla, verter la mezcla y hornear por 30 a 40 minutos.",
+    "fuente": "POSTRES_SIN_AZUCAR.pdf p.18",
+    "nota": "Posible solapamiento conceptual con 'Pastel Fit de Zanahoria' (p.5): esta receta ofrece zanahoria rallada como una de varias opciones de ingrediente base, pero tiene lista de ingredientes y preparación propias; se incluyen ambas.",
+    "_archivo_origen": "08_postres_sin_azucar.json"
+  },
+  {
+    "nombre": "Pastel de Manzana Crujiente",
+    "ingredientes": [
+      "1 cucharada (sopa) de fécula de maíz",
+      "1 cucharada (sopa) de jugo de limón",
+      "1/4 taza de miel",
+      "1 cucharadita de canela en polvo",
+      "1 pizca de nuez moscada",
+      "1 pizca de sal",
+      "6 manzanas",
+      "4 plátanos machos (banana)",
+      "1/2 taza de harina de almendras",
+      "1 taza de avena en hojuelas",
+      "1 taza de azúcar mascabado",
+      "1/2 taza de aceite de coco"
+    ],
+    "tipo_comida": "postre",
+    "preparacion": "En un recipiente, mezclar la fécula de maíz con el jugo de limón. Agregar la miel, la canela, la nuez moscada y la sal; mezclar bien. Incorporar las manzanas y los plátanos cortados en cubos; mezclar nuevamente y reservar. En otro recipiente, combinar la harina de almendras, la avena, el azúcar mascabado y el aceite de coco. Montaje: untar un molde con mantequilla, colocar una capa de la mezcla seca (aproximadamente 1/4 de la mezcla), cubrir con la mezcla de manzana y plátano, y agregar el resto de la mezcla seca por encima. Hornear en horno precalentado a 180 °C durante 40 minutos.",
+    "fuente": "POSTRES_SIN_AZUCAR.pdf p.19",
+    "_archivo_origen": "08_postres_sin_azucar.json"
+  },
+  {
+    "nombre": "Mousse de Chocolate Light",
+    "ingredientes": [
+      "1 paquete de pudín diet de chocolate",
+      "1 sobre (12 g) de gelatina sin sabor e incolora",
+      "400 ml de leche",
+      "200 g de crema de leche light"
+    ],
+    "tipo_comida": "postre",
+    "preparacion": "Preparar el pudín diet de chocolate con 400 ml de leche y colocarlo para enfriar. Preparar la gelatina sin sabor e incolora según las instrucciones del empaque. Batir el pudín, la crema de leche y la gelatina en la licuadora hasta obtener una mezcla homogénea. Repartir en copas y llevar al refrigerador. Decorar al gusto.",
+    "fuente": "POSTRES_SIN_AZUCAR.pdf p.20",
+    "_archivo_origen": "08_postres_sin_azucar.json"
+  },
+  {
+    "nombre": "Gelatina con Crema y Fresas Light",
+    "ingredientes": [
+      "2 cajas de gelatina light sabor fresa",
+      "1 caja de fresas cortadas a la mitad (limpias y sin hojas)",
+      "1 caja de pudín light de coco",
+      "500 ml de leche descremada"
+    ],
+    "tipo_comida": "postre",
+    "preparacion": "Preparar el pudín con la leche siguiendo las instrucciones del empaque. Colocarlo en un refractario y dejarlo en el refrigerador durante 1 hora para que tome consistencia. Mientras tanto, preparar la gelatina: disolver las 2 cajas en 700 ml de agua (200 ml de agua caliente para disolver y luego agregar los otros 500 ml de agua fría). Reservar. Distribuir las fresas sobre la crema y verter la gelatina con una cuchara, con cuidado de que no penetre en la crema. Después, llevar al refrigerador hasta que la gelatina cuaje.",
+    "fuente": "POSTRES_SIN_AZUCAR.pdf p.21",
+    "_archivo_origen": "08_postres_sin_azucar.json"
+  },
+  {
+    "nombre": "Wrap de Tiras de Carne",
+    "ingredientes": [
+      "3 wraps integrales",
+      "1 cucharada de aceite de oliva o aceite de coco",
+      "Sal y pimienta negra al gusto",
+      "200 g de carne magra de res en tiras finas",
+      "150 g de queso cottage",
+      "100 g de champiñones en conserva"
+    ],
+    "tipo_comida": "almuerzo",
+    "preparacion": "Sofríe las tiras de carne en aceite hasta que estén cocidas y doradas, añade los champiñones y cocina 3 minutos más. Sazona con sal y pimienta y mezcla con el queso cottage. Abre los wraps, reparte la mezcla sobre cada uno, enróllalos como una crepa y sirve enseguida.",
+    "porciones": 3,
+    "tiempo_prep_min": 35,
+    "fuente": "RECETAS_PARA_PERSONAS_CON_DIABETES.pdf p.2",
+    "_archivo_origen": "09_recetas_diabeticos_p1-20.json"
+  },
+  {
+    "nombre": "Wrap de Carne con Calabacita",
+    "ingredientes": [
+      "2 wraps integrales",
+      "1 diente de ajo picado",
+      "Pimienta al gusto",
+      "Perejil al gusto",
+      "2 cucharadas de ricota picada",
+      "1/2 calabacita picada en cubitos",
+      "200 gramos de carne molida",
+      "Sal al gusto",
+      "1 cucharada de aceite de oliva o aceite de coco"
+    ],
+    "tipo_comida": "almuerzo",
+    "preparacion": "Dora el ajo picado en aceite de oliva o de coco, agrega la carne molida y sofríe. Después de 2 minutos añade la calabacita y deja sofreír; sazona con sal y pimienta. Después de 5 minutos agrega el perejil y la ricota picada, integra todo y reserva. Dora los wraps por ambos lados, rellénalos con la preparación, enróllalos y sírvelos cortados por la mitad.",
+    "porciones": 2,
+    "tiempo_prep_min": 35,
+    "fuente": "RECETAS_PARA_PERSONAS_CON_DIABETES.pdf p.3",
+    "_archivo_origen": "09_recetas_diabeticos_p1-20.json"
+  },
+  {
+    "nombre": "Wrap de Pollo",
+    "ingredientes": [
+      "2 wraps integrales",
+      "300 g de pechuga de pollo cocida y deshebrada",
+      "150 g de queso crema light",
+      "2 tazas de arúgula picada",
+      "1 taza de jitomate deshidratado",
+      "1 cucharada de aceite de oliva",
+      "jugo de 1/2 limón",
+      "sal y pimienta negra al gusto"
+    ],
+    "tipo_comida": "almuerzo",
+    "preparacion": "Sazona el pollo con sal y pimienta negra y sofríelo en aceite de oliva caliente unos 5 minutos; reserva. Mezcla el queso crema con el jugo de limón, sal y pimienta. Abre el wrap, unta la mezcla de queso crema, agrega la arúgula, el jitomate deshidratado y la pechuga deshebrada, y enrolla como una tortilla. Repite con los demás wraps y sirve enseguida.",
+    "porciones": 2,
+    "tiempo_prep_min": 35,
+    "fuente": "RECETAS_PARA_PERSONAS_CON_DIABETES.pdf p.4",
+    "_archivo_origen": "09_recetas_diabeticos_p1-20.json"
+  },
+  {
+    "nombre": "Panqueca Integral Nutritiva",
+    "ingredientes": [
+      "200 ml de leche desnatada",
+      "1/2 taza de té (60 g) de harina de almendras",
+      "1/2 taza de té (60 g) de harina de quinua o quinua en hojuelas",
+      "1 huevo"
+    ],
+    "tipo_comida": "desayuno",
+    "preparacion": "Coloca todos los ingredientes en la licuadora y bate hasta obtener una masa homogénea y líquida. Precalienta una sartén antiadherente untada con un poco de aceite de coco o mantequilla (retirando el exceso con papel de cocina). Vierte la masa girando la sartén para cubrir toda la superficie; en menos de 1 minuto despega los bordes con una espátula y voltea para cocinar del otro lado. Se puede rellenar con carne molida, ricotta con tomate, queso cottage o verduras, enrollar y cubrir con el resto del relleno o una salsa ligera.",
+    "porciones": 8,
+    "kcal_porcion": 63.0,
+    "tiempo_prep_min": 30,
+    "fuente": "RECETAS_PARA_PERSONAS_CON_DIABETES.pdf p.5",
+    "_archivo_origen": "09_recetas_diabeticos_p1-20.json"
+  },
+  {
+    "nombre": "Tapioca de Col Rizada",
+    "ingredientes": [
+      "1 y 1/2 tazas de fécula de yuca",
+      "2 hojas grandes de col rizada",
+      "1/2 taza de agua"
+    ],
+    "tipo_comida": "desayuno",
+    "preparacion": "Licúa las hojas de col rizada con el agua hasta obtener una mezcla bien triturada y cuela el jugo pasándolo por un colador. En un recipiente coloca la fécula de yuca y ve agregando poco a poco el jugo de col rizada, mezclando con las manos hasta formar una harina húmeda (puede que no se necesite todo el jugo, o que se necesite un poco más). Pasa la mezcla por un colador directo a una sartén o plancha precalentada, espolvorea sal al gusto y deja que se cocine.",
+    "porciones": 3,
+    "tiempo_prep_min": 40,
+    "fuente": "RECETAS_PARA_PERSONAS_CON_DIABETES.pdf p.6",
+    "nota": "El rendimiento se imprime como 'hasta 3 porciones'.",
+    "_archivo_origen": "09_recetas_diabeticos_p1-20.json"
+  },
+  {
+    "nombre": "Panqueca de Espinaca",
+    "ingredientes": [
+      "1 huevo",
+      "1 taza de harina de avena (o de tu preferencia)",
+      "1/2 taza de espinaca picada",
+      "Pimienta negra opcional",
+      "Ajo al gusto",
+      "Sal al gusto",
+      "1 taza de leche descremada o vegetal",
+      "1 cucharada (sopa) de aceite de coco o mantequilla"
+    ],
+    "tipo_comida": "desayuno",
+    "preparacion": "Coloca todos los ingredientes dentro de una licuadora y bate por algunos minutos hasta obtener una masa homogénea. Precalienta una sartén, engrásala si es necesario, vierte la masa y espárcela por todo el fondo. Cocina por ambos lados hasta que estén doradas. Rellena, lleva al horno por 5 minutos y ya está lista para servir. Para congelar, cocina las panquecas, envuélvelas en plástico transparente y congélalas; para descongelar, saca el día anterior o unas horas antes y calienta en el microondas por 1 minuto.",
+    "porciones": 1,
+    "tiempo_prep_min": 40,
+    "fuente": "RECETAS_PARA_PERSONAS_CON_DIABETES.pdf p.7",
+    "_archivo_origen": "09_recetas_diabeticos_p1-20.json"
+  },
+  {
+    "nombre": "Panquecas de Avena y Plátano",
+    "ingredientes": [
+      "2 plátanos",
+      "2 huevos",
+      "1/2 taza de avena en hojuelas",
+      "1 cucharada de extracto de vainilla",
+      "1 cucharada de canela (opcional)",
+      "alternativas: 1 cucharada de chocolate en polvo o 2 cucharadas de mantequilla de almendra"
+    ],
+    "tipo_comida": "desayuno",
+    "preparacion": "En un recipiente hondo aplasta los plátanos, agrega los huevos enteros y mezcla bien. Añade la vainilla, la avena y la canela (o el chocolate en polvo o la mantequilla de almendra). Calienta una sartén con un poco de aceite de coco o mantequilla ghee a fuego medio; coloca una cucharada grande (o un cucharón) de la mezcla y cocina de 2 a 3 minutos. Cuando la masa empiece a formar burbujas en la superficie, voltea y cocina 1 a 2 minutos más. Repite el proceso con el resto de la mezcla.",
+    "porciones": 4,
+    "tiempo_prep_min": 15,
+    "fuente": "RECETAS_PARA_PERSONAS_CON_DIABETES.pdf p.8",
+    "_archivo_origen": "09_recetas_diabeticos_p1-20.json"
+  },
+  {
+    "nombre": "Galletas de Avena y Canela",
+    "ingredientes": [
+      "1 taza (168 g) de mantequilla",
+      "24 g de endulzante para horno y estufa",
+      "1 yema",
+      "2 claras",
+      "1 1/4 tazas (270 ml) de leche descremada",
+      "2 tazas (222 g) de harina de trigo 100% integral",
+      "4 cucharaditas (16 g) de bicarbonato de sodio",
+      "5 cucharaditas (21 g) de canela en polvo",
+      "3 1/4 tazas (254 g) de avena en hojuelas",
+      "3/4 taza (76 g) de nuez de la India tostada y molida"
+    ],
+    "tipo_comida": "snack",
+    "preparacion": "Mezcla todos los ingredientes secos, excepto la avena y la nuez de la India. Agrega 120 ml de leche (3/4 de taza), la mantequilla, la yema y las claras, y mezcla bien. Agrega la avena, la canela y 150 ml de leche (1 taza) más, y mezcla. En una charola engrasada coloca la masa, extiéndela dejándola con un grosor delgado de 0.5 cm y córtala en cuadros, dejando un pequeño espacio de 0.5 cm entre cada uno. Hornea en horno precalentado a 200 °C durante 25 minutos.",
+    "porciones": 65,
+    "kcal_porcion": 250.1,
+    "tiempo_prep_min": 40,
+    "fuente": "RECETAS_PARA_PERSONAS_CON_DIABETES.pdf p.9",
+    "_archivo_origen": "09_recetas_diabeticos_p1-20.json"
+  },
+  {
+    "nombre": "Bizcochitos de Almidón de Yuca",
+    "ingredientes": [
+      "6 cucharadas grandes bien llenas (250 g) de almidón de yuca dulce",
+      "7 cucharadas soperas bien llenas (200 g) de mantequilla",
+      "2 huevos",
+      "4 cucharadas soperas (9 g) de endulzante apto para horno",
+      "1 cucharadita (2.75 g) de polvo para hornear",
+      "Canela en polvo: 2 cucharaditas + 1 cucharada (10 g)"
+    ],
+    "tipo_comida": "snack",
+    "preparacion": "Derrite la mantequilla y mézclala con el almidón de yuca; deja enfriar. Agrega el endulzante, el huevo, las dos cucharaditas de canela y, por último, el polvo para hornear; mezcla muy bien. Forma la masa en pequeños cuadrados y hornea en horno medio (200 °C). Si deseas, pásalos por canela cuando aún estén tibios.",
+    "porciones": 40,
+    "kcal_porcion": 66.0,
+    "tiempo_prep_min": 40,
+    "fuente": "RECETAS_PARA_PERSONAS_CON_DIABETES.pdf p.10",
+    "nota": "La lista de ingredientes indica '2 huevos', pero el modo de preparación menciona 'el huevo' en singular; se transcribe tal como aparece impreso.",
+    "_archivo_origen": "09_recetas_diabeticos_p1-20.json"
+  },
+  {
+    "nombre": "Cuscuz de Tapioca",
+    "ingredientes": [
+      "4 tazas de té (592 g) de leche descremada",
+      "1 botella (200 ml) de leche de coco diet",
+      "1 paquete (500 g) de tapioca (granos)",
+      "6 cucharadas de sopa (25 g) de edulcorante para horno y estufa",
+      "1/2 cucharadita de café de sal",
+      "1 paquete (100 g) de coco rallado descremado"
+    ],
+    "tipo_comida": "desayuno",
+    "preparacion": "Calienta la leche descremada y la leche de coco diet hasta el punto de ebullición, junto con el edulcorante y la sal. En una fuente coloca la tapioca con el coco rallado y mezcla (reservando un poco para colocar encima del cuscuz). Agrega las leches calientes, mezcla bien, pon el resto del coco rallado por encima y deja reposar por lo menos 1 hora o hasta que la tapioca haya absorbido todo el líquido.",
+    "porciones": 15,
+    "kcal_porcion": 184.0,
+    "tiempo_prep_min": 35,
+    "fuente": "RECETAS_PARA_PERSONAS_CON_DIABETES.pdf p.11",
+    "_archivo_origen": "09_recetas_diabeticos_p1-20.json"
+  },
+  {
+    "nombre": "Pastel de Harina de Maíz con Queso Fresco",
+    "ingredientes": [
+      "1 taza de harina fina de maíz (fubá)",
+      "1 taza de fécula de maíz",
+      "1/2 taza de aceite de oliva",
+      "1 cucharada de polvo para hornear",
+      "2 huevos grandes",
+      "1 taza de leche descremada",
+      "120 gramos de queso fresco",
+      "2 tomates maduros y limpios",
+      "1 cebolla cortada",
+      "1 cucharada de cebollín verde"
+    ],
+    "tipo_comida": "desayuno",
+    "preparacion": "Precalienta el horno a 210 °C. Lava y desinfecta los tomates, la cebolla y el cebollín; corta los tomates en rebanadas finas retirando las semillas, corta la cebolla en láminas y pica el cebollín; reserva. Cierne la harina de maíz, la fécula de maíz y el polvo para hornear. En la licuadora bate los huevos, la leche, el aceite de oliva y el queso durante 1 minuto; agrega las harinas poco a poco y continúa mezclando con una espátula. Engrasa un molde para panqué y espolvorea con harina de maíz. Vierte la mitad de la masa, coloca las rebanadas de tomate, la cebolla y el cebollín. Hornea durante 30 minutos, apaga el horno y deja reposar 5 minutos más; después de enfriar, desmolda.",
+    "kcal_porcion": 300.0,
+    "tiempo_prep_min": 60,
+    "fuente": "RECETAS_PARA_PERSONAS_CON_DIABETES.pdf p.12",
+    "nota": "El tamaño de porción se imprime como '20 g (medida casera)' en lugar de un número de porciones totales.",
+    "_archivo_origen": "09_recetas_diabeticos_p1-20.json"
+  },
+  {
+    "nombre": "Pan de Avena con Polvo para Hornear Dulce",
+    "ingredientes": [
+      "150 g de polvo para hornear dulce",
+      "180 g de avena en hojuelas",
+      "320 ml de agua tibia",
+      "1 cucharada de levadura seca (fermento biológico seco)",
+      "2 cucharadas de edulcorante para hornear",
+      "1 cucharada de aceite de coco",
+      "1 1/2 cucharadita de sal"
+    ],
+    "tipo_comida": "desayuno",
+    "preparacion": "Mezcla el polvo para hornear dulce, la avena, la levadura, la sal, el aceite y el edulcorante; agrega 1 taza (240 ml) del agua tibia. Deja reposar por aproximadamente 10 minutos y luego agrega el resto del agua. Transfiere la masa a un molde rectangular para pan y deja reposar por 15 minutos, o hasta que crezca (si el molde es muy grande, multiplica la cantidad de ingredientes por 2). Cuando la masa llegue al borde del molde, lleva al horno precalentado a 180 °C y hornea por 40 minutos.",
+    "porciones": 1,
+    "tiempo_prep_min": 60,
+    "fuente": "RECETAS_PARA_PERSONAS_CON_DIABETES.pdf p.13",
+    "_archivo_origen": "09_recetas_diabeticos_p1-20.json"
+  },
+  {
+    "nombre": "Pan de Avena de Sartén",
+    "ingredientes": [
+      "60 g de harina de avena",
+      "80 ml de agua filtrada",
+      "40 g de endulzante en polvo",
+      "1 cucharada de pasas",
+      "1 cucharadita de canela en polvo",
+      "1/2 cucharadita de polvo para hornear",
+      "Sal al gusto"
+    ],
+    "tipo_comida": "desayuno",
+    "preparacion": "Coloca todos los ingredientes secos en un recipiente y mezcla para combinarlos. Ve agregando el agua poco a poco, mezclando bien y dejando que la avena absorba antes de añadir más. Coloca la masa en un sartén antiadherente aún frío, engrasado con un poco de aceite o mantequilla ghee, lleva a fuego bajo y tapa el sartén. Cocina durante 3 minutos y voltea para dorar por el otro lado; cocina 3 minutos más con el sartén tapado, hasta que ambos lados estén dorados y levemente crujientes.",
+    "porciones": 1,
+    "tiempo_prep_min": 20,
+    "fuente": "RECETAS_PARA_PERSONAS_CON_DIABETES.pdf p.14",
+    "_archivo_origen": "09_recetas_diabeticos_p1-20.json"
+  },
+  {
+    "nombre": "Tortitas Integrales de Verduras",
+    "ingredientes": [
+      "1 calabacita en cubos",
+      "1 zanahoria en cubos",
+      "1 cebolla picada",
+      "170 g de crema de leche light",
+      "2 tazas (té) de harina de trigo 100% integral",
+      "1/3 de taza (té) de agua fría",
+      "1/3 de taza (té) de aceite de oliva o aceite de coco",
+      "1/2 manojo de brócoli picado",
+      "3 dientes de ajo picados",
+      "3 cucharadas (sopa) de queso mozzarella",
+      "Sal y pimienta negra molida al gusto"
+    ],
+    "tipo_comida": "almuerzo",
+    "preparacion": "Masa: mezcla el agua fría, la harina de trigo integral y el aceite de oliva hasta obtener una consistencia de masa para empanadas; extiende con un rodillo y corta en moldes individuales. Lleva al horno precalentado a 200 °C durante aproximadamente 10 minutos. Relleno: en una sartén caliente con aceite de oliva, sofríe la cebolla y el ajo hasta que estén dorados; agrega el brócoli cocido, la zanahoria y la calabacita, sazona con sal y pimienta y cocina 5 minutos más. Incorpora la crema de leche light, mezcla bien y retira del fuego; agrega el queso mozzarella y mezcla nuevamente. Vierte el relleno sobre la masa prehorneada, espolvorea más queso mozzarella por encima y regresa al horno hasta que esté dorado y bien gratinado.",
+    "tiempo_prep_min": 60,
+    "fuente": "RECETAS_PARA_PERSONAS_CON_DIABETES.pdf p.15",
+    "nota": "El rendimiento se imprime como 'varía según el tamaño de los moldes o la porción que elijas', sin número fijo de porciones.",
+    "_archivo_origen": "09_recetas_diabeticos_p1-20.json"
+  },
+  {
+    "nombre": "Empanada de Palmito y Quiabo",
+    "ingredientes": [
+      "3 tazas de té de harina de trigo 100% integral",
+      "1/2 taza de té de mantequilla sin sal",
+      "1 huevo",
+      "1 taza de té de leche descremada",
+      "1 pizca de sal",
+      "1 yema para pincelar",
+      "Relleno: 1 taza de té de palmito picado",
+      "Relleno: 1 taza de té de quimbombó (okra) sin semillas picado",
+      "Relleno: 1 cucharada de sopa de aceite de oliva",
+      "Relleno: 1/2 cebolla rallada",
+      "Relleno: 1 cucharada de sopa de perejil picado",
+      "Relleno: sal al gusto"
+    ],
+    "tipo_comida": "snack",
+    "preparacion": "En un recipiente grande agrega las harinas, la mantequilla, los huevos, la sal y la leche; mezcla bien hasta obtener una masa homogénea. Para el relleno, calienta el aceite en una sartén y sofríe la cebolla, luego agrega el palmito, el quimbombó, el perejil y sal al gusto; apaga el fuego y reserva. Extiende la masa en moldes individuales para empanadas formando las paredes y la base, coloca el relleno y cubre con el resto de la masa; repite hasta terminar. Barniza con la yema de huevo y hornea en horno precalentado a temperatura media hasta que estén doradas. Deja enfriar un poco, desmolda y sirve.",
+    "tiempo_prep_min": 65,
+    "fuente": "RECETAS_PARA_PERSONAS_CON_DIABETES.pdf p.16 (numeración impresa de página: 43)",
+    "nota": "El rendimiento se imprime como 'varía según el tamaño del molde o la opción personal', sin número fijo de porciones.",
+    "_archivo_origen": "09_recetas_diabeticos_p1-20.json"
+  },
+  {
+    "nombre": "Pastel de Carne Asada",
+    "ingredientes": [
+      "Masa: 3 1/2 tazas de harina 100% integral",
+      "Masa: 1 cucharada (sopa) rasa de levadura en polvo",
+      "Masa: 1/2 taza de agua tibia",
+      "Masa: 1/2 cebolla mediana rallada",
+      "Masa: 1 huevo batido para barnizar",
+      "Masa: 2 huevos enteros",
+      "Masa: 3 cucharadas (sopa) de mantequilla sin sal",
+      "Masa: 1 pizca de sal",
+      "Relleno: 1/2 lata de elote en grano escurrido (batido en la licuadora con 1/2 taza de agua)",
+      "Relleno: 1/2 lata de chícharos escurridos",
+      "Relleno: 2 tomates picados sin semillas",
+      "Relleno: 1/2 taza de arvejas escurridas",
+      "Relleno: 2 cucharadas de cebollín picado",
+      "Relleno: 1 cucharada (sopa) de aceite de oliva",
+      "Relleno: 1 diente de ajo machacado",
+      "Relleno: 1/2 cebolla mediana rallada",
+      "Relleno: 2 cucharadas de aceitunas picadas",
+      "Relleno: 300 g de carne magra molida",
+      "Relleno: Sal al gusto"
+    ],
+    "tipo_comida": "almuerzo",
+    "preparacion": "Masa: coloca la harina, la levadura, la mantequilla, la sal y los huevos enteros en un recipiente y mezcla; agrega poco a poco el agua tibia hasta obtener una masa firme y manejable que no se pegue en las manos. Amasa hasta que esté lisa, recorta como desee, cubra y deje reposar humedeciendo ligeramente las orillas con agua; presiona para cerrar, pincela con el huevo batido y hornea a 180 °C durante 30 minutos en una bandeja engrasada o cubierta con papel manteca. Relleno: en una olla caliente el aceite de oliva, el ajo y la cebolla para dorar; agrega la carne molida y la sal y cocina 4 minutos. Incorpora el elote y los chícharos licuados y las arvejas, cocina 2 minutos más; por último agrega los tomates y el cebollín, apaga el fuego y deja enfriar. El relleno puede variarse según preferencia.",
+    "porciones": 12,
+    "tiempo_prep_min": 60,
+    "fuente": "RECETAS_PARA_PERSONAS_CON_DIABETES.pdf p.17",
+    "nota": "El rendimiento se imprime como 'sugerimos 12 porciones' (sugerencia, no cifra fija).",
+    "_archivo_origen": "09_recetas_diabeticos_p1-20.json"
+  },
+  {
+    "nombre": "Omelette con Rúcula y Tomate Seco",
+    "ingredientes": [
+      "5 huevos",
+      "6 cucharadas (sopa) de leche descremada",
+      "1/2 taza de rúcula",
+      "1/3 taza de queso cottage",
+      "1/2 cucharadita (té) de pimienta negra molida",
+      "Sal al gusto"
+    ],
+    "tipo_comida": "desayuno",
+    "preparacion": "Bate los huevos con la leche y la sal hasta que queden bien integrados. Calienta un poco de aceite en una sartén a fuego medio y vierte el huevo batido. Cocina el omelette de un lado hasta que esté dorado y luego voltéalo con cuidado. Coloca la rúcula y el queso cottage en el centro del omelette y sazona con sal y pimienta. Deja que el queso se derrita ligeramente.",
+    "porciones": 3,
+    "tiempo_prep_min": 20,
+    "fuente": "RECETAS_PARA_PERSONAS_CON_DIABETES.pdf p.18",
+    "_archivo_origen": "09_recetas_diabeticos_p1-20.json"
+  },
+  {
+    "nombre": "Omelette de Pollo",
+    "ingredientes": [
+      "150 g de pechuga de pollo",
+      "2 huevos",
+      "1/2 cebolla picada",
+      "1/2 tomate picado",
+      "1/2 cucharada de mantequilla sin sal",
+      "Orégano, pimienta negra y sal al gusto"
+    ],
+    "tipo_comida": "desayuno",
+    "preparacion": "Sazona los filetes de pollo como prefieras y ásalos en un sartén; después de asarlos, deshebra el pollo. Agrega el tomate picado, la cebolla picada y sal al gusto, mezcla todos los ingredientes y reserva este relleno. Bate los huevos con un tenedor y agrega sal, pimienta y orégano al gusto. Calienta un sartén antiadherente y agrega la mantequilla; vierte los huevos batidos sobre el relleno de pollo. Espera a que el huevo cuaje y enrolla el omelette.",
+    "porciones": 3,
+    "tiempo_prep_min": 20,
+    "fuente": "RECETAS_PARA_PERSONAS_CON_DIABETES.pdf p.19 (numeración impresa de página: 46)",
+    "_archivo_origen": "09_recetas_diabeticos_p1-20.json"
+  },
+  {
+    "nombre": "Mix de Chips de Verduras",
+    "ingredientes": [
+      "Opciones de verduras (elegir una o más): Batata (camote), Rábano, Zanahoria, Calabacita, Ajonjolí, Berenjena, Betabel, Calabaza",
+      "Opciones de condimentos (elegir): Curry, Azafrán, Pimentón (páprika), Ajo en polvo, Orégano, y otros de tu preferencia",
+      "Aceite de oliva al gusto",
+      "Sal y pimienta negra molida al gusto"
+    ],
+    "tipo_comida": "snack",
+    "preparacion": "Precalienta el horno a 180 °C. Pela las verduras elegidas y córtalas en rodajas o tiras finas y uniformes de aproximadamente 1 mm de grosor. Coloca las verduras en un recipiente y mezcla con el aceite de oliva (lo suficiente para cubrirlas ligeramente), sal y pimienta negra molida al gusto. Hornea durante 20 minutos, luego voltea las tiras o rodajas y deja hornear otros 20 minutos más, o hasta que estén crujientes y doradas. Se puede preparar más de una verdura a la vez para crear un mix personalizado.",
+    "tiempo_prep_min": 40,
+    "fuente": "RECETAS_PARA_PERSONAS_CON_DIABETES.pdf p.20 (numeración impresa de página: 47)",
+    "nota": "El rendimiento se imprime como 'las porciones (se servirán como botanas o complementos)', sin número fijo de porciones.",
+    "_archivo_origen": "09_recetas_diabeticos_p1-20.json"
+  },
+  {
+    "nombre": "Vitamina para Despertar",
+    "ingredientes": [
+      "1/2 taza de espinaca",
+      "1/2 taza de frambuesas congeladas",
+      "2 cucharadas de linaza molida",
+      "1 cucharadita de canela en polvo",
+      "1/2 taza de yogur natural",
+      "1/2 taza de leche de almendras"
+    ],
+    "tipo_comida": "desayuno/bebida",
+    "preparacion": "Agrega la espinaca lavada en la licuadora junto con los demás ingredientes. Licua muy bien hasta obtener una mezcla suave y homogénea. Se puede sustituir la frambuesa por otra fruta.",
+    "porciones": 1,
+    "tiempo_prep_min": 15,
+    "fuente": "RECETAS_PARA_PERSONAS_CON_DIABETES.pdf p.48",
+    "_archivo_origen": "09_recetas_diabeticos_p21-48.json"
+  },
+  {
+    "nombre": "Torta Delicia",
+    "ingredientes": [
+      "Masa: 2 tazas (200g) harina de trigo 100% integral",
+      "2 (30g) yemas de huevo",
+      "1 cda (8g) levadura química en polvo",
+      "1 cda (4g) polvo para hornear",
+      "4 cdas (100g) mantequilla",
+      "Crema: 2 tazas (500ml) leche descremada",
+      "3 cdas (63g) crema de leche",
+      "1/2 cda (10g) yema de huevo",
+      "2 cdas (8g) polvo para hornear",
+      "2 gotas esencia de vainilla",
+      "Rodajas de manzana y gelatina de piña para cubrir"
+    ],
+    "tipo_comida": "postre",
+    "preparacion": "Masa: mezclar harina, yemas, levadura, polvo para hornear y mantequilla hasta masa homogénea; estirar en molde, picar con tenedor, hornear ~30min. Crema: cocer leche, crema, yema y polvo para hornear a fuego hasta espesar, dejar reposar, colocar sobre la masa. Cubrir con manzana y gelatina de piña, refrigerar.",
+    "porciones": 15,
+    "kcal_porcion": 122.0,
+    "tiempo_prep_min": 60,
+    "fuente": "RECETAS_PARA_PERSONAS_CON_DIABETES.pdf p.48",
+    "_archivo_origen": "09_recetas_diabeticos_p21-48.json"
+  },
+  {
+    "nombre": "Galletas de Avena y Nuez",
+    "ingredientes": [
+      "1 1/2 taza harina de trigo integral 100%",
+      "1 cda harina de linaza",
+      "3 cdas nueces picadas",
+      "1 cdta esencia de vainilla",
+      "1/2 cdta polvo para hornear",
+      "1 taza avena en hojuelas",
+      "1/2 taza edulcorante para hornear",
+      "1/2 taza mantequilla sin sal",
+      "1 huevo",
+      "mantequilla ghee para engrasar"
+    ],
+    "tipo_comida": "postre/snack",
+    "preparacion": "Mezclar todos los ingredientes hasta masa homogénea. Formar galletas con cuchara en molde engrasado, aplanar. Hornear a temperatura media ~20min hasta doradas.",
+    "porciones": 3,
+    "kcal_porcion": 152.0,
+    "tiempo_prep_min": 120,
+    "fuente": "RECETAS_PARA_PERSONAS_CON_DIABETES.pdf p.50",
+    "_archivo_origen": "09_recetas_diabeticos_p21-48.json"
+  },
+  {
+    "nombre": "Galletas de Jengibre",
+    "ingredientes": [
+      "40g edulcorante stevia",
+      "125g harina de trigo 100% integral",
+      "1 huevo",
+      "1/2 cdta jengibre en polvo",
+      "50g mantequilla sin sal",
+      "1/2 cdta canela en polvo"
+    ],
+    "tipo_comida": "postre/snack",
+    "preparacion": "Mezclar mantequilla con edulcorante. Añadir huevo. Agregar harina, canela y jengibre poco a poco. Formar masa, envolver y refrigerar 30min. Extender 1cm, cortar galletas, hornear a 180°C 12 minutos.",
+    "tiempo_prep_min": 50,
+    "temperatura_horno_c": 180,
+    "fuente": "RECETAS_PARA_PERSONAS_CON_DIABETES.pdf p.51",
+    "_archivo_origen": "09_recetas_diabeticos_p21-48.json"
+  },
+  {
+    "nombre": "Crepa con Mermelada de Fresa",
+    "ingredientes": [
+      "Masa: 1 taza (70g) harina de trigo especial",
+      "1 taza (70ml) harina de trigo integral",
+      "1/2 cdta sal",
+      "2 huevos (120g)",
+      "1 1/2 tazas (250ml) leche descremada",
+      "Mermelada: 3 manzanas verdes (390g)",
+      "2 manzanas rojas (260g)",
+      "30 unidades fresa (450g)",
+      "35g jugo de limón",
+      "1 cdta agar-agar",
+      "2 cdas (20g) endulzante Stevia",
+      "1 cda (5g) agua"
+    ],
+    "tipo_comida": "desayuno/postre",
+    "preparacion": "Masa: licuar todos los ingredientes, verter en sartén engrasado, dorar y voltear. Mermelada: cocer manzanas con limón y agua hasta hervir, tapar 15min, agregar fresas, cocer 30min más, añadir agar-agar hasta disolver, retirar del fuego y añadir endulzante.",
+    "porciones": 15,
+    "kcal_porcion": 50.0,
+    "tiempo_prep_min": 90,
+    "fuente": "RECETAS_PARA_PERSONAS_CON_DIABETES.pdf p.08",
+    "_archivo_origen": "09_recetas_diabeticos_p21-48.json"
+  },
+  {
+    "nombre": "Delicia de Mango con Chía",
+    "ingredientes": [
+      "3 mangos picados",
+      "jugo de 1 limón",
+      "2 tazas de agua filtrada",
+      "1/2 taza endulzante al gusto",
+      "2 claras a punto de nieve",
+      "1 cda rasa de chía",
+      "hojas de hierbabuena para decorar"
+    ],
+    "tipo_comida": "postre",
+    "preparacion": "Licuar mango con jugo de limón y agua. Incorporar chía, endulzante y claras batidas, mezclando suavemente. Repartir en moldes para hielo, congelar 2h. Batir hasta cremoso, dividir en 5 tazas, congelar. Decorar con hierbabuena.",
+    "porciones": 5,
+    "tiempo_prep_min": 120,
+    "fuente": "RECETAS_PARA_PERSONAS_CON_DIABETES.pdf p.09",
+    "_archivo_origen": "09_recetas_diabeticos_p21-48.json"
+  },
+  {
+    "nombre": "Canjica",
+    "ingredientes": [
+      "500g maíz para canjica",
+      "1 1/2 litro agua",
+      "2 tazas (250ml) leche descremada",
+      "1/2 frasco (80g) leche de coco",
+      "1/2 taza (46g) endulzante para horno y estufa",
+      "2 unidades canela en rama",
+      "2 unidades clavo",
+      "1 cda (27.68g) mantequilla",
+      "1 lata (164g) leche condensada dietética*",
+      "1 taza (250ml) agua hirviendo",
+      "2 cdas (12.9g) mantequilla",
+      "5 tazas (11g) endulzante",
+      "2 tazas (140g) leche en polvo descremada"
+    ],
+    "tipo_comida": "postre",
+    "preparacion": "Leche condensada dietética: licuar agua hirviendo, mantequilla, endulzante y leche en polvo 5min, enfriar. Canjica: licuar leche, leche de coco, endulzante y mantequilla; cuando los granos estén suaves agregar esta mezcla y la mantequilla, hervir; añadir esencia de vainilla si se desea.",
+    "porciones": 7,
+    "kcal_porcion": 1090.6,
+    "tiempo_prep_min": 60,
+    "fuente": "RECETAS_PARA_PERSONAS_CON_DIABETES.pdf p.57",
+    "_archivo_origen": "09_recetas_diabeticos_p21-48.json"
+  },
+  {
+    "nombre": "Churros",
+    "ingredientes": [
+      "Masa: 1 taza (100g) harina de trigo 100% integral",
+      "1 cda (15g) mantequilla",
+      "1 huevo (60g)",
+      "1 taza (200ml) agua",
+      "1 cda (2.5g) endulzante para horno y estufa",
+      "1 pizca sal",
+      "500ml aceite de coco",
+      "4 cdas rasas (30g) xilitol",
+      "1 cdta (3g) canela en polvo",
+      "1 receta leche condensada dietética",
+      "Leche condensada dietética: 1 taza llena (120g) leche en polvo descremada",
+      "1/2 taza (150ml) agua",
+      "1 cda rasa (20g) endulzante",
+      "1 cda colmada (28g) mantequilla sin sal"
+    ],
+    "tipo_comida": "postre",
+    "preparacion": "Licuar ingredientes de leche condensada 5min, reservar. Hervir agua, mantequilla, endulzante y sal; agregar harina de golpe y mezclar. Enfriar, agregar huevo. Formar churros con manga pastelera, freír en aceite no muy caliente. Pasar por canela y xilitol. Rellenar con leche condensada.",
+    "porciones": 4,
+    "kcal_porcion": 200.0,
+    "tiempo_prep_min": 60,
+    "fuente": "RECETAS_PARA_PERSONAS_CON_DIABETES.pdf p.58",
+    "_archivo_origen": "09_recetas_diabeticos_p21-48.json"
+  },
+  {
+    "nombre": "Manzana Acaramelada",
+    "ingredientes": [
+      "Manzana (2 piezas - 340g) o uva (10 piezas - 100g)",
+      "1/2 taza (150ml) agua",
+      "1 taza (150g) xilitol",
+      "palitos 2-10 piezas",
+      "colorante al gusto"
+    ],
+    "tipo_comida": "postre/snack",
+    "preparacion": "Hervir agua, xilitol y colorante 15min hasta formar hilo grueso de caramelo. Insertar palito en manzana/uva, sumergir 3 veces en caramelo. Dejar enfriar en charola con papel encerado.",
+    "porciones": 3,
+    "kcal_porcion": 413.0,
+    "tiempo_prep_min": 40,
+    "fuente": "RECETAS_PARA_PERSONAS_CON_DIABETES.pdf p.59",
+    "_archivo_origen": "09_recetas_diabeticos_p21-48.json"
+  },
+  {
+    "nombre": "Cookie",
+    "ingredientes": [
+      "1 1/2 taza (160g) harina de trigo 100% integral",
+      "1/2 cdta (2g) bicarbonato de sodio",
+      "1/2 taza (45g) fécula de maíz",
+      "4 cdas (80g) mantequilla",
+      "4 cdtas (15g) endulzante Stevia",
+      "2 claras",
+      "2 tabletas (60g) chocolate diet 70% cacao",
+      "2 cdas (22g) harina de avena",
+      "1 cdta (5ml) esencia de vainilla"
+    ],
+    "tipo_comida": "postre/snack",
+    "preparacion": "Formar corona con harina y bicarbonato en el centro. Verter fécula de maíz. Añadir mantequilla, endulzante, harina de avena y vainilla en el centro, mezclar cremoso. Agregar claras, luego chocolate picado, amasar. Formar cilindros, refrigerar 30min, cortar rebanadas, hornear ~15min.",
+    "porciones": 35,
+    "kcal_porcion": 47.0,
+    "tiempo_prep_min": 40,
+    "fuente": "RECETAS_PARA_PERSONAS_CON_DIABETES.pdf p.60",
+    "_archivo_origen": "09_recetas_diabeticos_p21-48.json"
+  },
+  {
+    "nombre": "Cuajada Fresca",
+    "ingredientes": [
+      "1 litro leche de vaca descremada",
+      "2 cdas (soperas) de cuajo"
+    ],
+    "tipo_comida": "postre/lácteo",
+    "preparacion": "Hervir la leche, enfriar a ~45°C. Diluir el cuajo en un poco de leche tibia y agregar al resto, mezclar aireando con cucharón. Colocar en recipientes de cerámica, tapar con paño grueso, dejar reposar 2-3h sin mover. Refrigerar mínimo 2h antes de consumir.",
+    "porcion_g": 200,
+    "kcal_porcion": 52.0,
+    "tiempo_prep_min": 45,
+    "fuente": "RECETAS_PARA_PERSONAS_CON_DIABETES.pdf p.61",
+    "_archivo_origen": "09_recetas_diabeticos_p21-48.json"
+  },
+  {
+    "nombre": "Beijinho",
+    "ingredientes": [
+      "3/4 taza coco rallado sin azúcar",
+      "1 1/2 taza leche en polvo descremada",
+      "1/2 taza agua",
+      "2 cdas mantequilla",
+      "1/2 taza leche descremada",
+      "1 cda postre fécula de maíz",
+      "1 taza endulzante para horno y estufa",
+      "clavos de la India para decorar"
+    ],
+    "tipo_comida": "postre",
+    "preparacion": "Colocar todos los ingredientes en una olla y llevar al fuego moviendo 15min hasta que se despegue del fondo. Dejar enfriar y formar bolitas. Decorar con clavos de la India, colocar en capacillos.",
+    "porcion_g": 20,
+    "kcal_porcion": 68.0,
+    "tiempo_prep_min": 45,
+    "fuente": "RECETAS_PARA_PERSONAS_CON_DIABETES.pdf p.62",
+    "_archivo_origen": "09_recetas_diabeticos_p21-48.json"
+  },
+  {
+    "nombre": "Chantilly Diet",
+    "ingredientes": [
+      "1 cda gelatina en polvo sin sabor",
+      "12 cdas agua fría",
+      "18 cdas agua hirviendo",
+      "18 cdas leche en polvo descremada",
+      "5 cdas jugo de limón",
+      "3 cdas endulzante al gusto"
+    ],
+    "tipo_comida": "postre/cobertura",
+    "preparacion": "Hidratar gelatina en agua fría, agregar agua hirviendo. Agregar leche en polvo, jugo de limón y endulzante, mezclar bien y llevar al congelador 15min. Batir hasta consistencia cremosa. Servir sobre frutas, pudines, pavés y mousses.",
+    "porcion_g": 120,
+    "kcal_porcion": 322.0,
+    "tiempo_prep_min": 45,
+    "fuente": "RECETAS_PARA_PERSONAS_CON_DIABETES.pdf p.63",
+    "_archivo_origen": "09_recetas_diabeticos_p21-48.json"
+  },
+  {
+    "nombre": "Pavé de Fresa",
+    "ingredientes": [
+      "2 cajas gelatina diet sabor fresa",
+      "2 vasos agua",
+      "12 fresas",
+      "2 sobres gelatina sin sabor",
+      "1.5 tazas leche descremada",
+      "8 cdas leche en polvo descremada",
+      "endulzante al gusto",
+      "2.5 rebanadas ricotta"
+    ],
+    "tipo_comida": "postre",
+    "preparacion": "Disolver gelatina de fresa en agua caliente, verter sobre fresas en molde, refrigerar para cuajar. Disolver gelatina sin sabor en agua fría, calentar sin hervir. Licuar con leche descremada, leche en polvo, ricotta y endulzante. Verter sobre la gelatina cuajada, refrigerar 4h.",
+    "porcion_g": 60,
+    "kcal_porcion": 125.0,
+    "tiempo_prep_min": 45,
+    "fuente": "RECETAS_PARA_PERSONAS_CON_DIABETES.pdf p.64",
+    "_archivo_origen": "09_recetas_diabeticos_p21-48.json"
+  },
+  {
+    "nombre": "Pudín de Leche Frío",
+    "ingredientes": [
+      "1 lata crema de leche light",
+      "1 lata leche condensada dietética",
+      "1 lata leche descremada",
+      "1 1/2 sobre gelatina en polvo sin sabor e incolora"
+    ],
+    "tipo_comida": "postre",
+    "preparacion": "Disolver la gelatina según instrucciones del empaque. Licuar la crema de leche, leche condensada, leche descremada y gelatina disuelta. Colocar en copas y refrigerar 4 horas.",
+    "porcion_g": 40,
+    "kcal_porcion": 95.0,
+    "tiempo_prep_min": 45,
+    "fuente": "RECETAS_PARA_PERSONAS_CON_DIABETES.pdf p.65",
+    "_archivo_origen": "09_recetas_diabeticos_p21-48.json"
+  },
+  {
+    "nombre": "Mousse de Guayaba",
+    "ingredientes": [
+      "1kg guayabas rojas",
+      "1/3 taza agua",
+      "1 cda gelatina en polvo sin sabor blanca",
+      "1 cdta ralladura de limón",
+      "2 claras"
+    ],
+    "tipo_comida": "postre",
+    "preparacion": "Pelar guayabas, retirar semillas, colar jugo de semillas con agua, licuar con pulpa. Hidratar gelatina en agua, disolver a baño María, agregar a la pulpa con ralladura. Batir claras a picos suaves e incorporar delicadamente. Colocar en tazón grande o 8 individuales, refrigerar 1h.",
+    "porcion_g": 120,
+    "kcal_porcion": 60.25,
+    "tiempo_prep_min": 45,
+    "fuente": "RECETAS_PARA_PERSONAS_CON_DIABETES.pdf p.66",
+    "_archivo_origen": "09_recetas_diabeticos_p21-48.json"
+  },
+  {
+    "nombre": "Mousse de Coco",
+    "ingredientes": [
+      "1 sobre grenetina sin sabor",
+      "2 cdas fécula de maíz",
+      "1 taza leche descremada",
+      "200g leche de coco light",
+      "4 claras de huevo",
+      "2 cdas endulzante para horno y estufa",
+      "2 cdas coco rallado fresco",
+      "6 cdas agua caliente"
+    ],
+    "tipo_comida": "postre",
+    "preparacion": "Batir claras a punto de nieve con pizca de sal. Hidratar grenetina en agua caliente. Mezclar endulzante, fécula, leche y leche de coco, cocer hasta espesar, agregar grenetina e incorporar claras con fouet. Refrigerar 3h, desmoldar y decorar con coco rallado.",
+    "porcion_g": 40,
+    "kcal_porcion": 99.0,
+    "tiempo_prep_min": 45,
+    "nota": "DUPLICADO: esta receta aparece 2 veces en el mismo archivo (p.01 'página",
+    "fuente": "RECETAS_PARA_PERSONAS_CON_DIABETES.pdf p.01 y p.67 (duplicado)",
+    "_archivo_origen": "09_recetas_diabeticos_p21-48.json"
+  },
+  {
+    "nombre": "Leche Condensada Dietética",
+    "ingredientes": [
+      "1 taza (200ml) leche en polvo descremada",
+      "150ml (3/4 taza) agua hirviendo",
+      "1 cda rasa endulzante para horno y estufa",
+      "1 cdta mantequilla"
+    ],
+    "tipo_comida": "ingrediente base/postre",
+    "preparacion": "Hervir el agua. Agregar todos los ingredientes a la licuadora, licuar ~5min. Colocar en recipiente con tapa y refrigerar mínimo 12 horas.",
+    "porcion_g": 200,
+    "kcal_porcion": 49.0,
+    "tiempo_prep_min": 45,
+    "fuente": "RECETAS_PARA_PERSONAS_CON_DIABETES.pdf p.02",
+    "_archivo_origen": "09_recetas_diabeticos_p21-48.json"
+  },
+  {
+    "nombre": "Torrijas",
+    "ingredientes": [
+      "3 unidades pan francés integral del día anterior",
+      "300ml leche descremada",
+      "2 cdas endulzante para horno y estufa",
+      "3 claras",
+      "2 yemas",
+      "1 cda rasa harina de trigo 100% integral",
+      "1 cda mantequilla sin sal",
+      "1/4 taza (40g) xilitol",
+      "1/2 cda postre leche en polvo descremada",
+      "1/2 cda postre canela en polvo"
+    ],
+    "tipo_comida": "postre/desayuno",
+    "preparacion": "Remojar el pan en leche con endulzante, reposar 20min. Batir claras a nieve, añadir yemas, harina y endulzante. Pasar el pan por esta mezcla y hornear en molde engrasado a 250°C. Pasar aún calientes por mezcla de xilitol, leche en polvo y canela.",
+    "porciones": 6,
+    "kcal_porcion": 155.0,
+    "tiempo_prep_min": 60,
+    "temperatura_horno_c": 250,
+    "fuente": "RECETAS_PARA_PERSONAS_CON_DIABETES.pdf p.03",
+    "_archivo_origen": "09_recetas_diabeticos_p21-48.json"
+  },
+  {
+    "nombre": "Curau de Maíz",
+    "ingredientes": [
+      "6 unidades (431g) elotes",
+      "3 1/2 tazas (500ml) leche descremada",
+      "2 cdas colmadas (11.5g) endulzante para horno y estufa",
+      "1 cda (50g) mantequilla",
+      "3 cdas (46.76g) avena",
+      "1 cda postre (4g) canela en polvo"
+    ],
+    "tipo_comida": "postre",
+    "preparacion": "Desgranar el elote, licuar con la leche y colar. Agregar los demás ingredientes y llevar a fuego medio moviendo hasta obtener crema espesa.",
+    "porciones": 13,
+    "kcal_porcion": 160.6,
+    "tiempo_prep_min": 60,
+    "fuente": "RECETAS_PARA_PERSONAS_CON_DIABETES.pdf p.04",
+    "_archivo_origen": "09_recetas_diabeticos_p21-48.json"
+  },
+  {
+    "nombre": "Mousse de Fruta",
+    "ingredientes": [
+      "1 lata leche condensada dietética",
+      "1 lata crema de leche light",
+      "1 taza jugo concentrado de preferencia (maracuyá, durazno, mango, naranja)",
+      "1 sobre grenetina en polvo sin sabor e incolora"
+    ],
+    "tipo_comida": "postre",
+    "preparacion": "Licuar leche condensada y crema de leche, agregar poco a poco el jugo concentrado. Añadir grenetina disuelta según instrucciones y licuar bien. Verter en copas, refrigerar ~3h. Decorar con la misma fruta.",
+    "porcion_g": 200,
+    "kcal_porcion": 108.08,
+    "tiempo_prep_min": 45,
+    "fuente": "RECETAS_PARA_PERSONAS_CON_DIABETES.pdf p.05",
+    "_archivo_origen": "09_recetas_diabeticos_p21-48.json"
+  },
+  {
+    "nombre": "Flan de Yogurt",
+    "ingredientes": [
+      "1 sobre grenetina en polvo sin sabor e incolora",
+      "1 lata leche condensada dietética",
+      "1 lata crema de leche light",
+      "2 tazas yogurt descremado"
+    ],
+    "tipo_comida": "postre",
+    "preparacion": "Disolver grenetina en 5 cdas de agua, baño María. Licuar grenetina, leche condensada, crema de leche y yogurt. Verter en copas, refrigerar 4h. Cobertura opcional: jalea light o pasta de guayaba light derretida.",
+    "porcion_g": 40,
+    "kcal_porcion": 55.0,
+    "tiempo_prep_min": 45,
+    "fuente": "RECETAS_PARA_PERSONAS_CON_DIABETES.pdf p.06",
+    "_archivo_origen": "09_recetas_diabeticos_p21-48.json"
+  },
+  {
+    "nombre": "Mousse de Limón",
+    "ingredientes": [
+      "1 lata leche condensada dietética",
+      "1 lata crema de leche light",
+      "250ml jugo de limón",
+      "1 cdta esencia de vainilla",
+      "3 sobres grenetina en polvo sin sabor e incolora",
+      "endulzante para horno y estufa al gusto",
+      "ralladura de cáscara de limón"
+    ],
+    "tipo_comida": "postre",
+    "preparacion": "Disolver grenetina según instrucciones. Licuar crema de leche, leche condensada, jugo de limón, vainilla, ralladura y endulzante. Agregar grenetina, licuar 2min más. Repartir en copas, decorar con ralladura.",
+    "porcion_g": 40,
+    "kcal_porcion": 113.0,
+    "tiempo_prep_min": 45,
+    "fuente": "RECETAS_PARA_PERSONAS_CON_DIABETES.pdf p.07",
+    "_archivo_origen": "09_recetas_diabeticos_p21-48.json"
+  },
+  {
+    "nombre": "Tarta de Ricotta (Cheesecake)",
+    "ingredientes": [
+      "300g ricotta",
+      "1 lata leche condensada dietética",
+      "1 lata crema de leche light",
+      "4 yemas",
+      "4 claras a punto de nieve"
+    ],
+    "tipo_comida": "postre",
+    "preparacion": "Licuar el queso, leche condensada, crema de leche y yemas. Incorporar delicadamente las claras a punto de nieve sin batir. Engrasar molde con mantequilla y espolvorear endulzante. Hornear. Cobertura sugerida: jalea light, chocolate light o pulpa de maracuyá.",
+    "porcion_g": 120,
+    "kcal_porcion": 176.58,
+    "tiempo_prep_min": 45,
+    "fuente": "RECETAS_PARA_PERSONAS_CON_DIABETES.pdf p.08(2)",
+    "_archivo_origen": "09_recetas_diabeticos_p21-48.json"
+  },
+  {
+    "nombre": "Tarta Moussé de Maracuyá",
+    "ingredientes": [
+      "Masa: 4 cdas colmadas (180g) harina de trigo 100% integral",
+      "5 cdas postre (75g) mantequilla sin sal",
+      "1 unidad (15g) yema",
+      "1/4 taza (50ml) agua",
+      "1 cda rasa (1g) xilitol",
+      "1 cdta (1.24g) sal",
+      "Leche condensada dietética: 1 taza requesón (120g) leche en polvo descremada",
+      "1/2 taza requesón (150ml) agua",
+      "1 cda rasa (20g) endulzante",
+      "1 cda colmada (28g) mantequilla sin sal",
+      "Mousse: 1 1/2 taza (350ml) jugo de maracuyá",
+      "1 lata sin suero (236g) crema de leche light",
+      "1/2 paquete (6g) grenetina en polvo incolora",
+      "1 receta leche condensada dietética"
+    ],
+    "tipo_comida": "postre",
+    "preparacion": "Masa: mezclar harina, sal y endulzante con mantequilla hasta arenilla, agregar yema y agua. Forrar molde, hornear a 200°C hasta dorar. Mousse: licuar rápidamente los ingredientes, rellenar la base, refrigerar 3h, decorar con semilla de maracuyá.",
+    "porciones": 8,
+    "kcal_porcion": 366.0,
+    "tiempo_prep_min": 30,
+    "temperatura_horno_c": 200,
+    "fuente": "RECETAS_PARA_PERSONAS_CON_DIABETES.pdf p.09(2)",
+    "_archivo_origen": "09_recetas_diabeticos_p21-48.json"
+  },
+  {
+    "nombre": "Barritas de Plátano con Chocolate Dietético",
+    "ingredientes": [
+      "1/2 taza avena en hojuelas finas",
+      "1/2 taza salvado de trigo",
+      "1/2 taza harina de trigo 100% integral",
+      "1/2 taza endulzante para horno y estufa",
+      "1/2 taza jugo de naranja concentrado",
+      "2 cdas mantequilla",
+      "2 claras",
+      "3 plátanos",
+      "2 cdtas polvo para hornear",
+      "Cobertura: 200g chocolate oscuro dietético"
+    ],
+    "tipo_comida": "postre/snack",
+    "preparacion": "Licuar los ingredientes y colocar en molde rectangular (26x20cm) engrasado. Hornear a 180°C ~30min hasta firme. Al salir del horno, colocar chocolate en trocitos y extender hasta cubrir. Enfriar y cortar en 12 barritas.",
+    "porciones": 12,
+    "kcal_porcion": 175.0,
+    "tiempo_prep_min": 30,
+    "temperatura_horno_c": 180,
+    "fuente": "RECETAS_PARA_PERSONAS_CON_DIABETES.pdf p.10",
+    "_archivo_origen": "09_recetas_diabeticos_p21-48.json"
+  },
+  {
+    "nombre": "Bowl de Pollo con Quinoa y Espinacas (Espaguetis Carbonara con Pollo)",
+    "ingredientes": [
+      "200g pechuga de pollo a la parrilla cortada en tiras",
+      "1/2 taza quinoa cruda (80g)",
+      "1 taza espinacas frescas (40g)",
+      "1/2 pepino cortado en medias lunas (100g)",
+      "1 cda aceite de oliva (15ml)",
+      "jugo de 1 limón (30ml)",
+      "sal y pimienta al gusto"
+    ],
+    "tipo_comida": "almuerzo/comida",
+    "preparacion": "Cocinar la quinoa (1 taza de agua por cada 1/2 taza de quinoa, hervir 15min). Asar el pollo con aceite de oliva, sal y pimienta, cortar en tiras. Mezclar la quinoa cocida con espinacas, pepino y pollo. Rociar con aceite de oliva y jugo de limón, mezclar y servir.",
+    "porciones": 2,
+    "tiempo_prep_min": 25,
+    "dificultad": "Intermediario",
+    "fuente": "SALADAS_PARA_PERDER_PESO.pdf p.2 (nombre original mal traducido del portugués)",
+    "_archivo_origen": "10_ensaladas_perder_peso.json"
+  },
+  {
+    "nombre": "Ensalada de Garbanzos con Tomate y Menta",
+    "ingredientes": [
+      "1 taza garbanzos cocidos (200g)",
+      "1 tomate mediano cortado en cubos (130g)",
+      "1/2 cebolla roja en rodajas finas (50g)",
+      "2 cdas menta fresca picada (10g)",
+      "1 cda aceite de oliva (15ml)",
+      "1 cda vinagre de sidra de manzana (15ml)",
+      "sal y pimienta al gusto"
+    ],
+    "tipo_comida": "almuerzo/comida",
+    "preparacion": "Mezclar todos los ingredientes en un tazón grande. Añadir aceite de oliva, vinagre, sal y pimienta. Mezclar bien y refrigerar 10 minutos antes de servir.",
+    "porciones": 2,
+    "tiempo_prep_min": 15,
+    "dificultad": "Fácil",
+    "fuente": "SALADAS_PARA_PERDER_PESO.pdf p.3",
+    "_archivo_origen": "10_ensaladas_perder_peso.json"
+  },
+  {
+    "nombre": "Ensalada de Zanahoria, Sésamo y Calabacín",
+    "ingredientes": [
+      "1 calabacín pequeño rallado (150g)",
+      "1 zanahoria mediana rallada (80g)",
+      "1 cda semillas de sésamo (10g)",
+      "1 cda aceite de oliva (15ml)",
+      "jugo de 1/2 limón (15ml)",
+      "sal y pimienta al gusto"
+    ],
+    "tipo_comida": "almuerzo/guarnición",
+    "preparacion": "Rallar el calabacín y la zanahoria con el lado grueso del rallador. Mezclar en un bol con las semillas de sésamo. Sazonar con aceite de oliva, limón, sal y pimienta. Servir inmediatamente.",
+    "porciones": 2,
+    "tiempo_prep_min": 10,
+    "dificultad": "Fácil",
+    "fuente": "SALADAS_PARA_PERDER_PESO.pdf p.4",
+    "_archivo_origen": "10_ensaladas_perder_peso.json"
+  },
+  {
+    "nombre": "Ensalada de Lechuga, Huevo Cocido y Aguacate",
+    "ingredientes": [
+      "4 hojas de lechuga iceberg (40g)",
+      "2 huevos duros en rodajas",
+      "1/2 aguacate mediano cortado en cubos (100g)",
+      "1 cda aceite de oliva (15ml)",
+      "jugo de 1/2 limón (15ml)",
+      "sal al gusto"
+    ],
+    "tipo_comida": "almuerzo/comida",
+    "preparacion": "Colocar la lechuga en un plato. Añadir el aguacate y el huevo en rodajas. Aliñar con aceite de oliva, limón y sal. Servir inmediatamente.",
+    "porciones": 2,
+    "tiempo_prep_min": 15,
+    "dificultad": "Fácil",
+    "fuente": "SALADAS_PARA_PERDER_PESO.pdf p.5",
+    "_archivo_origen": "10_ensaladas_perder_peso.json"
+  },
+  {
+    "nombre": "Ensalada de Lentejas con Zanahoria y Cúrcuma",
+    "ingredientes": [
+      "1 taza lentejas cocidas (200g)",
+      "1 zanahoria rallada (80g)",
+      "1 cdta cúrcuma (2g)",
+      "1 cda aceite de oliva (15ml)",
+      "1 cda vinagre de sidra de manzana (15ml)",
+      "sal y pimienta al gusto"
+    ],
+    "tipo_comida": "almuerzo/comida",
+    "preparacion": "Cocer las lentejas en agua con sal hasta que estén blandas (~15min). Mezclar con zanahoria, cúrcuma, aceite de oliva y vinagre. Escurrir y dejar enfriar completamente. Servir la ensalada fría.",
+    "porciones": 2,
+    "tiempo_prep_min": 20,
+    "dificultad": "Intermediario",
+    "fuente": "SALADAS_PARA_PERDER_PESO.pdf p.6",
+    "_archivo_origen": "10_ensaladas_perder_peso.json"
+  },
+  {
+    "nombre": "Ensalada de Trozos Crujientes (Col Rizada con Mango y Nueces de Brasil)",
+    "ingredientes": [
+      "1 taza col rizada (kale) picada (40g)",
+      "1/2 mango cortado en tiras (150g)",
+      "2 nueces de Brasil picadas (20g)",
+      "1 cda aceite de oliva (15ml)",
+      "jugo de 1/2 limón (15ml)",
+      "sal al gusto"
+    ],
+    "tipo_comida": "almuerzo/comida",
+    "preparacion": "Masajear la col con un poco de limón y sal durante 1 minuto (para eliminar el amargor). Añadir el mango y las nueces de Brasil. Rociar con aceite de oliva y servir.",
+    "porciones": 2,
+    "tiempo_prep_min": 10,
+    "dificultad": "Fácil",
+    "fuente": "SALADAS_PARA_PERDER_PESO.pdf p.7",
+    "_archivo_origen": "10_ensaladas_perder_peso.json"
+  },
+  {
+    "nombre": "Ensalada de Pepino con Yogur y Eneldo",
+    "ingredientes": [
+      "1 pepino japonés cortado en rodajas finas (150g)",
+      "2 cdas yogur natural desnatado (30g)",
+      "1 cda eneldo fresco picado (10g)",
+      "jugo de 1/2 limón (15ml)",
+      "sal y pimienta al gusto"
+    ],
+    "tipo_comida": "almuerzo/comida",
+    "preparacion": "Mezclar todos los ingredientes en un bol. Enfriar en el refrigerador durante 10 minutos antes de servir.",
+    "porciones": 2,
+    "tiempo_prep_min": 10,
+    "dificultad": "Fácil",
+    "fuente": "SALADAS_PARA_PERDER_PESO.pdf p.8",
+    "_archivo_origen": "10_ensaladas_perder_peso.json"
+  },
+  {
+    "nombre": "Ensalada de Col Morada",
+    "ingredientes": [
+      "1 taza repollo morado en rodajas (80g)",
+      "1/2 manzana verde en rodajas finas (75g)",
+      "1 cda aceite de oliva (15ml)",
+      "jugo de 1 limón (30ml)",
+      "1 cdta miel (5ml)",
+      "sal al gusto"
+    ],
+    "tipo_comida": "almuerzo/comida",
+    "preparacion": "Mezclar la col y la manzana en un bol para ensalada. En otro recipiente, mezclar el aceite de oliva, el limón, la miel y la sal. Rociar la ensalada con el aderezo y servir.",
+    "porciones": 2,
+    "tiempo_prep_min": 15,
+    "dificultad": "Fácil",
+    "fuente": "SALADAS_PARA_PERDER_PESO.pdf p.9",
+    "_archivo_origen": "10_ensaladas_perder_peso.json"
+  },
+  {
+    "nombre": "Ensalada de Arroz Integral con Verduras",
+    "ingredientes": [
+      "1 taza arroz integral cocido (180g)",
+      "1/2 zanahoria rallada (40g)",
+      "1/2 taza guisantes cocidos (80g)",
+      "1 cda aceite de oliva (15ml)",
+      "1 cda vinagre de sidra de manzana (15ml)",
+      "sal y hierbas al gusto"
+    ],
+    "tipo_comida": "almuerzo/comida",
+    "preparacion": "Mezclar el arroz cocido con las verduras. Sazonar con aceite de oliva, vinagre, sal y hierbas. Servir a temperatura ambiente.",
+    "porciones": 2,
+    "tiempo_prep_min": 20,
+    "dificultad": "Intermediario",
+    "fuente": "SALADAS_PARA_PERDER_PESO.pdf p.10",
+    "_archivo_origen": "10_ensaladas_perder_peso.json"
+  },
+  {
+    "nombre": "Ensalada de Pollo a la Parrilla con Calabacín y Hojas Verdes",
+    "ingredientes": [
+      "150g tiras de pechuga de pollo a la parrilla",
+      "1 taza hojas verdes variadas (rúcula, lechuga, berros) (40g)",
+      "1/2 calabacín a la parrilla en rodajas (100g)",
+      "1 cda aceite de oliva (15ml)",
+      "1 cdta mostaza (5g)",
+      "jugo de 1/2 limón (15ml)",
+      "sal y pimienta al gusto"
+    ],
+    "tipo_comida": "almuerzo/comida",
+    "preparacion": "Asar el pollo y el calabacín con sal y aceite de oliva. Mezclar las hojas verdes con el pollo y el calabacín. Preparar aderezo con limón, mostaza y aceite, rociar sobre la ensalada.",
+    "porciones": 2,
+    "tiempo_prep_min": 20,
+    "dificultad": "Intermediario",
+    "fuente": "SALADAS_PARA_PERDER_PESO.pdf p.11",
+    "_archivo_origen": "10_ensaladas_perder_peso.json"
+  }
+]
