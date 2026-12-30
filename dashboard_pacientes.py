@@ -501,7 +501,9 @@ def _render_mosaico_pacientes(nombres_mostrar: list[str], ultima_actividad: dict
 
 @st.dialog("Settings", width="large")
 def _settings_dialog():
-    tab_usuarios, tab_borrar, tab_tokens = st.tabs(["Usuarios", "Eliminar paciente", "Tokens de Garmin"])
+    tab_usuarios, tab_borrar, tab_tokens, tab_recetas = st.tabs(
+        ["Usuarios", "Eliminar paciente", "Tokens de Garmin", "Recetas"]
+    )
 
     with tab_usuarios:
         st.caption("Crea una cuenta para cada nutrióloga -- con su propio usuario y contraseña.")
@@ -584,6 +586,136 @@ def _settings_dialog():
                         st.rerun()
         else:
             st.caption("Ningún paciente tiene un token de Garmin guardado todavía.")
+
+    with tab_recetas:
+        st.caption(
+            "Revisa cada receta transcrita de los recetarios en PDF: ajústale las tags y apruébala para "
+            "que empiece a salir en el cruce automático de cada paciente (pestaña Resumen -> Análisis y "
+            "recomendaciones) -- ninguna receta en 'borrador' le llega a un paciente."
+        )
+        conteos_recetas = recetas_store.contar_por_estado(_engine())
+        col_cr1, col_cr2 = st.columns(2)
+        col_cr1.metric("En borrador (pendientes)", conteos_recetas.get("borrador", 0))
+        col_cr2.metric("Aprobadas", conteos_recetas.get("aprobada", 0))
+
+        col_rf1, col_rf2 = st.columns([1, 2])
+        with col_rf1:
+            filtro_estado_receta = st.selectbox(
+                "Mostrar", ["Pendientes (borrador)", "Aprobadas", "Todas"], key="recetas_filtro_estado",
+            )
+        with col_rf2:
+            busqueda_receta = st.text_input(
+                ":material/search: Buscar por nombre", key="recetas_busqueda", placeholder="Escribe un nombre...",
+            )
+        estado_receta_map = {"Pendientes (borrador)": "borrador", "Aprobadas": "aprobada", "Todas": None}
+        recetas_filtradas = recetas_store.listar_todas(
+            _engine(), estado=estado_receta_map[filtro_estado_receta], busqueda=busqueda_receta,
+        )
+
+        if not recetas_filtradas:
+            st.caption("Nada que mostrar con ese filtro.")
+        else:
+            if "recetas_indice" not in st.session_state or st.session_state["recetas_indice"] >= len(recetas_filtradas):
+                st.session_state["recetas_indice"] = 0
+            idx_receta = st.session_state["recetas_indice"]
+
+            col_rn1, col_rn2, col_rn3 = st.columns([1, 3, 1])
+            with col_rn1:
+                if st.button(":material/chevron_left:", key="receta_anterior", disabled=idx_receta == 0):
+                    st.session_state["recetas_indice"] = max(0, idx_receta - 1)
+                    st.rerun()
+            with col_rn2:
+                st.caption(f"Receta {idx_receta + 1} de {len(recetas_filtradas)}")
+            with col_rn3:
+                if st.button(
+                    ":material/chevron_right:", key="receta_siguiente",
+                    disabled=idx_receta >= len(recetas_filtradas) - 1,
+                ):
+                    st.session_state["recetas_indice"] = min(len(recetas_filtradas) - 1, idx_receta + 1)
+                    st.rerun()
+
+            receta = recetas_filtradas[idx_receta]
+            badge_estado = ":material/warning: Borrador" if receta["estado"] == "borrador" else ":material/check_circle: Aprobada"
+            st.markdown(f"#### {receta['nombre']}")
+            st.caption(f"{badge_estado} · Fuente: {receta.get('fuente') or 'sin fuente'}")
+
+            col_ri1, col_ri2 = st.columns(2)
+            col_ri1.caption(f"**kcal/porción:** {receta.get('kcal') if receta.get('kcal') is not None else 'sin dato'}")
+            col_ri2.caption(f"**Tiempo de prep.:** {receta.get('tiempo_prep_min') if receta.get('tiempo_prep_min') is not None else 'sin dato'} min")
+
+            ingredientes_receta = receta.get("ingredientes") or []
+            st.markdown("**Ingredientes:**")
+            for ing in ingredientes_receta:
+                texto_ing = ing.get("texto") if isinstance(ing, dict) else ing
+                st.markdown(f"- {texto_ing}")
+
+            st.markdown("**Preparación:**")
+            st.write(receta.get("preparacion") or "_sin preparación impresa en el libro_")
+
+            with st.form(f"form_receta_{receta['id']}"):
+                col_tag1, col_tag2 = st.columns(2)
+                with col_tag1:
+                    tags_clinicos_txt = st.text_input(
+                        "Tags clínicos", value=", ".join(receta.get("tags_clinicos") or []),
+                        key=f"tags_clinicos_{receta['id']}", help="separados por coma -- ej: diabetes, renal, hipertension",
+                    )
+                    tags_deportivos_txt = st.text_input(
+                        "Tags deportivos", value=", ".join(receta.get("tags_deportivos") or []),
+                        key=f"tags_deportivos_{receta['id']}", help="ej: alto_en_proteina, pre_entreno",
+                    )
+                with col_tag2:
+                    tags_conductuales_txt = st.text_input(
+                        "Tags conductuales", value=", ".join(receta.get("tags_conductuales") or []),
+                        key=f"tags_conductuales_{receta['id']}", help="ej: rapido, batch_cooking, bajo_presupuesto",
+                    )
+                    tags_culturales_txt = st.text_input(
+                        "Tags culturales", value=", ".join(receta.get("tags_culturales") or []),
+                        key=f"tags_culturales_{receta['id']}", help="ej: vegetariano, sin_gluten",
+                    )
+
+                col_rm1, col_rm2, col_rm3 = st.columns(3)
+                with col_rm1:
+                    tipo_comida_valor = st.text_input(
+                        "Tipo de comida", value=receta.get("tipo_comida") or "", key=f"tipo_comida_{receta['id']}",
+                    )
+                with col_rm2:
+                    cocina_valor = st.text_input(
+                        "Cocina", value=receta.get("cocina") or "", key=f"cocina_{receta['id']}",
+                    )
+                with col_rm3:
+                    dificultad_opciones = ["", "facil", "media", "dificil"]
+                    dificultad_actual = (receta.get("dificultad") or "").lower()
+                    dificultad_valor = st.selectbox(
+                        "Dificultad", dificultad_opciones,
+                        index=dificultad_opciones.index(dificultad_actual) if dificultad_actual in dificultad_opciones else 0,
+                        key=f"dificultad_{receta['id']}",
+                    )
+
+                col_rb1, col_rb2, col_rb3 = st.columns(3)
+                guardar_receta_btn = col_rb1.form_submit_button(":material/save: Guardar sin aprobar")
+                aprobar_receta_btn = col_rb2.form_submit_button(":material/check: Aprobar", type="primary")
+                eliminar_receta_btn = col_rb3.form_submit_button(":material/delete: Eliminar")
+
+            if guardar_receta_btn or aprobar_receta_btn:
+                campos_receta = {
+                    "tags_clinicos": [t.strip() for t in tags_clinicos_txt.split(",") if t.strip()],
+                    "tags_deportivos": [t.strip() for t in tags_deportivos_txt.split(",") if t.strip()],
+                    "tags_conductuales": [t.strip() for t in tags_conductuales_txt.split(",") if t.strip()],
+                    "tags_culturales": [t.strip() for t in tags_culturales_txt.split(",") if t.strip()],
+                    "tipo_comida": tipo_comida_valor.strip() or None,
+                    "cocina": cocina_valor.strip() or None,
+                    "dificultad": dificultad_valor or None,
+                }
+                recetas_store.guardar_revision(_engine(), receta["id"], campos_receta, aprobar=aprobar_receta_btn)
+                st.cache_data.clear()
+                st.success("Receta aprobada -- ya puede salir en el cruce de pacientes." if aprobar_receta_btn else "Cambios guardados.")
+                st.rerun()
+
+            if eliminar_receta_btn:
+                recetas_store.eliminar(_engine(), receta["id"])
+                st.cache_data.clear()
+                st.success("Receta eliminada.")
+                st.rerun()
 
 
 if st.session_state["paciente_actual"] is None:

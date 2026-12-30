@@ -35,16 +35,18 @@ import db
 SEED_PATH = Path(__file__).parent / "data" / "recetas_seed.json"
 
 
-def _ingredientes_jsonb(ingredientes: list[str]) -> list[dict]:
+def _ingredientes_jsonb(ingredientes: list[str]) -> list[str]:
     """La columna espera [{"item":..., "cantidad":...}, ...] (ver
     schema.sql) pero el texto fuente trae cantidad e ingrediente ya
     mezclados en una sola cadena (ej. "1/2 taza de espinaca") -- separar
     eso en número+unidad+item de verdad arriesga inventar datos que no
     estaban impresos. Mientras no se haga ese parseo con cuidado (lo más
     natural es hacerlo junto con el cruce contra USDA, que de todos modos
-    necesita identificar cantidad+unidad por ingrediente), se guarda el
-    texto completo tal como se transcribió, para no perder nada."""
-    return [{"texto": ing} for ing in ingredientes]
+    necesita identificar cantidad+unidad por ingrediente), se guarda cada
+    renglón tal como se transcribió, como una simple lista de texto --
+    sigue siendo JSONB válido y es lo más fácil de leer para un humano o
+    para Claude mientras tanto."""
+    return list(ingredientes)
 
 
 def _fila(receta: dict) -> dict:

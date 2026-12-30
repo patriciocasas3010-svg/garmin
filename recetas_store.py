@@ -9,7 +9,15 @@ recetas" vive en nuestra base, no solo en lo que el modelo ya sabía.
 _tags_desde_perfil() es una primera versión de mapear el enfoque/condición
 del paciente a tags de receta -- ajustar esta lógica en cuanto haya
 recetas reales etiquetadas y se vea qué combinaciones hacen falta de
-verdad."""
+verdad.
+
+listar_todas() / guardar_revision() / eliminar() son para la pantalla de
+administración (ver la pestaña "Recetas" en dashboard_pacientes.py) --
+donde una nutrióloga revisa cada receta en 'borrador' (transcritas de los
+recetarios en PDF, sin tags ni macros todavía), le asigna tags y la pasa
+a 'aprobada' -- solo entonces buscar_compatibles() empieza a ofrecerla."""
+
+from datetime import date
 
 import sqlalchemy
 
@@ -68,3 +76,71 @@ def buscar_compatibles(
         "cocina", "tags_clinicos", "tags_deportivos", "tags_conductuales", "tags_culturales", "sustituciones",
     ]
     return [dict(zip(columnas, fila)) for fila in filas]
+
+
+_COLUMNAS_ADMIN = [
+    "id", "nombre", "ingredientes", "preparacion", "kcal", "proteina_g", "carbohidratos_g", "grasa_g",
+    "fibra_g", "sodio_mg", "tiempo_prep_min", "dificultad", "costo_aprox", "tipo_comida", "cocina",
+    "tags_clinicos", "tags_deportivos", "tags_conductuales", "tags_culturales", "fuente", "estado",
+    "fecha_revision",
+]
+
+
+def listar_todas(
+    engine: sqlalchemy.engine.Engine, estado: str | None = None, busqueda: str | None = None,
+) -> list[dict]:
+    """Para la pantalla de administración -- a diferencia de
+    buscar_compatibles(), aquí sí se incluyen las recetas en 'borrador'
+    (son justo las que hay que revisar). estado=None trae todas; pasa
+    'borrador' o 'aprobada' para filtrar. busqueda filtra por nombre
+    (case-insensitive, substring)."""
+    condiciones = []
+    parametros: dict = {}
+    if estado:
+        condiciones.append("estado = :estado")
+        parametros["estado"] = estado
+    if busqueda and busqueda.strip():
+        condiciones.append("nombre ILIKE :busqueda")
+        parametros["busqueda"] = f"%{busqueda.strip()}%"
+    where = f"WHERE {' AND '.join(condiciones)}" if condiciones else ""
+    with engine.connect() as conn:
+        filas = conn.execute(
+            sqlalchemy.text(f"SELECT {', '.join(_COLUMNAS_ADMIN)} FROM recetas {where} ORDER BY nombre"),
+            parametros,
+        ).all()
+    return [dict(zip(_COLUMNAS_ADMIN, fila)) for fila in filas]
+
+
+def contar_por_estado(engine: sqlalchemy.engine.Engine) -> dict[str, int]:
+    with engine.connect() as conn:
+        filas = conn.execute(
+            sqlalchemy.text("SELECT estado, COUNT(*) FROM recetas GROUP BY estado"),
+        ).all()
+    return {estado: total for estado, total in filas}
+
+
+def guardar_revision(
+    engine: sqlalchemy.engine.Engine, receta_id: int, campos: dict, aprobar: bool,
+) -> None:
+    """Guarda los campos que la nutrióloga haya ajustado en la pantalla
+    de revisión (tags, cocina, costo_aprox, dificultad) -- si aprobar es
+    True, además pasa estado a 'aprobada' y pone fecha_revision = hoy
+    (desde ese momento buscar_compatibles() ya puede ofrecerla)."""
+    campos = dict(campos)
+    if aprobar:
+        campos["estado"] = "aprobada"
+        campos["fecha_revision"] = date.today()
+    asignaciones = ", ".join(f"{columna} = :{columna}" for columna in campos)
+    with engine.begin() as conn:
+        conn.execute(
+            sqlalchemy.text(f"UPDATE recetas SET {asignaciones} WHERE id = :id"),
+            {**campos, "id": receta_id},
+        )
+
+
+def eliminar(engine: sqlalchemy.engine.Engine, receta_id: int) -> None:
+    """Para recetas rotas (ej. con el modo de preparación copiado por
+    error de otra receta en el PDF original) o duplicados que se cuelen
+    -- borrado definitivo, no hay papelera."""
+    with engine.begin() as conn:
+        conn.execute(sqlalchemy.text("DELETE FROM recetas WHERE id = :id"), {"id": receta_id})
